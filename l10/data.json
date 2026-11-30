@@ -1,7 +1,7 @@
 {
- "generado": "2026-11-30 09:09",
+ "generado": "2026-11-30 11:36",
  "meta": {
-  "generado": "2026-11-30 09:09",
+  "generado": "2026-11-30 11:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -24,7 +24,7 @@
   "Datos faltantes": 1,
   "Ajustes entrega": 1,
   "En proceso": 6,
-  "Nuevo": 1
+  "Primer respuesta": 1
  },
  "por_area": {
   "Educación & Retail": 6,
@@ -203,7 +203,7 @@
    "empresa": "Hansa Ltda. Div. Automotriz",
    "industria": "Automotriz",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 1490.0,
    "due": "2026-12-01",
@@ -228,14 +228,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 5.0,
    "resumen_ticket": "Ajustar el flujo de asignación dinámica por marca y región para evitar el cruce de asesores.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola, Sofía. Gracias por el ticket. Ya lo recibimos y lo empezaremos a trabajar. Les iremos compartiendo avances por este medio. Saludos.",
+   "nota_fecha": "2026-11-30 11:28",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 1,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar el ajuste del flujo de asignación dinámica por marca y región para evitar el cruce de asesores. Fecha de entrega: 2026-12-01."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El equipo ha recibido el ticket y comenzará a trabajar en el ajuste del flujo de asignación dinámica por marca y región.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: El equipo de implementación compartirá avances a través de este medio.\nFecha de entrega: 2026-12-01."
   },
   {
    "nombre": "🎫 Carbone: Crear WhatsApp Flow e integrar con Cortex",
@@ -441,7 +441,7 @@
    "empresa": "Hansa Ltda. Div. Automotriz",
    "industria": "Automotriz",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 1490.0,
    "due": "2026-12-01",
@@ -466,14 +466,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 5.0,
    "resumen_ticket": "Ajustar el flujo de asignación dinámica por marca y región para evitar el cruce de asesores.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola, Sofía. Gracias por el ticket. Ya lo recibimos y lo empezaremos a trabajar. Les iremos compartiendo avances por este medio. Saludos.",
+   "nota_fecha": "2026-11-30 11:28",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 1,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar el ajuste del flujo de asignación dinámica por marca y región para evitar el cruce de asesores. Fecha de entrega: 2026-12-01."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El equipo ha recibido el ticket y comenzará a trabajar en el ajuste del flujo de asignación dinámica por marca y región.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: El equipo de implementación compartirá avances a través de este medio.\nFecha de entrega: 2026-12-01."
   },
   {
    "nombre": "🎫 Carbone: Crear WhatsApp Flow e integrar con Cortex",
@@ -876,7 +876,7 @@
    "empresa": "Hansa Ltda. Div. Automotriz",
    "industria": "Automotriz",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 1490.0,
    "due": "2026-12-01",
@@ -901,14 +901,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 5.0,
    "resumen_ticket": "Ajustar el flujo de asignación dinámica por marca y región para evitar el cruce de asesores.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola, Sofía. Gracias por el ticket. Ya lo recibimos y lo empezaremos a trabajar. Les iremos compartiendo avances por este medio. Saludos.",
+   "nota_fecha": "2026-11-30 11:28",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 1,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar el ajuste del flujo de asignación dinámica por marca y región para evitar el cruce de asesores. Fecha de entrega: 2026-12-01."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El equipo ha recibido el ticket y comenzará a trabajar en el ajuste del flujo de asignación dinámica por marca y región.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: El equipo de implementación compartirá avances a través de este medio.\nFecha de entrega: 2026-12-01."
   },
   {
    "nombre": "🎫 Mega Travel: Ajustar enrutamiento de conversaciones en Cortex",
