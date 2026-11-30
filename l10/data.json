@@ -1,7 +1,7 @@
 {
- "generado": "2026-11-30 11:36",
+ "generado": "2026-11-30 15:36",
  "meta": {
-  "generado": "2026-11-30 11:36",
+  "generado": "2026-11-30 15:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -10,36 +10,36 @@
   "ai_model": "gemini-3.1-flash-lite"
  },
  "kpis": {
-  "activas": 9,
+  "activas": 8,
   "vencidas": 1,
-  "vence_hoy": 2,
+  "vence_hoy": 1,
   "por_vencer": 5,
   "pausados": 1,
-  "entregas_7d": 4,
+  "entregas_7d": 5,
   "cumplimiento": 100,
   "prioridad_alta": 2,
-  "mrr_activo": 14025.0
+  "mrr_activo": 12925.0
  },
  "por_etapa": {
   "Datos faltantes": 1,
   "Ajustes entrega": 1,
-  "En proceso": 6,
+  "En proceso": 5,
   "Primer respuesta": 1
  },
  "por_area": {
   "Educación & Retail": 6,
-  "Multiindustria": 3
+  "Multiindustria": 2
  },
  "por_complejidad": {
   "Alto": 3,
-  "Intermedio": 4,
+  "Intermedio": 3,
   "Muy Alto": 2
  },
  "por_prioridad": {
   "Alta": 1,
   "Muy Alta": 1,
   "Media": 2,
-  "Baja": 5
+  "Baja": 4
  },
  "activas": [
   {
@@ -158,45 +158,6 @@
    "pausado": false,
    "discrepancia_fecha": false,
    "resumen_ia": "Estado actual: En proceso. El alcance cambió de revisión a implementación y optimización completa del caso de uso de Motos.\n\nAjustes / avances: Se definió un flujo único (contado a ejecutivo, financiamiento a Gaital), integración mediante N8N para consolidar datos en Google Sheets y archivos en Drive, y revisión del Cortex de Motos para eliminar datos quemados y optimizar lógica.\n\nBloqueadores / riesgos: Discrepancia de fecha: El ticket vence el 30/11, pero la entrega acordada con el cliente es el 02/12. Pendiente confirmar si se ajusta la fecha oficial.\n\nSiguiente paso: Iniciar implementación el 27/11 y realizar pruebas en el número 951 para entrega el 02/12. Cerrar ticket anterior como reemplazado."
-  },
-  {
-   "nombre": "🎫 Mega Travel: Ajustar enrutamiento de conversaciones en Cortex",
-   "empresa": "Mega Travel",
-   "industria": "Turismo- hotel",
-   "area_l10": "Multiindustria",
-   "etapa": "En proceso",
-   "tipo": "Ticket",
-   "mrr": 1100.0,
-   "due": "2026-11-30",
-   "due_on": "2026-11-30",
-   "created_at": "2026-11-23T21:44:32.993Z",
-   "created": "2026-11-23",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1220829764488184",
-   "tipo_solicitud": "Flujo Flowbuilder",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Elliott Peralta",
-   "persona_contacto": "elliott.peralta@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Cortex",
-   "atom_id": "EBYqtm3meARQQMv2Q6sJ",
-   "deadline_cancelled": null,
-   "complejidad": "Intermedio",
-   "complejidad_nivel": 1,
-   "sla_dias_referencia": 4,
-   "prioridad": "Baja",
-   "puntaje_prioridad": 0.0,
-   "resumen_ticket": "Ajustar el enrutamiento en Cortex Mega Nova para asignar asesores por región o redirigir a un grupo.",
-   "ultima_nota": "Tu ticket está en proceso 🚀\n Hemos empezado a trabajar en tu solicitud.",
-   "nota_fecha": "2026-11-26 08:49",
-   "nota_autor": "—",
-   "estado_entrega": "vence_hoy",
-   "dias_restantes": 0,
-   "pausado": false,
-   "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: Se recibió y registró la información detallada sobre las áreas de atención (Mayoreo 1 y 2, Área Comercial, Grupos, PQRS, Emisiones Aéreas y Mega Net), incluyendo referencias de regiones y enlaces necesarios. El equipo técnico ha iniciado los trabajos de configuración.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con el desarrollo del enrutamiento en Cortex y solicitar aclaraciones adicionales si fueran necesarias."
   },
   {
    "nombre": "🎫 Hansa Ltda. Div. Automotriz: Asignación por marca y región",
@@ -675,6 +636,45 @@
  ],
  "completadas_7d": [
   {
+   "nombre": "🎫 Mega Travel: Ajustar enrutamiento de conversaciones en Cortex",
+   "empresa": "Mega Travel",
+   "industria": "Turismo- hotel",
+   "area_l10": "Multiindustria",
+   "etapa": "Primera entrega",
+   "tipo": "Ticket",
+   "mrr": 1100.0,
+   "due": "2026-11-30",
+   "due_on": "2026-11-30",
+   "created_at": "2026-11-23T21:44:32.993Z",
+   "created": "2026-11-23",
+   "completed_at": "2026-11-30T21:21:52.452Z",
+   "completada": "2026-11-30",
+   "gid": "1220829764488184",
+   "tipo_solicitud": "Flujo Flowbuilder",
+   "tipo_cliente": "Existente",
+   "ticket_o_proyecto": "Ticket",
+   "solicitante": "Elliott Peralta",
+   "persona_contacto": "elliott.peralta@atomchat.io",
+   "area_solicitante": "CSM",
+   "iniciativas": "Cortex",
+   "atom_id": "EBYqtm3meARQQMv2Q6sJ",
+   "deadline_cancelled": null,
+   "complejidad": "Intermedio",
+   "complejidad_nivel": 1,
+   "sla_dias_referencia": 4,
+   "prioridad": "Baja",
+   "puntaje_prioridad": 0.0,
+   "resumen_ticket": "Ajustar el enrutamiento en Cortex Mega Nova para asignar asesores por región o redirigir a un grupo.",
+   "ultima_nota": "Hola Elliott:\nYa está disponible la documentación de la entrega del ajuste de enrutamiento de Cortex Mega Nova.\nQué quedó implementado\n• Comercial se asigna por región: R1A Angie, R1B Juan, R2 Mauricio, R3 Laura, R4 Isabella y R5 Jennifer; la opción «Otro» cae en AGENTES MEGA TRAVEL.\n• Las demás áreas (Mayoreo 1, Mayoreo 2, Emisiones Aéreas, Grupos, PQRS, Seguimiento, MegaNet y Café) se envían a AGENTES MEGA TRAVEL para reasignación manual.\n• Viajero particular se mantiene en e-Travelium y Cierre queda como terminal.\n• PQRS entrega el enlace del formulario antes de asignar.\n• El agente quedó publicado con 11 salidas y las condiciones de venta y servicio activas; el flujo quedó publicado con 32 componentes, 15 asignaciones y el condicional por región.\nPruebas\n• 8 simulaciones de 50 conversaciones = 400 conversaciones.\n• 94.5% de éxito (378/400): Servicio 95.0% y Venta 94.0%.\n• 11/11 salidas ejercitadas.\n• El detalle de los 22 casos no exitosos y su análisis está en la documentación.\nDocumentación\n• Documentación completa (análisis de 7 páginas + ficha técnica de 12 páginas + evidencia): https://drive.google.com/drive/folders/1OmKY_DOY3XOVYoDJhsh_LjscvBDjoOT3\n• Reporte de pruebas y descargas XLSX: https://drive.google.com/drive/folders/1_ufwVYw_4Abba32903rGfJ0JNyf_OSIV\nPara completar la validación hace falta que se conecte el número de pruebas y se realicen pruebas controladas. Paso el ticket a Primera entrega. Quedo atento a cualquier ajuste.\nSaludos,\nRaiti Rosales\nImplementación Atom",
+   "nota_fecha": "2026-11-30 15:24",
+   "nota_autor": "Raiti Rosales Plata",
+   "estado_entrega": "entregado_a_tiempo",
+   "dias_restantes": 0,
+   "pausado": false,
+   "discrepancia_fecha": false,
+   "resumen_ia": "Ajustar el enrutamiento en Cortex Mega Nova para asignar asesores por región o redirigir a un grupo."
+  },
+  {
    "nombre": "🎫 Yomeanimo!: Ajustes de prompt para migración a Cortex",
    "empresa": "Yomeanimo!",
    "industria": "Seguros",
@@ -915,15 +915,15 @@
    "empresa": "Mega Travel",
    "industria": "Turismo- hotel",
    "area_l10": "Multiindustria",
-   "etapa": "En proceso",
+   "etapa": "Primera entrega",
    "tipo": "Ticket",
    "mrr": 1100.0,
    "due": "2026-11-30",
    "due_on": "2026-11-30",
    "created_at": "2026-11-23T21:44:32.993Z",
    "created": "2026-11-23",
-   "completed_at": "",
-   "completada": "",
+   "completed_at": "2026-11-30T21:21:52.452Z",
+   "completada": "2026-11-30",
    "gid": "1220829764488184",
    "tipo_solicitud": "Flujo Flowbuilder",
    "tipo_cliente": "Existente",
@@ -940,14 +940,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Ajustar el enrutamiento en Cortex Mega Nova para asignar asesores por región o redirigir a un grupo.",
-   "ultima_nota": "Tu ticket está en proceso 🚀\n Hemos empezado a trabajar en tu solicitud.",
-   "nota_fecha": "2026-11-26 08:49",
-   "nota_autor": "—",
-   "estado_entrega": "vence_hoy",
+   "ultima_nota": "Hola Elliott:\nYa está disponible la documentación de la entrega del ajuste de enrutamiento de Cortex Mega Nova.\nQué quedó implementado\n• Comercial se asigna por región: R1A Angie, R1B Juan, R2 Mauricio, R3 Laura, R4 Isabella y R5 Jennifer; la opción «Otro» cae en AGENTES MEGA TRAVEL.\n• Las demás áreas (Mayoreo 1, Mayoreo 2, Emisiones Aéreas, Grupos, PQRS, Seguimiento, MegaNet y Café) se envían a AGENTES MEGA TRAVEL para reasignación manual.\n• Viajero particular se mantiene en e-Travelium y Cierre queda como terminal.\n• PQRS entrega el enlace del formulario antes de asignar.\n• El agente quedó publicado con 11 salidas y las condiciones de venta y servicio activas; el flujo quedó publicado con 32 componentes, 15 asignaciones y el condicional por región.\nPruebas\n• 8 simulaciones de 50 conversaciones = 400 conversaciones.\n• 94.5% de éxito (378/400): Servicio 95.0% y Venta 94.0%.\n• 11/11 salidas ejercitadas.\n• El detalle de los 22 casos no exitosos y su análisis está en la documentación.\nDocumentación\n• Documentación completa (análisis de 7 páginas + ficha técnica de 12 páginas + evidencia): https://drive.google.com/drive/folders/1OmKY_DOY3XOVYoDJhsh_LjscvBDjoOT3\n• Reporte de pruebas y descargas XLSX: https://drive.google.com/drive/folders/1_ufwVYw_4Abba32903rGfJ0JNyf_OSIV\nPara completar la validación hace falta que se conecte el número de pruebas y se realicen pruebas controladas. Paso el ticket a Primera entrega. Quedo atento a cualquier ajuste.\nSaludos,\nRaiti Rosales\nImplementación Atom",
+   "nota_fecha": "2026-11-30 15:24",
+   "nota_autor": "Raiti Rosales Plata",
+   "estado_entrega": "entregado_a_tiempo",
    "dias_restantes": 0,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: Se recibió y registró la información detallada sobre las áreas de atención (Mayoreo 1 y 2, Área Comercial, Grupos, PQRS, Emisiones Aéreas y Mega Net), incluyendo referencias de regiones y enlaces necesarios. El equipo técnico ha iniciado los trabajos de configuración.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con el desarrollo del enrutamiento en Cortex y solicitar aclaraciones adicionales si fueran necesarias."
+   "resumen_ia": "Ajustar el enrutamiento en Cortex Mega Nova para asignar asesores por región o redirigir a un grupo."
   },
   {
    "nombre": "🎫 Carbone: Revisar y optimizar nuevo Cortex y WhatsApp Flow",
@@ -2298,8 +2298,8 @@
   {
    "nombre": "Elliott Peralta",
    "total": 3,
-   "activos": 1,
-   "completados": 2
+   "activos": 0,
+   "completados": 3
   },
   {
    "nombre": "Sofia Alvarado",
@@ -2321,11 +2321,6 @@
   }
  ],
  "tendencia": [
-  {
-   "semana": "2026-W41",
-   "creados": 6,
-   "resueltos": 4
-  },
   {
    "semana": "2026-W42",
    "creados": 2,
@@ -2360,6 +2355,11 @@
    "semana": "2026-W48",
    "creados": 3,
    "resueltos": 4
+  },
+  {
+   "semana": "2026-W49",
+   "creados": 0,
+   "resueltos": 1
   }
  ],
  "por_tipo": [
