@@ -1,36 +1,37 @@
 {
- "generado": "2026-12-02 00:06",
+ "generado": "2026-12-02 08:36",
  "meta": {
-  "generado": "2026-12-02 00:06",
+  "generado": "2026-12-02 08:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
-  "tareas": 55,
-  "con_empresa": 37,
+  "tareas": 56,
+  "con_empresa": 38,
   "ai_model": "gemini-3.1-flash-lite"
  },
  "kpis": {
-  "activas": 8,
+  "activas": 9,
   "vencidas": 0,
   "vence_hoy": 3,
   "por_vencer": 3,
   "pausados": 2,
   "entregas_7d": 4,
   "cumplimiento": 100,
-  "prioridad_alta": 2,
-  "mrr_activo": 16290.5
+  "prioridad_alta": 3,
+  "mrr_activo": 17810.5
  },
  "por_etapa": {
   "Datos faltantes": 2,
   "En proceso": 3,
-  "Ajustes entrega": 3
+  "Ajustes entrega": 3,
+  "Nuevo": 1
  },
  "por_area": {
   "Multiindustria": 3,
-  "Educación & Retail": 5
+  "Educación & Retail": 6
  },
  "por_complejidad": {
-  "Intermedio": 4,
+  "Intermedio": 5,
   "Alto": 2,
   "Muy Alto": 2
  },
@@ -38,7 +39,7 @@
   "Baja": 3,
   "Media": 3,
   "Muy Alta": 1,
-  "Alta": 1
+  "Alta": 2
  },
  "activas": [
   {
@@ -352,6 +353,45 @@
    "pausado": false,
    "discrepancia_fecha": true,
    "resumen_ia": "Estado actual: Finalizado.\n\nAjustes / avances: Se creó el flujo Greenlubs - AI V3. Se corrigió la distinción entre vehículos, la oferta de productos y viscosidades, la retención de datos del cliente, la confirmación de citas sujeta a validación y la exclusividad de información sobre sucursales y servicios de Greenlubs. Detalles técnicos disponibles en el PDF adjunto al ticket.\n\nBloqueadores / riesgos: Sin dato.\n\nSiguiente paso: El cliente debe realizar pruebas de funcionamiento y confirmar si la tarea está completa."
+  },
+  {
+   "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
+   "empresa": "Saludsa",
+   "industria": "Retail / E-commerce",
+   "area_l10": "Educación & Retail",
+   "etapa": "Nuevo",
+   "tipo": "Ticket",
+   "mrr": 1520.0,
+   "due": "2026-12-08",
+   "due_on": "2026-12-08",
+   "created_at": "2026-12-02T00:58:54.006Z",
+   "created": "2026-12-01",
+   "completed_at": "",
+   "completada": "",
+   "gid": "1221080041138473",
+   "tipo_solicitud": "Integración",
+   "tipo_cliente": "Existente",
+   "ticket_o_proyecto": "Ticket",
+   "solicitante": "Michael Sancivier",
+   "persona_contacto": "michael.sancivier@atomchat.io",
+   "area_solicitante": "CSM",
+   "iniciativas": "Integraciones, Reconocimiento imágenes o doc",
+   "atom_id": " sdpI8zgZb3GhuUIjikgd",
+   "deadline_cancelled": null,
+   "complejidad": "Intermedio",
+   "complejidad_nivel": 1,
+   "sla_dias_referencia": 4,
+   "prioridad": "Alta",
+   "puntaje_prioridad": 50.0,
+   "resumen_ticket": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom.",
+   "ultima_nota": "",
+   "nota_fecha": "",
+   "nota_autor": "",
+   "estado_entrega": "a_tiempo",
+   "dias_restantes": 4,
+   "pausado": false,
+   "discrepancia_fecha": false,
+   "resumen_ia": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom."
   }
  ],
  "vencidas": [],
@@ -713,6 +753,45 @@
   }
  ],
  "historial": [
+  {
+   "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
+   "empresa": "Saludsa",
+   "industria": "Retail / E-commerce",
+   "area_l10": "Educación & Retail",
+   "etapa": "Nuevo",
+   "tipo": "Ticket",
+   "mrr": 1520.0,
+   "due": "2026-12-08",
+   "due_on": "2026-12-08",
+   "created_at": "2026-12-02T00:58:54.006Z",
+   "created": "2026-12-01",
+   "completed_at": "",
+   "completada": "",
+   "gid": "1221080041138473",
+   "tipo_solicitud": "Integración",
+   "tipo_cliente": "Existente",
+   "ticket_o_proyecto": "Ticket",
+   "solicitante": "Michael Sancivier",
+   "persona_contacto": "michael.sancivier@atomchat.io",
+   "area_solicitante": "CSM",
+   "iniciativas": "Integraciones, Reconocimiento imágenes o doc",
+   "atom_id": " sdpI8zgZb3GhuUIjikgd",
+   "deadline_cancelled": null,
+   "complejidad": "Intermedio",
+   "complejidad_nivel": 1,
+   "sla_dias_referencia": 4,
+   "prioridad": "Alta",
+   "puntaje_prioridad": 50.0,
+   "resumen_ticket": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom.",
+   "ultima_nota": "",
+   "nota_fecha": "",
+   "nota_autor": "",
+   "estado_entrega": "a_tiempo",
+   "dias_restantes": 4,
+   "pausado": false,
+   "discrepancia_fecha": false,
+   "resumen_ia": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom."
+  },
   {
    "nombre": "🎫 Hansa Ltda. Div. Automotriz: Asignación por marca y región",
    "empresa": "Hansa Ltda. Div. Automotriz",
@@ -2160,8 +2239,8 @@
  "top_solicitantes": [
   {
    "nombre": "Michael Sancivier",
-   "total": 12,
-   "activos": 5,
+   "total": 13,
+   "activos": 6,
    "completados": 7
   },
   {
@@ -2239,7 +2318,7 @@
   },
   {
    "semana": "2026-W49",
-   "creados": 0,
+   "creados": 1,
    "resueltos": 3
   }
  ],
@@ -2269,11 +2348,11 @@
    "total": 3
   },
   {
-   "tipo": "Ajuste o creación de Prompt, Flujo Flowbuilder, Integración",
+   "tipo": "Integración",
    "total": 2
   },
   {
-   "tipo": "Validación de APIs",
+   "tipo": "Ajuste o creación de Prompt, Flujo Flowbuilder, Integración",
    "total": 2
   }
  ]
