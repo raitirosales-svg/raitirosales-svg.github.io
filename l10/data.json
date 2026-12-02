@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-01 18:26",
+ "generado": "2026-12-01 18:36",
  "meta": {
-  "generado": "2026-12-01 18:26",
+  "generado": "2026-12-01 18:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -702,13 +702,13 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Ajustar bot en Cortex para omitir preexistencias en plan dental, asignar propietario único y corregir mensaje SAC",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "movió este ticket a Primera entrega para trabajar los ajustes solicitados por el cliente en el ticket nuevo.",
+   "nota_fecha": "2026-11-30 15:43",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "entregado_a_tiempo",
    "dias_restantes": 0,
    "pausado": false,
-   "discrepancia_fecha": false,
+   "discrepancia_fecha": true,
    "resumen_ia": "Ajustar bot en Cortex para omitir preexistencias en plan dental, asignar propietario único y corregir mensaje SAC"
   },
   {
@@ -1250,13 +1250,13 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Ajustar bot en Cortex para omitir preexistencias en plan dental, asignar propietario único y corregir mensaje SAC",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "movió este ticket a Primera entrega para trabajar los ajustes solicitados por el cliente en el ticket nuevo.",
+   "nota_fecha": "2026-11-30 15:43",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "entregado_a_tiempo",
    "dias_restantes": 0,
    "pausado": false,
-   "discrepancia_fecha": false,
+   "discrepancia_fecha": true,
    "resumen_ia": "Ajustar bot en Cortex para omitir preexistencias en plan dental, asignar propietario único y corregir mensaje SAC"
   },
   {
