@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-02 16:21",
+ "generado": "2026-12-02 17:36",
  "meta": {
-  "generado": "2026-12-02 16:21",
+  "generado": "2026-12-02 17:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -195,7 +195,7 @@
    "dias_restantes": 0,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Migrar bot Megy a Cortex e integrar SiteLink para automatizar cotizaciones e inventario en tiempo real."
+   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se ha trabajado en la migración del bot Megy a Cortex y la integración con SiteLink. El flujo de Megy está en fase de cierre para pruebas iniciales.\nBloqueadores / riesgos: Falta confirmación del cliente sobre el grupo de derivación para cobros y el proceso de validación de comprobantes de pago. Discrepancia de fecha: El equipo técnico proyectó entrega para el 25 de noviembre, pero la fecha oficial es 2026-12-02.\nSiguiente paso: Recibir las respuestas del cliente sobre los dos puntos pendientes para proceder con las pruebas iniciales."
   },
   {
    "nombre": "🎫 Minelab Metal Detectors MX: Configuración de token e integración",
@@ -390,7 +390,7 @@
    "dias_restantes": 4,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom."
+   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se identificó que el workflow de actualización reside en HubSpot y no en Atom. Se detectó una discrepancia en el trigger utilizado y en la nomenclatura del grupo (Rescate vs. Recupero).\nBloqueadores / riesgos: Falta acceso a la cuenta de HubSpot para editar workflows, nombre o ID del workflow, confirmación del grupo correcto, confirmación de nombres de agentes y usuario con permisos de administrador. Discrepancia de fecha: El ticket indica entrega el 2026-12-08, pero el sistema notificó que el ticket expirará en 7 días si no se entregan los datos.\nSiguiente paso: El cliente debe proporcionar los datos solicitados sobre la cuenta, permisos, grupos y nombres de agentes."
   }
  ],
  "vencidas": [],
@@ -629,7 +629,7 @@
    "dias_restantes": 0,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Migrar bot Megy a Cortex e integrar SiteLink para automatizar cotizaciones e inventario en tiempo real."
+   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se ha trabajado en la migración del bot Megy a Cortex y la integración con SiteLink. El flujo de Megy está en fase de cierre para pruebas iniciales.\nBloqueadores / riesgos: Falta confirmación del cliente sobre el grupo de derivación para cobros y el proceso de validación de comprobantes de pago. Discrepancia de fecha: El equipo técnico proyectó entrega para el 25 de noviembre, pero la fecha oficial es 2026-12-02.\nSiguiente paso: Recibir las respuestas del cliente sobre los dos puntos pendientes para proceder con las pruebas iniciales."
   },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
@@ -668,7 +668,7 @@
    "dias_restantes": 4,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom."
+   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se identificó que el workflow de actualización reside en HubSpot y no en Atom. Se detectó una discrepancia en el trigger utilizado y en la nomenclatura del grupo (Rescate vs. Recupero).\nBloqueadores / riesgos: Falta acceso a la cuenta de HubSpot para editar workflows, nombre o ID del workflow, confirmación del grupo correcto, confirmación de nombres de agentes y usuario con permisos de administrador. Discrepancia de fecha: El ticket indica entrega el 2026-12-08, pero el sistema notificó que el ticket expirará en 7 días si no se entregan los datos.\nSiguiente paso: El cliente debe proporcionar los datos solicitados sobre la cuenta, permisos, grupos y nombres de agentes."
   }
  ],
  "completadas_7d": [
@@ -867,7 +867,7 @@
    "dias_restantes": 4,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom."
+   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se identificó que el workflow de actualización reside en HubSpot y no en Atom. Se detectó una discrepancia en el trigger utilizado y en la nomenclatura del grupo (Rescate vs. Recupero).\nBloqueadores / riesgos: Falta acceso a la cuenta de HubSpot para editar workflows, nombre o ID del workflow, confirmación del grupo correcto, confirmación de nombres de agentes y usuario con permisos de administrador. Discrepancia de fecha: El ticket indica entrega el 2026-12-08, pero el sistema notificó que el ticket expirará en 7 días si no se entregan los datos.\nSiguiente paso: El cliente debe proporcionar los datos solicitados sobre la cuenta, permisos, grupos y nombres de agentes."
   },
   {
    "nombre": "🎫 Hansa Ltda. Div. Automotriz: Asignación por marca y región",
@@ -1491,7 +1491,7 @@
    "dias_restantes": 0,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Migrar bot Megy a Cortex e integrar SiteLink para automatizar cotizaciones e inventario en tiempo real."
+   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se ha trabajado en la migración del bot Megy a Cortex y la integración con SiteLink. El flujo de Megy está en fase de cierre para pruebas iniciales.\nBloqueadores / riesgos: Falta confirmación del cliente sobre el grupo de derivación para cobros y el proceso de validación de comprobantes de pago. Discrepancia de fecha: El equipo técnico proyectó entrega para el 25 de noviembre, pero la fecha oficial es 2026-12-02.\nSiguiente paso: Recibir las respuestas del cliente sobre los dos puntos pendientes para proceder con las pruebas iniciales."
   },
   {
    "nombre": "🎫 MEGA Storage: Migración a Cortex e integración con SiteLink",
