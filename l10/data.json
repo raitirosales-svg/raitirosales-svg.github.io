@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-03 12:06",
+ "generado": "2026-12-03 12:21",
  "meta": {
-  "generado": "2026-12-03 12:06",
+  "generado": "2026-12-03 12:21",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -22,7 +22,7 @@
  },
  "por_etapa": {
   "Datos faltantes": 4,
-  "En proceso": 1,
+  "Espera (interno)": 1,
   "Ajustes entrega": 3
  },
  "por_area": {
@@ -85,7 +85,7 @@
    "empresa": "Carbone",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "En proceso",
+   "etapa": "Espera (interno)",
    "tipo": "Ticket",
    "mrr": 2400.0,
    "due": "2026-12-02",
@@ -117,7 +117,7 @@
    "dias_restantes": -1,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\n\nAjustes / avances:\n- Cortex: configurada ruta B, formulario con campos de cédula, tipo y número de documento, correo y contactos; agente configurado para invocar N8N.\n- WhatsApp Flow: publicada versión v2 con 5 pantallas y mapeo de 9 campos.\n- FlowBuilder: ajustado mensaje de entrada y mapeo de campos.\n- N8N: workflow activo y validado con pruebas exitosas en Google Sheets.\n- Google Drive: creada carpeta de pruebas para documentos.\n\nBloqueadores / riesgos:\n- Pendiente: token de WhatsApp Cloud API, phone number ID y confirmación de carpeta definitiva en Drive para gestionar imágenes.\n- Discrepancia de fecha: La fecha oficial es 2026-12-02; se solicita prórroga al 2026-12-10.\n\nSiguiente paso: Recibir credenciales y confirmación de carpeta para finalizar la integración de documentos."
+   "resumen_ia": "Estado actual: Espera (interno).\n\nAjustes / avances:\n- Cortex: Ruta B activa con formulario integrado y envío de datos a N8N.\n- WhatsApp Flow: Versión v2 publicada con 5 pantallas y 9 campos mapeados.\n- N8N: Workflow activo y validado con Google Sheets.\n- Infraestructura: Carpeta de pruebas en Google Drive creada.\n\nBloqueadores / riesgos:\n- Pendiente: Token WhatsApp Cloud API, phone number ID y confirmación de carpeta definitiva en Drive para gestionar documentos.\n- Discrepancia de fecha: La fecha oficial es 2026-12-02, pero se solicita prórroga al 2026-12-10 por ausencia del cliente y feriados.\n\nSiguiente paso: Recibir credenciales y confirmación de carpeta para completar la integración de documentos y finalizar pruebas."
   },
   {
    "nombre": "🎫 MEGA Storage: Migración a Cortex e integración con SiteLink",
@@ -360,7 +360,7 @@
    "empresa": "Carbone",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "En proceso",
+   "etapa": "Espera (interno)",
    "tipo": "Ticket",
    "mrr": 2400.0,
    "due": "2026-12-02",
@@ -392,7 +392,7 @@
    "dias_restantes": -1,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\n\nAjustes / avances:\n- Cortex: configurada ruta B, formulario con campos de cédula, tipo y número de documento, correo y contactos; agente configurado para invocar N8N.\n- WhatsApp Flow: publicada versión v2 con 5 pantallas y mapeo de 9 campos.\n- FlowBuilder: ajustado mensaje de entrada y mapeo de campos.\n- N8N: workflow activo y validado con pruebas exitosas en Google Sheets.\n- Google Drive: creada carpeta de pruebas para documentos.\n\nBloqueadores / riesgos:\n- Pendiente: token de WhatsApp Cloud API, phone number ID y confirmación de carpeta definitiva en Drive para gestionar imágenes.\n- Discrepancia de fecha: La fecha oficial es 2026-12-02; se solicita prórroga al 2026-12-10.\n\nSiguiente paso: Recibir credenciales y confirmación de carpeta para finalizar la integración de documentos."
+   "resumen_ia": "Estado actual: Espera (interno).\n\nAjustes / avances:\n- Cortex: Ruta B activa con formulario integrado y envío de datos a N8N.\n- WhatsApp Flow: Versión v2 publicada con 5 pantallas y 9 campos mapeados.\n- N8N: Workflow activo y validado con Google Sheets.\n- Infraestructura: Carpeta de pruebas en Google Drive creada.\n\nBloqueadores / riesgos:\n- Pendiente: Token WhatsApp Cloud API, phone number ID y confirmación de carpeta definitiva en Drive para gestionar documentos.\n- Discrepancia de fecha: La fecha oficial es 2026-12-02, pero se solicita prórroga al 2026-12-10 por ausencia del cliente y feriados.\n\nSiguiente paso: Recibir credenciales y confirmación de carpeta para completar la integración de documentos y finalizar pruebas."
   }
  ],
  "por_vencer": [
@@ -1031,7 +1031,7 @@
    "empresa": "Carbone",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "En proceso",
+   "etapa": "Espera (interno)",
    "tipo": "Ticket",
    "mrr": 2400.0,
    "due": "2026-12-02",
@@ -1063,7 +1063,7 @@
    "dias_restantes": -1,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\n\nAjustes / avances:\n- Cortex: configurada ruta B, formulario con campos de cédula, tipo y número de documento, correo y contactos; agente configurado para invocar N8N.\n- WhatsApp Flow: publicada versión v2 con 5 pantallas y mapeo de 9 campos.\n- FlowBuilder: ajustado mensaje de entrada y mapeo de campos.\n- N8N: workflow activo y validado con pruebas exitosas en Google Sheets.\n- Google Drive: creada carpeta de pruebas para documentos.\n\nBloqueadores / riesgos:\n- Pendiente: token de WhatsApp Cloud API, phone number ID y confirmación de carpeta definitiva en Drive para gestionar imágenes.\n- Discrepancia de fecha: La fecha oficial es 2026-12-02; se solicita prórroga al 2026-12-10.\n\nSiguiente paso: Recibir credenciales y confirmación de carpeta para finalizar la integración de documentos."
+   "resumen_ia": "Estado actual: Espera (interno).\n\nAjustes / avances:\n- Cortex: Ruta B activa con formulario integrado y envío de datos a N8N.\n- WhatsApp Flow: Versión v2 publicada con 5 pantallas y 9 campos mapeados.\n- N8N: Workflow activo y validado con Google Sheets.\n- Infraestructura: Carpeta de pruebas en Google Drive creada.\n\nBloqueadores / riesgos:\n- Pendiente: Token WhatsApp Cloud API, phone number ID y confirmación de carpeta definitiva en Drive para gestionar documentos.\n- Discrepancia de fecha: La fecha oficial es 2026-12-02, pero se solicita prórroga al 2026-12-10 por ausencia del cliente y feriados.\n\nSiguiente paso: Recibir credenciales y confirmación de carpeta para completar la integración de documentos y finalizar pruebas."
   },
   {
    "nombre": "🎫 FarmaValue Guatemala y El Salvador: Ajustar Cortex Instagram y Facebook",
