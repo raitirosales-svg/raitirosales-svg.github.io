@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-02 23:06",
+ "generado": "2026-12-02 23:21",
  "meta": {
-  "generado": "2026-12-02 23:06",
+  "generado": "2026-12-02 23:21",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -344,14 +344,14 @@
    "prioridad": "Alta",
    "puntaje_prioridad": 50.0,
    "resumen_ticket": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom.",
-   "ultima_nota": "Faltan algunos datos😔\n Notamos que faltan algunos datos para completar tu solicitud. Tienes 7 días para enviarlos antes de que el ticket expire.\n¡Sabemos que puedes lograrlo😎! Creemos en ti 🚀",
-   "nota_fecha": "2026-12-02 16:08",
-   "nota_autor": "—",
+   "ultima_nota": "Buen dia amigo,\nDatos solicitados al cliente. La cuenta antes la tenia Tony, pero creo que ya la inhabilitaron.\nAsi que me responda te aviso.",
+   "nota_fecha": "2026-12-02 23:16",
+   "nota_autor": "Michael Sancivier",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 4,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se identificó que el workflow de actualización reside en HubSpot y no en Atom. Se detectó una discrepancia en el trigger utilizado y en la nomenclatura del grupo (Rescate vs. Recupero).\nBloqueadores / riesgos: Falta acceso a la cuenta de HubSpot para editar workflows, nombre o ID del workflow, confirmación del grupo correcto, confirmación de nombres de agentes y usuario con permisos de administrador. Discrepancia de fecha: El ticket indica entrega el 2026-12-08, pero el sistema notificó que el ticket expirará en 7 días si no se entregan los datos.\nSiguiente paso: El cliente debe proporcionar los datos solicitados sobre la cuenta, permisos, grupos y nombres de agentes."
+   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se identificó que el problema reside en un workflow de HubSpot y no en Atom. Se detectaron discrepancias en el trigger del workflow, el nombre del grupo y el formato del nombre de los agentes.\nBloqueadores / riesgos: Falta acceso a la cuenta de HubSpot para editar workflows, nombre o ID del workflow, confirmación del grupo correcto (Rescate/Recupero) y validación de nombres de agentes. La cuenta del administrador anterior (Tony) está inhabilitada.\nSiguiente paso: Esperar a que el cliente proporcione los datos solicitados y la información de acceso para proceder con la corrección."
   }
  ],
  "vencidas": [],
@@ -622,14 +622,14 @@
    "prioridad": "Alta",
    "puntaje_prioridad": 50.0,
    "resumen_ticket": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom.",
-   "ultima_nota": "Faltan algunos datos😔\n Notamos que faltan algunos datos para completar tu solicitud. Tienes 7 días para enviarlos antes de que el ticket expire.\n¡Sabemos que puedes lograrlo😎! Creemos en ti 🚀",
-   "nota_fecha": "2026-12-02 16:08",
-   "nota_autor": "—",
+   "ultima_nota": "Buen dia amigo,\nDatos solicitados al cliente. La cuenta antes la tenia Tony, pero creo que ya la inhabilitaron.\nAsi que me responda te aviso.",
+   "nota_fecha": "2026-12-02 23:16",
+   "nota_autor": "Michael Sancivier",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 4,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se identificó que el workflow de actualización reside en HubSpot y no en Atom. Se detectó una discrepancia en el trigger utilizado y en la nomenclatura del grupo (Rescate vs. Recupero).\nBloqueadores / riesgos: Falta acceso a la cuenta de HubSpot para editar workflows, nombre o ID del workflow, confirmación del grupo correcto, confirmación de nombres de agentes y usuario con permisos de administrador. Discrepancia de fecha: El ticket indica entrega el 2026-12-08, pero el sistema notificó que el ticket expirará en 7 días si no se entregan los datos.\nSiguiente paso: El cliente debe proporcionar los datos solicitados sobre la cuenta, permisos, grupos y nombres de agentes."
+   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se identificó que el problema reside en un workflow de HubSpot y no en Atom. Se detectaron discrepancias en el trigger del workflow, el nombre del grupo y el formato del nombre de los agentes.\nBloqueadores / riesgos: Falta acceso a la cuenta de HubSpot para editar workflows, nombre o ID del workflow, confirmación del grupo correcto (Rescate/Recupero) y validación de nombres de agentes. La cuenta del administrador anterior (Tony) está inhabilitada.\nSiguiente paso: Esperar a que el cliente proporcione los datos solicitados y la información de acceso para proceder con la corrección."
   }
  ],
  "completadas_7d": [
@@ -663,9 +663,9 @@
    "prioridad": "Media",
    "puntaje_prioridad": 25.0,
    "resumen_ticket": "Configurar el token de staging en la integración WhatsApp BOT V4 para avanzar hacia producción.",
-   "ultima_nota": "Hola Michael 👋\nTe dejo el estado del ticket Configuración de token e integración y por qué lo estamos pasando a Primera entrega.\nEL TICKET PEDÍA DOS COSAS Y LAS DOS ESTÁN HECHAS\n• El token de pruebas que nos compartió Minelab ya quedó configurado y probado: la consulta de estado de pedido y la de link de pago responden bien desde la dirección de salida de Atom.\n• La IP que Minelab necesita autorizar es 35.202.158.36, y el responsable para producción es Raiti Rosales (raiti.rosales@atomchat.io). Se lo enviamos por Slack el 30 de noviembre.\nEse trabajo se probó sobre el agente nuevo en Cortex (Alfa 1.6), que es el que va a producción. El ticket menciona el bot V4 porque así se abrió; la integración es la misma.\nPOR QUÉ \"PRIMERA ENTREGA\"\nEs el estado que usamos cuando la parte que depende de nosotros está lista y lo que falta es del lado del cliente. No es un cierre: el seguimiento sigue en este hilo hasta que funcione en producción.\nQUÉ FALTA Y DE QUIÉN DEPENDE\n• De Minelab: autorizar la IP 35.202.158.36 y emitir la llave de producción. La ruta ya está publicada de su lado, pero hoy responde \"no autorizado\" porque falta esa llave.\n• De nosotros: cargar la llave, probarla y acompañar el paso a producción.\nQUÉ SIGUE DE NUESTRO LADO\nEstamos armando un proyecto completo de este cliente en Asana, con alcance, hitos, dependencias y fechas. Cuando esté terminado se lo compartimos para que quede como referencia única. Mientras tanto, este ticket sigue siendo el lugar donde reportamos el avance.\nQuedo atento a la llave de producción para cerrar la prueba de punta a punta. Cualquier duda, me dices.",
-   "nota_fecha": "2026-12-02 17:56",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "Buen dia gracias amigo,\nYa fue solicitado al cliente y hoy respondio que esta en proceso interno para darnos respuesta.",
+   "nota_fecha": "2026-12-02 23:20",
+   "nota_autor": "Michael Sancivier",
    "estado_entrega": "entregado_a_tiempo",
    "dias_restantes": 0,
    "pausado": false,
@@ -860,14 +860,14 @@
    "prioridad": "Alta",
    "puntaje_prioridad": 50.0,
    "resumen_ticket": "Corregir el workflow de HubSpot para actualizar el propietario del contacto tras una reasignación en Atom.",
-   "ultima_nota": "Faltan algunos datos😔\n Notamos que faltan algunos datos para completar tu solicitud. Tienes 7 días para enviarlos antes de que el ticket expire.\n¡Sabemos que puedes lograrlo😎! Creemos en ti 🚀",
-   "nota_fecha": "2026-12-02 16:08",
-   "nota_autor": "—",
+   "ultima_nota": "Buen dia amigo,\nDatos solicitados al cliente. La cuenta antes la tenia Tony, pero creo que ya la inhabilitaron.\nAsi que me responda te aviso.",
+   "nota_fecha": "2026-12-02 23:16",
+   "nota_autor": "Michael Sancivier",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 4,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se identificó que el workflow de actualización reside en HubSpot y no en Atom. Se detectó una discrepancia en el trigger utilizado y en la nomenclatura del grupo (Rescate vs. Recupero).\nBloqueadores / riesgos: Falta acceso a la cuenta de HubSpot para editar workflows, nombre o ID del workflow, confirmación del grupo correcto, confirmación de nombres de agentes y usuario con permisos de administrador. Discrepancia de fecha: El ticket indica entrega el 2026-12-08, pero el sistema notificó que el ticket expirará en 7 días si no se entregan los datos.\nSiguiente paso: El cliente debe proporcionar los datos solicitados sobre la cuenta, permisos, grupos y nombres de agentes."
+   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se identificó que el problema reside en un workflow de HubSpot y no en Atom. Se detectaron discrepancias en el trigger del workflow, el nombre del grupo y el formato del nombre de los agentes.\nBloqueadores / riesgos: Falta acceso a la cuenta de HubSpot para editar workflows, nombre o ID del workflow, confirmación del grupo correcto (Rescate/Recupero) y validación de nombres de agentes. La cuenta del administrador anterior (Tony) está inhabilitada.\nSiguiente paso: Esperar a que el cliente proporcione los datos solicitados y la información de acceso para proceder con la corrección."
   },
   {
    "nombre": "🎫 Hansa Ltda. Div. Automotriz: Asignación por marca y región",
@@ -1133,9 +1133,9 @@
    "prioridad": "Media",
    "puntaje_prioridad": 25.0,
    "resumen_ticket": "Configurar el token de staging en la integración WhatsApp BOT V4 para avanzar hacia producción.",
-   "ultima_nota": "Hola Michael 👋\nTe dejo el estado del ticket Configuración de token e integración y por qué lo estamos pasando a Primera entrega.\nEL TICKET PEDÍA DOS COSAS Y LAS DOS ESTÁN HECHAS\n• El token de pruebas que nos compartió Minelab ya quedó configurado y probado: la consulta de estado de pedido y la de link de pago responden bien desde la dirección de salida de Atom.\n• La IP que Minelab necesita autorizar es 35.202.158.36, y el responsable para producción es Raiti Rosales (raiti.rosales@atomchat.io). Se lo enviamos por Slack el 30 de noviembre.\nEse trabajo se probó sobre el agente nuevo en Cortex (Alfa 1.6), que es el que va a producción. El ticket menciona el bot V4 porque así se abrió; la integración es la misma.\nPOR QUÉ \"PRIMERA ENTREGA\"\nEs el estado que usamos cuando la parte que depende de nosotros está lista y lo que falta es del lado del cliente. No es un cierre: el seguimiento sigue en este hilo hasta que funcione en producción.\nQUÉ FALTA Y DE QUIÉN DEPENDE\n• De Minelab: autorizar la IP 35.202.158.36 y emitir la llave de producción. La ruta ya está publicada de su lado, pero hoy responde \"no autorizado\" porque falta esa llave.\n• De nosotros: cargar la llave, probarla y acompañar el paso a producción.\nQUÉ SIGUE DE NUESTRO LADO\nEstamos armando un proyecto completo de este cliente en Asana, con alcance, hitos, dependencias y fechas. Cuando esté terminado se lo compartimos para que quede como referencia única. Mientras tanto, este ticket sigue siendo el lugar donde reportamos el avance.\nQuedo atento a la llave de producción para cerrar la prueba de punta a punta. Cualquier duda, me dices.",
-   "nota_fecha": "2026-12-02 17:56",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "Buen dia gracias amigo,\nYa fue solicitado al cliente y hoy respondio que esta en proceso interno para darnos respuesta.",
+   "nota_fecha": "2026-12-02 23:20",
+   "nota_autor": "Michael Sancivier",
    "estado_entrega": "entregado_a_tiempo",
    "dias_restantes": 0,
    "pausado": false,
