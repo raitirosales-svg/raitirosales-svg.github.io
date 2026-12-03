@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-02 18:36",
+ "generado": "2026-12-02 23:06",
  "meta": {
-  "generado": "2026-12-02 18:36",
+  "generado": "2026-12-02 23:06",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -188,14 +188,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Migrar bot Megy a Cortex e integrar SiteLink para automatizar cotizaciones e inventario en tiempo real.",
-   "ultima_nota": "Faltan algunos datos😔\n Notamos que faltan algunos datos para completar tu solicitud. Tienes 7 días para enviarlos antes de que el ticket expire.\n¡Sabemos que puedes lograrlo😎! Creemos en ti 🚀",
-   "nota_fecha": "2026-12-02 08:54",
-   "nota_autor": "—",
+   "ultima_nota": "Buen dia \nEspero estes bien!\nAmigo siguen las 3 respuestas de Megastorage\n1. Derivación por cobros: cuando un cliente activo se deriva por un cobro, ¿a qué grupo debe llegar en Panamá? Hoy el flujo apunta a un grupo de U-Storage (facturación_u-storage) y queremos dejarlo en el grupo correcto de Panamá (¿cobros?).\nRespuesta:\nPara esta sección debe de consultar la sucursal y asignar a ese grupo San Francisco, Condado del Rey, Juan Díaz o Transístmica.\n2. Comprobante de pago: cuando el cliente envía un comprobante, ¿debe pasar a un humano para validarlo (y en ese caso, a qué grupo), o el bot solo lo registra y la sede lo valida después?\nRespuesta:\nIgualmente si manda un comprobante y no tiene sucursal designada hay que preguntarle y asignar, si ya la tiene puede enviarse directamente a ese grupo. Lo ves por Sucursal o por etiqueta Suc SF ect.\n3. Cálculo inicial por defecto: Cuando el bot consulte la tarifa y entregue un precio al usuario, ¿debe\nsumar automáticamente $7.00 (correspondiente al seguro básico) al valor de la unidad e indicar en la respuesta que ese precio\nya incluye el seguro básico (cobertura de $1,000.00)?\nRespuesta:\nPuedes indicar que ese es el básico y contamos con otras coberturas, si desea conocerlas se las muestras y pide que seleccione una. Y dependiendo de lo que diga recalcule con la seleccionada.",
+   "nota_fecha": "2026-12-02 23:03",
+   "nota_autor": "Michael Sancivier",
    "estado_entrega": "vence_hoy",
    "dias_restantes": 0,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se ha trabajado en la migración del bot Megy a Cortex y la integración con SiteLink. El flujo de Megy está en fase de cierre para pruebas iniciales.\nBloqueadores / riesgos: Falta confirmación del cliente sobre el grupo de derivación para cobros y el proceso de validación de comprobantes de pago. Discrepancia de fecha: El equipo técnico proyectó entrega para el 25 de noviembre, pero la fecha oficial es 2026-12-02.\nSiguiente paso: Recibir las respuestas del cliente sobre los dos puntos pendientes para proceder con las pruebas iniciales."
+   "resumen_ia": "Estado actual:\n- Etapa de datos faltantes. El cliente ha proporcionado las respuestas pendientes sobre la derivación por sucursal, gestión de comprobantes y cálculo de tarifas.\n\nAjustes / avances:\n- Se definió la lógica de derivación por sucursal (San Francisco, Condado del Rey, Juan Díaz, Transístmica).\n- Se estableció el flujo para comprobantes de pago basado en la asignación de sucursal.\n- Se definió el manejo de tarifas con seguro básico y opciones de coberturas adicionales.\n\nBloqueadores / riesgos:\n- Discrepancia de fecha: El ticket indica entrega el 2026-12-02, pero el cliente sigue enviando información necesaria para el desarrollo.\n\nSiguiente paso:\n- Procesar las respuestas recibidas para finalizar el flujo y proceder con las pruebas iniciales."
   },
   {
    "nombre": "🎫 Saludsa: Ajustes en flujo Plan Dental y enrutamiento",
@@ -583,14 +583,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Migrar bot Megy a Cortex e integrar SiteLink para automatizar cotizaciones e inventario en tiempo real.",
-   "ultima_nota": "Faltan algunos datos😔\n Notamos que faltan algunos datos para completar tu solicitud. Tienes 7 días para enviarlos antes de que el ticket expire.\n¡Sabemos que puedes lograrlo😎! Creemos en ti 🚀",
-   "nota_fecha": "2026-12-02 08:54",
-   "nota_autor": "—",
+   "ultima_nota": "Buen dia \nEspero estes bien!\nAmigo siguen las 3 respuestas de Megastorage\n1. Derivación por cobros: cuando un cliente activo se deriva por un cobro, ¿a qué grupo debe llegar en Panamá? Hoy el flujo apunta a un grupo de U-Storage (facturación_u-storage) y queremos dejarlo en el grupo correcto de Panamá (¿cobros?).\nRespuesta:\nPara esta sección debe de consultar la sucursal y asignar a ese grupo San Francisco, Condado del Rey, Juan Díaz o Transístmica.\n2. Comprobante de pago: cuando el cliente envía un comprobante, ¿debe pasar a un humano para validarlo (y en ese caso, a qué grupo), o el bot solo lo registra y la sede lo valida después?\nRespuesta:\nIgualmente si manda un comprobante y no tiene sucursal designada hay que preguntarle y asignar, si ya la tiene puede enviarse directamente a ese grupo. Lo ves por Sucursal o por etiqueta Suc SF ect.\n3. Cálculo inicial por defecto: Cuando el bot consulte la tarifa y entregue un precio al usuario, ¿debe\nsumar automáticamente $7.00 (correspondiente al seguro básico) al valor de la unidad e indicar en la respuesta que ese precio\nya incluye el seguro básico (cobertura de $1,000.00)?\nRespuesta:\nPuedes indicar que ese es el básico y contamos con otras coberturas, si desea conocerlas se las muestras y pide que seleccione una. Y dependiendo de lo que diga recalcule con la seleccionada.",
+   "nota_fecha": "2026-12-02 23:03",
+   "nota_autor": "Michael Sancivier",
    "estado_entrega": "vence_hoy",
    "dias_restantes": 0,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se ha trabajado en la migración del bot Megy a Cortex y la integración con SiteLink. El flujo de Megy está en fase de cierre para pruebas iniciales.\nBloqueadores / riesgos: Falta confirmación del cliente sobre el grupo de derivación para cobros y el proceso de validación de comprobantes de pago. Discrepancia de fecha: El equipo técnico proyectó entrega para el 25 de noviembre, pero la fecha oficial es 2026-12-02.\nSiguiente paso: Recibir las respuestas del cliente sobre los dos puntos pendientes para proceder con las pruebas iniciales."
+   "resumen_ia": "Estado actual:\n- Etapa de datos faltantes. El cliente ha proporcionado las respuestas pendientes sobre la derivación por sucursal, gestión de comprobantes y cálculo de tarifas.\n\nAjustes / avances:\n- Se definió la lógica de derivación por sucursal (San Francisco, Condado del Rey, Juan Díaz, Transístmica).\n- Se estableció el flujo para comprobantes de pago basado en la asignación de sucursal.\n- Se definió el manejo de tarifas con seguro básico y opciones de coberturas adicionales.\n\nBloqueadores / riesgos:\n- Discrepancia de fecha: El ticket indica entrega el 2026-12-02, pero el cliente sigue enviando información necesaria para el desarrollo.\n\nSiguiente paso:\n- Procesar las respuestas recibidas para finalizar el flujo y proceder con las pruebas iniciales."
   },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
@@ -1484,14 +1484,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Migrar bot Megy a Cortex e integrar SiteLink para automatizar cotizaciones e inventario en tiempo real.",
-   "ultima_nota": "Faltan algunos datos😔\n Notamos que faltan algunos datos para completar tu solicitud. Tienes 7 días para enviarlos antes de que el ticket expire.\n¡Sabemos que puedes lograrlo😎! Creemos en ti 🚀",
-   "nota_fecha": "2026-12-02 08:54",
-   "nota_autor": "—",
+   "ultima_nota": "Buen dia \nEspero estes bien!\nAmigo siguen las 3 respuestas de Megastorage\n1. Derivación por cobros: cuando un cliente activo se deriva por un cobro, ¿a qué grupo debe llegar en Panamá? Hoy el flujo apunta a un grupo de U-Storage (facturación_u-storage) y queremos dejarlo en el grupo correcto de Panamá (¿cobros?).\nRespuesta:\nPara esta sección debe de consultar la sucursal y asignar a ese grupo San Francisco, Condado del Rey, Juan Díaz o Transístmica.\n2. Comprobante de pago: cuando el cliente envía un comprobante, ¿debe pasar a un humano para validarlo (y en ese caso, a qué grupo), o el bot solo lo registra y la sede lo valida después?\nRespuesta:\nIgualmente si manda un comprobante y no tiene sucursal designada hay que preguntarle y asignar, si ya la tiene puede enviarse directamente a ese grupo. Lo ves por Sucursal o por etiqueta Suc SF ect.\n3. Cálculo inicial por defecto: Cuando el bot consulte la tarifa y entregue un precio al usuario, ¿debe\nsumar automáticamente $7.00 (correspondiente al seguro básico) al valor de la unidad e indicar en la respuesta que ese precio\nya incluye el seguro básico (cobertura de $1,000.00)?\nRespuesta:\nPuedes indicar que ese es el básico y contamos con otras coberturas, si desea conocerlas se las muestras y pide que seleccione una. Y dependiendo de lo que diga recalcule con la seleccionada.",
+   "nota_fecha": "2026-12-02 23:03",
+   "nota_autor": "Michael Sancivier",
    "estado_entrega": "vence_hoy",
    "dias_restantes": 0,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se ha trabajado en la migración del bot Megy a Cortex y la integración con SiteLink. El flujo de Megy está en fase de cierre para pruebas iniciales.\nBloqueadores / riesgos: Falta confirmación del cliente sobre el grupo de derivación para cobros y el proceso de validación de comprobantes de pago. Discrepancia de fecha: El equipo técnico proyectó entrega para el 25 de noviembre, pero la fecha oficial es 2026-12-02.\nSiguiente paso: Recibir las respuestas del cliente sobre los dos puntos pendientes para proceder con las pruebas iniciales."
+   "resumen_ia": "Estado actual:\n- Etapa de datos faltantes. El cliente ha proporcionado las respuestas pendientes sobre la derivación por sucursal, gestión de comprobantes y cálculo de tarifas.\n\nAjustes / avances:\n- Se definió la lógica de derivación por sucursal (San Francisco, Condado del Rey, Juan Díaz, Transístmica).\n- Se estableció el flujo para comprobantes de pago basado en la asignación de sucursal.\n- Se definió el manejo de tarifas con seguro básico y opciones de coberturas adicionales.\n\nBloqueadores / riesgos:\n- Discrepancia de fecha: El ticket indica entrega el 2026-12-02, pero el cliente sigue enviando información necesaria para el desarrollo.\n\nSiguiente paso:\n- Procesar las respuestas recibidas para finalizar el flujo y proceder con las pruebas iniciales."
   },
   {
    "nombre": "🎫 MEGA Storage: Migración a Cortex e integración con SiteLink",
