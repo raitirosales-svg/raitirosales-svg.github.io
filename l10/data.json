@@ -1,44 +1,43 @@
 {
- "generado": "2026-12-04 16:36",
+ "generado": "2026-12-04 17:51",
  "meta": {
-  "generado": "2026-12-04 16:36",
+  "generado": "2026-12-04 17:51",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
-  "tareas": 221,
-  "con_empresa": 37,
+  "tareas": 219,
+  "con_empresa": 35,
   "ai_model": "gemini-3.1-flash-lite"
  },
  "kpis": {
-  "activas": 9,
+  "activas": 7,
   "vencidas": 1,
-  "vence_hoy": 2,
+  "vence_hoy": 0,
   "por_vencer": 0,
   "pausados": 4,
   "entregas_7d": 6,
   "cumplimiento": 100,
-  "prioridad_alta": 2,
-  "mrr_activo": 19196.0
+  "prioridad_alta": 1,
+  "mrr_activo": 11130.0
  },
  "por_etapa": {
   "Datos faltantes": 4,
   "Espera (interno)": 1,
-  "Ajustes entrega": 2,
   "Nuevo": 2
  },
  "por_area": {
-  "Multiindustria": 4,
+  "Multiindustria": 2,
   "Educación & Retail": 5
  },
  "por_complejidad": {
-  "Intermedio": 4,
-  "Alto": 3,
+  "Intermedio": 3,
+  "Alto": 2,
   "Muy Alto": 2
  },
  "por_prioridad": {
   "Baja": 4,
-  "Media": 3,
-  "Alta": 2
+  "Media": 2,
+  "Alta": 1
  },
  "activas": [
   {
@@ -196,84 +195,6 @@
    "pausado": true,
    "discrepancia_fecha": false,
    "resumen_ia": "Estado actual:\n- Etapa de datos faltantes. El cliente ha proporcionado las respuestas pendientes sobre la derivación por sucursal, gestión de comprobantes y cálculo de tarifas.\n\nAjustes / avances:\n- Se definió la lógica de derivación por sucursal (San Francisco, Condado del Rey, Juan Díaz, Transístmica).\n- Se estableció el flujo para comprobantes de pago basado en la asignación de sucursal.\n- Se definió el manejo de tarifas con seguro básico y opciones de coberturas adicionales.\n\nBloqueadores / riesgos:\n- Discrepancia de fecha: El ticket indica entrega el 2026-12-02, pero el cliente sigue enviando información necesaria para el desarrollo.\n\nSiguiente paso:\n- Procesar las respuestas recibidas para finalizar el flujo y proceder con las pruebas iniciales."
-  },
-  {
-   "nombre": "🎫 Prolusa: Corregir información y respuestas del bot Greenlubs AI",
-   "empresa": "Prolusa",
-   "industria": "Automotriz",
-   "area_l10": "Multiindustria",
-   "etapa": "Ajustes entrega",
-   "tipo": "Ticket",
-   "mrr": 4048.0,
-   "due": "2026-12-04",
-   "due_on": "2026-12-04",
-   "created_at": "2026-11-24T00:16:26.035Z",
-   "created": "2026-11-23",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1220833289035366",
-   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Wendy Gonzalez",
-   "persona_contacto": "wendy.gonzalez@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Calendario citas, Cortex",
-   "atom_id": "I8P9xTZndq14dzf0i2OZ",
-   "deadline_cancelled": null,
-   "complejidad": "Intermedio",
-   "complejidad_nivel": 1,
-   "sla_dias_referencia": 4,
-   "prioridad": "Alta",
-   "puntaje_prioridad": 45.0,
-   "resumen_ticket": "Corregir respuestas erróneas del bot Greenlubs AI para dar información correcta sobre aceites y citas.",
-   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
-   "nota_fecha": "2026-11-27 12:47",
-   "nota_autor": "—",
-   "estado_entrega": "vence_hoy",
-   "dias_restantes": 0,
-   "pausado": false,
-   "discrepancia_fecha": true,
-   "resumen_ia": "Estado actual: Finalizado.\n\nAjustes / avances: Se creó el flujo Greenlubs - AI V3. Se corrigió la distinción entre vehículos, la oferta de productos y viscosidades, la retención de datos del cliente, la confirmación de citas sujeta a validación y la exclusividad de información sobre sucursales y servicios de Greenlubs. Detalles técnicos disponibles en el PDF adjunto al ticket.\n\nBloqueadores / riesgos: Sin dato.\n\nSiguiente paso: El cliente debe realizar pruebas de funcionamiento y confirmar si la tarea está completa."
-  },
-  {
-   "nombre": "🎫 Prolusa: ajustes de migración en bot Super Servicio",
-   "empresa": "Prolusa",
-   "industria": "Automotriz",
-   "area_l10": "Multiindustria",
-   "etapa": "Ajustes entrega",
-   "tipo": "Ticket",
-   "mrr": 4018.0,
-   "due": "2026-12-04",
-   "due_on": "2026-12-04",
-   "created_at": "2026-11-14T00:07:08.295Z",
-   "created": "2026-11-13",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1220536788152859",
-   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Wendy Gonzalez",
-   "persona_contacto": "wendy.gonzalez@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Calendario citas, Cortex, Migración a cortex",
-   "atom_id": "I8P9xTZndq14dzf0i2OZ",
-   "deadline_cancelled": null,
-   "complejidad": "Alto",
-   "complejidad_nivel": 2,
-   "sla_dias_referencia": 6,
-   "prioridad": "Media",
-   "puntaje_prioridad": 30.0,
-   "resumen_ticket": "Actualizar botones y corregir hallazgos en el bot Super Servicio de Cortex según las pruebas.",
-   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
-   "nota_fecha": "2026-11-24 20:10",
-   "nota_autor": "—",
-   "estado_entrega": "vence_hoy",
-   "dias_restantes": 0,
-   "pausado": false,
-   "discrepancia_fecha": true,
-   "resumen_ia": "- Estado actual: Finalizado.\n- Ajustes / avances: Se implementó la personalidad de MIA, botones iniciales, nueva base de conocimiento por sucursal y lógica de agendamiento según servicios. Se corrigieron hallazgos de pruebas internas y de cliente. Se validó el flujo de asignación de asesores tras reportarse una incidencia temporal.\n- Bloqueadores / riesgos: Ninguno. El ticket se encuentra en fase de validación por parte del cliente tras la última entrega.\n- Siguiente paso: Esperar confirmación del cliente para dar por cerrada la tarea tras las pruebas de funcionamiento."
   },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
@@ -1065,45 +986,6 @@
    "resumen_ia": "Ajustar el enrutamiento en Cortex Mega Nova para asignar asesores por región o redirigir a un grupo."
   },
   {
-   "nombre": "🎫 Prolusa: Corregir información y respuestas del bot Greenlubs AI",
-   "empresa": "Prolusa",
-   "industria": "Automotriz",
-   "area_l10": "Multiindustria",
-   "etapa": "Ajustes entrega",
-   "tipo": "Ticket",
-   "mrr": 4048.0,
-   "due": "2026-12-04",
-   "due_on": "2026-12-04",
-   "created_at": "2026-11-24T00:16:26.035Z",
-   "created": "2026-11-23",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1220833289035366",
-   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Wendy Gonzalez",
-   "persona_contacto": "wendy.gonzalez@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Calendario citas, Cortex",
-   "atom_id": "I8P9xTZndq14dzf0i2OZ",
-   "deadline_cancelled": null,
-   "complejidad": "Intermedio",
-   "complejidad_nivel": 1,
-   "sla_dias_referencia": 4,
-   "prioridad": "Alta",
-   "puntaje_prioridad": 45.0,
-   "resumen_ticket": "Corregir respuestas erróneas del bot Greenlubs AI para dar información correcta sobre aceites y citas.",
-   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
-   "nota_fecha": "2026-11-27 12:47",
-   "nota_autor": "—",
-   "estado_entrega": "vence_hoy",
-   "dias_restantes": 0,
-   "pausado": false,
-   "discrepancia_fecha": true,
-   "resumen_ia": "Estado actual: Finalizado.\n\nAjustes / avances: Se creó el flujo Greenlubs - AI V3. Se corrigió la distinción entre vehículos, la oferta de productos y viscosidades, la retención de datos del cliente, la confirmación de citas sujeta a validación y la exclusividad de información sobre sucursales y servicios de Greenlubs. Detalles técnicos disponibles en el PDF adjunto al ticket.\n\nBloqueadores / riesgos: Sin dato.\n\nSiguiente paso: El cliente debe realizar pruebas de funcionamiento y confirmar si la tarea está completa."
-  },
-  {
    "nombre": "🎫 Carbone: Revisar y optimizar nuevo Cortex y WhatsApp Flow",
    "empresa": "Carbone",
    "industria": "Retail / E-commerce",
@@ -1297,45 +1179,6 @@
    "pausado": false,
    "discrepancia_fecha": true,
    "resumen_ia": "Ajustar bot en Cortex para omitir preexistencias en plan dental, asignar propietario único y corregir mensaje SAC"
-  },
-  {
-   "nombre": "🎫 Prolusa: ajustes de migración en bot Super Servicio",
-   "empresa": "Prolusa",
-   "industria": "Automotriz",
-   "area_l10": "Multiindustria",
-   "etapa": "Ajustes entrega",
-   "tipo": "Ticket",
-   "mrr": 4018.0,
-   "due": "2026-12-04",
-   "due_on": "2026-12-04",
-   "created_at": "2026-11-14T00:07:08.295Z",
-   "created": "2026-11-13",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1220536788152859",
-   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Wendy Gonzalez",
-   "persona_contacto": "wendy.gonzalez@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Calendario citas, Cortex, Migración a cortex",
-   "atom_id": "I8P9xTZndq14dzf0i2OZ",
-   "deadline_cancelled": null,
-   "complejidad": "Alto",
-   "complejidad_nivel": 2,
-   "sla_dias_referencia": 6,
-   "prioridad": "Media",
-   "puntaje_prioridad": 30.0,
-   "resumen_ticket": "Actualizar botones y corregir hallazgos en el bot Super Servicio de Cortex según las pruebas.",
-   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
-   "nota_fecha": "2026-11-24 20:10",
-   "nota_autor": "—",
-   "estado_entrega": "vence_hoy",
-   "dias_restantes": 0,
-   "pausado": false,
-   "discrepancia_fecha": true,
-   "resumen_ia": "- Estado actual: Finalizado.\n- Ajustes / avances: Se implementó la personalidad de MIA, botones iniciales, nueva base de conocimiento por sucursal y lógica de agendamiento según servicios. Se corrigieron hallazgos de pruebas internas y de cliente. Se validó el flujo de asignación de asesores tras reportarse una incidencia temporal.\n- Bloqueadores / riesgos: Ninguno. El ticket se encuentra en fase de validación por parte del cliente tras la última entrega.\n- Siguiente paso: Esperar confirmación del cliente para dar por cerrada la tarea tras las pruebas de funcionamiento."
   },
   {
    "nombre": "🎫 Carbone: Crear WhatsApp Flow e integrar con Cortex",
@@ -2306,12 +2149,6 @@
    "completados": 2
   },
   {
-   "nombre": "Wendy Gonzalez",
-   "total": 2,
-   "activos": 2,
-   "completados": 0
-  },
-  {
    "nombre": "Mario Subuyuj",
    "total": 1,
    "activos": 0,
@@ -2341,7 +2178,7 @@
   },
   {
    "semana": "2026-W46",
-   "creados": 4,
+   "creados": 3,
    "resueltos": 3
   },
   {
@@ -2351,7 +2188,7 @@
   },
   {
    "semana": "2026-W48",
-   "creados": 4,
+   "creados": 3,
    "resueltos": 3
   },
   {
@@ -2368,10 +2205,6 @@
   {
    "tipo": "Solicitud de acompañamiento",
    "total": 5
-  },
-  {
-   "tipo": "Ajuste o creación de Prompt, Flujo Flowbuilder",
-   "total": 4
   },
   {
    "tipo": "Nuevo Flujo + integración",
@@ -2391,6 +2224,10 @@
   },
   {
    "tipo": "Validación de APIs, Integración",
+   "total": 2
+  },
+  {
+   "tipo": "Ajuste o creación de Prompt, Flujo Flowbuilder, Integración",
    "total": 2
   }
  ]
