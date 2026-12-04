@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-04 16:21",
+ "generado": "2026-12-04 16:36",
  "meta": {
-  "generado": "2026-12-04 16:21",
+  "generado": "2026-12-04 16:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -10,35 +10,34 @@
   "ai_model": "gemini-3.1-flash-lite"
  },
  "kpis": {
-  "activas": 10,
-  "vencidas": 2,
+  "activas": 9,
+  "vencidas": 1,
   "vence_hoy": 2,
   "por_vencer": 0,
   "pausados": 4,
-  "entregas_7d": 5,
+  "entregas_7d": 6,
   "cumplimiento": 100,
-  "prioridad_alta": 3,
-  "mrr_activo": 20716.0
+  "prioridad_alta": 2,
+  "mrr_activo": 19196.0
  },
  "por_etapa": {
   "Datos faltantes": 4,
   "Espera (interno)": 1,
-  "Ajustes entrega": 3,
+  "Ajustes entrega": 2,
   "Nuevo": 2
  },
  "por_area": {
   "Multiindustria": 4,
-  "Educación & Retail": 6
+  "Educación & Retail": 5
  },
  "por_complejidad": {
-  "Intermedio": 5,
+  "Intermedio": 4,
   "Alto": 3,
   "Muy Alto": 2
  },
  "por_prioridad": {
   "Baja": 4,
   "Media": 3,
-  "Muy Alta": 1,
   "Alta": 2
  },
  "activas": [
@@ -197,45 +196,6 @@
    "pausado": true,
    "discrepancia_fecha": false,
    "resumen_ia": "Estado actual:\n- Etapa de datos faltantes. El cliente ha proporcionado las respuestas pendientes sobre la derivación por sucursal, gestión de comprobantes y cálculo de tarifas.\n\nAjustes / avances:\n- Se definió la lógica de derivación por sucursal (San Francisco, Condado del Rey, Juan Díaz, Transístmica).\n- Se estableció el flujo para comprobantes de pago basado en la asignación de sucursal.\n- Se definió el manejo de tarifas con seguro básico y opciones de coberturas adicionales.\n\nBloqueadores / riesgos:\n- Discrepancia de fecha: El ticket indica entrega el 2026-12-02, pero el cliente sigue enviando información necesaria para el desarrollo.\n\nSiguiente paso:\n- Procesar las respuestas recibidas para finalizar el flujo y proceder con las pruebas iniciales."
-  },
-  {
-   "nombre": "🎫 Saludsa: Ajustes en flujo Plan Dental y enrutamiento",
-   "empresa": "Saludsa",
-   "industria": "Retail / E-commerce",
-   "area_l10": "Educación & Retail",
-   "etapa": "Ajustes entrega",
-   "tipo": "Ticket",
-   "mrr": 1520.0,
-   "due": "2026-12-03",
-   "due_on": "2026-12-03",
-   "created_at": "2026-11-24T21:40:27.781Z",
-   "created": "2026-11-24",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1220884029105031",
-   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder, Integración",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Michael Sancivier",
-   "persona_contacto": "michael.sancivier@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Cortex, Integraciones",
-   "atom_id": "sdpI8zgZb3GhuUIjikgd",
-   "deadline_cancelled": null,
-   "complejidad": "Intermedio",
-   "complejidad_nivel": 1,
-   "sla_dias_referencia": 4,
-   "prioridad": "Muy Alta",
-   "puntaje_prioridad": 75.0,
-   "resumen_ticket": "Corregir cobertura, precios y enrutamiento en el flujo Cortex para evitar reasignación incorrecta de leads recurrentes.",
-   "ultima_nota": "Hola Michael,\nCierro la entrega de los flujos Omega 3.2 y 3.3 con documentación y evidencia.\n**Qué se entrega**\n• Documentación v4: análisis general y documentación técnica (PDF + MD).\n• Excel de pruebas con las 7 corridas del día y el detalle de cada interacción.\n• JSON de los dos agentes publicados.\n• Carpeta de entrega: https://drive.google.com/drive/folders/184J_Q-dsqRb6h7euh1qwa1rt2U1h2NYP\n**Batería de pruebas (04/12, número TST)**\n• Camino feliz dental → calificado, asignación a Campaña Dental 2026.\n• Score NO ACEPTO → se registra la negativa y el flujo cierra normal.\n• Correcciones sobre el resumen (correo y ciudad) → resumen actualizado y mismo contacto en HubSpot, sin duplicar.\n• SAC con cliente actual → mensaje, etapa y tipificación SAC.\n• Opt-out → Rescate.\n• Menor de 18 → salida de menores, Disqualified.\n• Convenios → mensaje de convenios.\n• Sin provincia → mensaje de validación y asignación a clasificación.\n**Correcciones hechas durante la batería**\n• La salida de \"menor de 18\" no existía en el nodo de Solicitud de datos: se agregó.\n• En \"sin provincia\" el agente llamaba a HubSpot antes de salir y no emitía la salida; ahora sale directo.\n**Para avanzar**\n1. Validación de Xandra en el número de pruebas y confirmación del número de producción.\n2. Excluir el contacto de prueba del workflow de HubSpot (nos están llamando por el número de pruebas).\n3. Los dos pendientes que dependen de Xandra: campo de \"datos confirmados\" y Click to WhatsApp.",
-   "nota_fecha": "2026-12-04 16:17",
-   "nota_autor": "Raiti Rosales Plata",
-   "estado_entrega": "vencido",
-   "dias_restantes": -1,
-   "pausado": false,
-   "discrepancia_fecha": true,
-   "resumen_ia": "- Estado actual: Finalizado. Se entregaron los flujos Omega 3.2 y 3.3 con documentación, JSON y evidencia de pruebas.\n- Ajustes / avances: Implementación de enrutamiento, reconocimiento de clientes recurrentes, flujo dental (precios desde $17.67/$35.83, sin preexistencias), resumen de IA, integración con HubSpot y validación de casos especiales (menores de 18, score rechazado, SAC, opt-out).\n- Bloqueadores / riesgos: Discrepancia de fecha: La fecha de entrega oficial es 2026-12-03, pero el cierre técnico ocurrió el 2026-12-04. Riesgo operativo: El contacto de prueba sigue siendo asignado a equipo comercial por un workflow de HubSpot.\n- Siguiente paso: Validación de Xandra, confirmación del número de producción para conectar los flujos y resolución de dependencias pendientes (Click to WhatsApp y campo de datos confirmados)."
   },
   {
    "nombre": "🎫 Prolusa: Corregir información y respuestas del bot Greenlubs AI",
@@ -472,45 +432,6 @@
    "pausado": false,
    "discrepancia_fecha": false,
    "resumen_ia": "Estado actual: Espera (interno).\n\nAjustes / avances:\n- Cortex: Ruta B activa con formulario integrado y envío de datos a N8N.\n- WhatsApp Flow: Versión v2 publicada con 5 pantallas y 9 campos mapeados.\n- N8N: Workflow activo y validado con Google Sheets.\n- Infraestructura: Carpeta de pruebas en Google Drive creada.\n\nBloqueadores / riesgos:\n- Pendiente: Token WhatsApp Cloud API, phone number ID y confirmación de carpeta definitiva en Drive para gestionar documentos.\n- Discrepancia de fecha: La fecha oficial es 2026-12-02, pero se solicita prórroga al 2026-12-10 por ausencia del cliente y feriados.\n\nSiguiente paso: Recibir credenciales y confirmación de carpeta para completar la integración de documentos y finalizar pruebas."
-  },
-  {
-   "nombre": "🎫 Saludsa: Ajustes en flujo Plan Dental y enrutamiento",
-   "empresa": "Saludsa",
-   "industria": "Retail / E-commerce",
-   "area_l10": "Educación & Retail",
-   "etapa": "Ajustes entrega",
-   "tipo": "Ticket",
-   "mrr": 1520.0,
-   "due": "2026-12-03",
-   "due_on": "2026-12-03",
-   "created_at": "2026-11-24T21:40:27.781Z",
-   "created": "2026-11-24",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1220884029105031",
-   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder, Integración",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Michael Sancivier",
-   "persona_contacto": "michael.sancivier@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Cortex, Integraciones",
-   "atom_id": "sdpI8zgZb3GhuUIjikgd",
-   "deadline_cancelled": null,
-   "complejidad": "Intermedio",
-   "complejidad_nivel": 1,
-   "sla_dias_referencia": 4,
-   "prioridad": "Muy Alta",
-   "puntaje_prioridad": 75.0,
-   "resumen_ticket": "Corregir cobertura, precios y enrutamiento en el flujo Cortex para evitar reasignación incorrecta de leads recurrentes.",
-   "ultima_nota": "Hola Michael,\nCierro la entrega de los flujos Omega 3.2 y 3.3 con documentación y evidencia.\n**Qué se entrega**\n• Documentación v4: análisis general y documentación técnica (PDF + MD).\n• Excel de pruebas con las 7 corridas del día y el detalle de cada interacción.\n• JSON de los dos agentes publicados.\n• Carpeta de entrega: https://drive.google.com/drive/folders/184J_Q-dsqRb6h7euh1qwa1rt2U1h2NYP\n**Batería de pruebas (04/12, número TST)**\n• Camino feliz dental → calificado, asignación a Campaña Dental 2026.\n• Score NO ACEPTO → se registra la negativa y el flujo cierra normal.\n• Correcciones sobre el resumen (correo y ciudad) → resumen actualizado y mismo contacto en HubSpot, sin duplicar.\n• SAC con cliente actual → mensaje, etapa y tipificación SAC.\n• Opt-out → Rescate.\n• Menor de 18 → salida de menores, Disqualified.\n• Convenios → mensaje de convenios.\n• Sin provincia → mensaje de validación y asignación a clasificación.\n**Correcciones hechas durante la batería**\n• La salida de \"menor de 18\" no existía en el nodo de Solicitud de datos: se agregó.\n• En \"sin provincia\" el agente llamaba a HubSpot antes de salir y no emitía la salida; ahora sale directo.\n**Para avanzar**\n1. Validación de Xandra en el número de pruebas y confirmación del número de producción.\n2. Excluir el contacto de prueba del workflow de HubSpot (nos están llamando por el número de pruebas).\n3. Los dos pendientes que dependen de Xandra: campo de \"datos confirmados\" y Click to WhatsApp.",
-   "nota_fecha": "2026-12-04 16:17",
-   "nota_autor": "Raiti Rosales Plata",
-   "estado_entrega": "vencido",
-   "dias_restantes": -1,
-   "pausado": false,
-   "discrepancia_fecha": true,
-   "resumen_ia": "- Estado actual: Finalizado. Se entregaron los flujos Omega 3.2 y 3.3 con documentación, JSON y evidencia de pruebas.\n- Ajustes / avances: Implementación de enrutamiento, reconocimiento de clientes recurrentes, flujo dental (precios desde $17.67/$35.83, sin preexistencias), resumen de IA, integración con HubSpot y validación de casos especiales (menores de 18, score rechazado, SAC, opt-out).\n- Bloqueadores / riesgos: Discrepancia de fecha: La fecha de entrega oficial es 2026-12-03, pero el cierre técnico ocurrió el 2026-12-04. Riesgo operativo: El contacto de prueba sigue siendo asignado a equipo comercial por un workflow de HubSpot.\n- Siguiente paso: Validación de Xandra, confirmación del número de producción para conectar los flujos y resolución de dependencias pendientes (Click to WhatsApp y campo de datos confirmados)."
   }
  ],
  "por_vencer": [],
@@ -673,6 +594,45 @@
   }
  ],
  "completadas_7d": [
+  {
+   "nombre": "🎫 Saludsa: Ajustes en flujo Plan Dental y enrutamiento",
+   "empresa": "Saludsa",
+   "industria": "Retail / E-commerce",
+   "area_l10": "Educación & Retail",
+   "etapa": "Primera entrega",
+   "tipo": "Ticket",
+   "mrr": 1520.0,
+   "due": "2026-12-04",
+   "due_on": "2026-12-04",
+   "created_at": "2026-11-24T21:40:27.781Z",
+   "created": "2026-11-24",
+   "completed_at": "2026-12-04T22:23:10.416Z",
+   "completada": "2026-12-04",
+   "gid": "1220884029105031",
+   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder, Integración",
+   "tipo_cliente": "Existente",
+   "ticket_o_proyecto": "Ticket",
+   "solicitante": "Michael Sancivier",
+   "persona_contacto": "michael.sancivier@atomchat.io",
+   "area_solicitante": "CSM",
+   "iniciativas": "Cortex, Integraciones",
+   "atom_id": "sdpI8zgZb3GhuUIjikgd",
+   "deadline_cancelled": null,
+   "complejidad": "Intermedio",
+   "complejidad_nivel": 1,
+   "sla_dias_referencia": 4,
+   "prioridad": "Muy Alta",
+   "puntaje_prioridad": 75.0,
+   "resumen_ticket": "Corregir cobertura, precios y enrutamiento en el flujo Cortex para evitar reasignación incorrecta de leads recurrentes.",
+   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
+   "nota_fecha": "2026-12-04 16:23",
+   "nota_autor": "—",
+   "estado_entrega": "entregado_a_tiempo",
+   "dias_restantes": 0,
+   "pausado": false,
+   "discrepancia_fecha": true,
+   "resumen_ia": "Corregir cobertura, precios y enrutamiento en el flujo Cortex para evitar reasignación incorrecta de leads recurrentes."
+  },
   {
    "nombre": "🎫 Minelab Metal Detectors MX: Configuración de token e integración",
    "empresa": "Minelab Metal Detectors MX",
@@ -1031,15 +991,15 @@
    "empresa": "Saludsa",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "Ajustes entrega",
+   "etapa": "Primera entrega",
    "tipo": "Ticket",
    "mrr": 1520.0,
-   "due": "2026-12-03",
-   "due_on": "2026-12-03",
+   "due": "2026-12-04",
+   "due_on": "2026-12-04",
    "created_at": "2026-11-24T21:40:27.781Z",
    "created": "2026-11-24",
-   "completed_at": "",
-   "completada": "",
+   "completed_at": "2026-12-04T22:23:10.416Z",
+   "completada": "2026-12-04",
    "gid": "1220884029105031",
    "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder, Integración",
    "tipo_cliente": "Existente",
@@ -1056,14 +1016,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 75.0,
    "resumen_ticket": "Corregir cobertura, precios y enrutamiento en el flujo Cortex para evitar reasignación incorrecta de leads recurrentes.",
-   "ultima_nota": "Hola Michael,\nCierro la entrega de los flujos Omega 3.2 y 3.3 con documentación y evidencia.\n**Qué se entrega**\n• Documentación v4: análisis general y documentación técnica (PDF + MD).\n• Excel de pruebas con las 7 corridas del día y el detalle de cada interacción.\n• JSON de los dos agentes publicados.\n• Carpeta de entrega: https://drive.google.com/drive/folders/184J_Q-dsqRb6h7euh1qwa1rt2U1h2NYP\n**Batería de pruebas (04/12, número TST)**\n• Camino feliz dental → calificado, asignación a Campaña Dental 2026.\n• Score NO ACEPTO → se registra la negativa y el flujo cierra normal.\n• Correcciones sobre el resumen (correo y ciudad) → resumen actualizado y mismo contacto en HubSpot, sin duplicar.\n• SAC con cliente actual → mensaje, etapa y tipificación SAC.\n• Opt-out → Rescate.\n• Menor de 18 → salida de menores, Disqualified.\n• Convenios → mensaje de convenios.\n• Sin provincia → mensaje de validación y asignación a clasificación.\n**Correcciones hechas durante la batería**\n• La salida de \"menor de 18\" no existía en el nodo de Solicitud de datos: se agregó.\n• En \"sin provincia\" el agente llamaba a HubSpot antes de salir y no emitía la salida; ahora sale directo.\n**Para avanzar**\n1. Validación de Xandra en el número de pruebas y confirmación del número de producción.\n2. Excluir el contacto de prueba del workflow de HubSpot (nos están llamando por el número de pruebas).\n3. Los dos pendientes que dependen de Xandra: campo de \"datos confirmados\" y Click to WhatsApp.",
-   "nota_fecha": "2026-12-04 16:17",
-   "nota_autor": "Raiti Rosales Plata",
-   "estado_entrega": "vencido",
-   "dias_restantes": -1,
+   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
+   "nota_fecha": "2026-12-04 16:23",
+   "nota_autor": "—",
+   "estado_entrega": "entregado_a_tiempo",
+   "dias_restantes": 0,
    "pausado": false,
    "discrepancia_fecha": true,
-   "resumen_ia": "- Estado actual: Finalizado. Se entregaron los flujos Omega 3.2 y 3.3 con documentación, JSON y evidencia de pruebas.\n- Ajustes / avances: Implementación de enrutamiento, reconocimiento de clientes recurrentes, flujo dental (precios desde $17.67/$35.83, sin preexistencias), resumen de IA, integración con HubSpot y validación de casos especiales (menores de 18, score rechazado, SAC, opt-out).\n- Bloqueadores / riesgos: Discrepancia de fecha: La fecha de entrega oficial es 2026-12-03, pero el cierre técnico ocurrió el 2026-12-04. Riesgo operativo: El contacto de prueba sigue siendo asignado a equipo comercial por un workflow de HubSpot.\n- Siguiente paso: Validación de Xandra, confirmación del número de producción para conectar los flujos y resolución de dependencias pendientes (Click to WhatsApp y campo de datos confirmados)."
+   "resumen_ia": "Corregir cobertura, precios y enrutamiento en el flujo Cortex para evitar reasignación incorrecta de leads recurrentes."
   },
   {
    "nombre": "🎫 Mega Travel: Ajustar enrutamiento de conversaciones en Cortex",
@@ -2318,8 +2278,8 @@
   {
    "nombre": "Michael Sancivier",
    "total": 13,
-   "activos": 5,
-   "completados": 8
+   "activos": 4,
+   "completados": 9
   },
   {
    "nombre": "Jesus Roque",
@@ -2397,7 +2357,7 @@
   {
    "semana": "2026-W49",
    "creados": 3,
-   "resueltos": 4
+   "resueltos": 5
   }
  ],
  "por_tipo": [
