@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-07 13:06",
+ "generado": "2026-12-07 13:36",
  "meta": {
-  "generado": "2026-12-07 13:06",
+  "generado": "2026-12-07 13:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -189,14 +189,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 5.0,
    "resumen_ticket": "Agregar el campo Elementos de pedido desde HubSpot hacia Cortex para contextualizar consultas de compra vigente.",
-   "ultima_nota": "Hola Jesús, gracias por el ticket.\nYa lo revisé y quiero plantearte algo antes de avanzar, porque el requerimiento depende de un permiso que está del lado de Keat.\nQué encontré:\n• La integración actual está funcionando: con los tres números de prueba del ticket (5532324914, 5554379337 y 5518505840) Cortex encuentra al cliente y devuelve su ficha sin problema.\n• Los tres contactos sí tienen pedidos asociados en HubSpot.\n• El detalle de \"Elementos de pedido\" no se puede leer porque la aplicación privada que usa la integración hoy solo tiene permiso de lectura de contactos. Al consultar pedidos y sus elementos, HubSpot responde con error de permisos (403). No es una falla del bot ni del código: es el alcance del token.\nQué necesitamos de Keat:\nHabilitar en la aplicación privada de HubSpot (portal 44101840) la lectura de Pedidos y de Elementos de pedido. Los permisos concretos son:\n• Lectura de pedidos (crm.objects.orders.read)\n• Lectura de elementos de pedido (crm.objects.line_items.read)\nSe hace en HubSpot: Configuración → Integraciones → Aplicaciones privadas → editar la aplicación → agregar los permisos → guardar. Al guardar, HubSpot genera un token nuevo, así que también necesitamos que nos lo compartan por un canal seguro (no por este hilo).\nMientras tanto puedo dejar el ajuste construido, pero la validación con los pedidos reales queda pendiente hasta tener el permiso. El resto de la ficha sigue funcionando igual.\nLa fecha registrada es el 10/12. Si el permiso llega en estos días avanzamos sin problema; si se demora, te aviso por acá para replantearla contigo.\nQuedo atento.",
-   "nota_fecha": "2026-12-07 12:53",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "ok lo voy gestionando con cliente",
+   "nota_fecha": "2026-12-07 13:27",
+   "nota_autor": "Jesus Roque",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: Se confirmó que la integración actual funciona correctamente para la lectura de contactos. Se identificó que el acceso a Elementos de pedido requiere permisos adicionales en la aplicación privada de HubSpot (crm.objects.orders.read y crm.objects.line_items.read).\nBloqueadores / riesgos: Falta de permisos en HubSpot y recepción del nuevo token de acceso. Discrepancia de fecha: El ticket indica 2026-12-10, pero el equipo técnico advierte que si los permisos se demoran, la fecha deberá replantearse.\nSiguiente paso: Keat debe habilitar los permisos en HubSpot, generar el nuevo token y compartirlo por un canal seguro. El equipo técnico avanzará con el ajuste mientras espera la configuración."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: Se confirmó que la integración funciona correctamente con los contactos de prueba. Se identificó que el requerimiento depende de habilitar permisos específicos (crm.objects.orders.read y crm.objects.line_items.read) en la aplicación privada de HubSpot del cliente.\nBloqueadores / riesgos: Falta de permisos en la aplicación privada de HubSpot y recepción del nuevo token. Discrepancia de fecha: El comentario menciona que si el permiso se demora, se deberá replantear la fecha de entrega del 10/12.\nSiguiente paso: El cliente (Jesús Roque) gestionará la habilitación de permisos y el envío del nuevo token por canal seguro."
   },
   {
    "nombre": "🎫 Minelab Metal Detectors MX: Configuración de token e integración",
@@ -349,14 +349,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 5.0,
    "resumen_ticket": "Agregar el campo Elementos de pedido desde HubSpot hacia Cortex para contextualizar consultas de compra vigente.",
-   "ultima_nota": "Hola Jesús, gracias por el ticket.\nYa lo revisé y quiero plantearte algo antes de avanzar, porque el requerimiento depende de un permiso que está del lado de Keat.\nQué encontré:\n• La integración actual está funcionando: con los tres números de prueba del ticket (5532324914, 5554379337 y 5518505840) Cortex encuentra al cliente y devuelve su ficha sin problema.\n• Los tres contactos sí tienen pedidos asociados en HubSpot.\n• El detalle de \"Elementos de pedido\" no se puede leer porque la aplicación privada que usa la integración hoy solo tiene permiso de lectura de contactos. Al consultar pedidos y sus elementos, HubSpot responde con error de permisos (403). No es una falla del bot ni del código: es el alcance del token.\nQué necesitamos de Keat:\nHabilitar en la aplicación privada de HubSpot (portal 44101840) la lectura de Pedidos y de Elementos de pedido. Los permisos concretos son:\n• Lectura de pedidos (crm.objects.orders.read)\n• Lectura de elementos de pedido (crm.objects.line_items.read)\nSe hace en HubSpot: Configuración → Integraciones → Aplicaciones privadas → editar la aplicación → agregar los permisos → guardar. Al guardar, HubSpot genera un token nuevo, así que también necesitamos que nos lo compartan por un canal seguro (no por este hilo).\nMientras tanto puedo dejar el ajuste construido, pero la validación con los pedidos reales queda pendiente hasta tener el permiso. El resto de la ficha sigue funcionando igual.\nLa fecha registrada es el 10/12. Si el permiso llega en estos días avanzamos sin problema; si se demora, te aviso por acá para replantearla contigo.\nQuedo atento.",
-   "nota_fecha": "2026-12-07 12:53",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "ok lo voy gestionando con cliente",
+   "nota_fecha": "2026-12-07 13:27",
+   "nota_autor": "Jesus Roque",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: Se confirmó que la integración actual funciona correctamente para la lectura de contactos. Se identificó que el acceso a Elementos de pedido requiere permisos adicionales en la aplicación privada de HubSpot (crm.objects.orders.read y crm.objects.line_items.read).\nBloqueadores / riesgos: Falta de permisos en HubSpot y recepción del nuevo token de acceso. Discrepancia de fecha: El ticket indica 2026-12-10, pero el equipo técnico advierte que si los permisos se demoran, la fecha deberá replantearse.\nSiguiente paso: Keat debe habilitar los permisos en HubSpot, generar el nuevo token y compartirlo por un canal seguro. El equipo técnico avanzará con el ajuste mientras espera la configuración."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: Se confirmó que la integración funciona correctamente con los contactos de prueba. Se identificó que el requerimiento depende de habilitar permisos específicos (crm.objects.orders.read y crm.objects.line_items.read) en la aplicación privada de HubSpot del cliente.\nBloqueadores / riesgos: Falta de permisos en la aplicación privada de HubSpot y recepción del nuevo token. Discrepancia de fecha: El comentario menciona que si el permiso se demora, se deberá replantear la fecha de entrega del 10/12.\nSiguiente paso: El cliente (Jesús Roque) gestionará la habilitación de permisos y el envío del nuevo token por canal seguro."
   },
   {
    "nombre": "🎫 Minelab Metal Detectors MX: Configuración de token e integración",
@@ -823,14 +823,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 5.0,
    "resumen_ticket": "Agregar el campo Elementos de pedido desde HubSpot hacia Cortex para contextualizar consultas de compra vigente.",
-   "ultima_nota": "Hola Jesús, gracias por el ticket.\nYa lo revisé y quiero plantearte algo antes de avanzar, porque el requerimiento depende de un permiso que está del lado de Keat.\nQué encontré:\n• La integración actual está funcionando: con los tres números de prueba del ticket (5532324914, 5554379337 y 5518505840) Cortex encuentra al cliente y devuelve su ficha sin problema.\n• Los tres contactos sí tienen pedidos asociados en HubSpot.\n• El detalle de \"Elementos de pedido\" no se puede leer porque la aplicación privada que usa la integración hoy solo tiene permiso de lectura de contactos. Al consultar pedidos y sus elementos, HubSpot responde con error de permisos (403). No es una falla del bot ni del código: es el alcance del token.\nQué necesitamos de Keat:\nHabilitar en la aplicación privada de HubSpot (portal 44101840) la lectura de Pedidos y de Elementos de pedido. Los permisos concretos son:\n• Lectura de pedidos (crm.objects.orders.read)\n• Lectura de elementos de pedido (crm.objects.line_items.read)\nSe hace en HubSpot: Configuración → Integraciones → Aplicaciones privadas → editar la aplicación → agregar los permisos → guardar. Al guardar, HubSpot genera un token nuevo, así que también necesitamos que nos lo compartan por un canal seguro (no por este hilo).\nMientras tanto puedo dejar el ajuste construido, pero la validación con los pedidos reales queda pendiente hasta tener el permiso. El resto de la ficha sigue funcionando igual.\nLa fecha registrada es el 10/12. Si el permiso llega en estos días avanzamos sin problema; si se demora, te aviso por acá para replantearla contigo.\nQuedo atento.",
-   "nota_fecha": "2026-12-07 12:53",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "ok lo voy gestionando con cliente",
+   "nota_fecha": "2026-12-07 13:27",
+   "nota_autor": "Jesus Roque",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: Se confirmó que la integración actual funciona correctamente para la lectura de contactos. Se identificó que el acceso a Elementos de pedido requiere permisos adicionales en la aplicación privada de HubSpot (crm.objects.orders.read y crm.objects.line_items.read).\nBloqueadores / riesgos: Falta de permisos en HubSpot y recepción del nuevo token de acceso. Discrepancia de fecha: El ticket indica 2026-12-10, pero el equipo técnico advierte que si los permisos se demoran, la fecha deberá replantearse.\nSiguiente paso: Keat debe habilitar los permisos en HubSpot, generar el nuevo token y compartirlo por un canal seguro. El equipo técnico avanzará con el ajuste mientras espera la configuración."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: Se confirmó que la integración funciona correctamente con los contactos de prueba. Se identificó que el requerimiento depende de habilitar permisos específicos (crm.objects.orders.read y crm.objects.line_items.read) en la aplicación privada de HubSpot del cliente.\nBloqueadores / riesgos: Falta de permisos en la aplicación privada de HubSpot y recepción del nuevo token. Discrepancia de fecha: El comentario menciona que si el permiso se demora, se deberá replantear la fecha de entrega del 10/12.\nSiguiente paso: El cliente (Jesús Roque) gestionará la habilitación de permisos y el envío del nuevo token por canal seguro."
   },
   {
    "nombre": "🎫 Seguros el Potosi: Migrar validaciones a WhatsApp Flows",
