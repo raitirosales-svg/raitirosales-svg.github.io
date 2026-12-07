@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-07 15:06",
+ "generado": "2026-12-07 17:06",
  "meta": {
-  "generado": "2026-12-07 15:06",
+  "generado": "2026-12-07 17:06",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -110,14 +110,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Migrar bot Megy a Cortex e integrar SiteLink para automatizar cotizaciones e inventario en tiempo real.",
-   "ultima_nota": "Buen dia amigo, \n espero estes bien!\nMe ajudas con Mega Storage, les conecte el numero para hacer pruebas, las respuestas que te pase ya estan implementadas?",
-   "nota_fecha": "2026-12-07 11:24",
-   "nota_autor": "Michael Sancivier",
+   "ultima_nota": "Hola Michael, te comparto el estado de Megy.\n*1. Respuestas de asignación (3-dic): implementadas y probadas.*\nProbamos en WhatsApp, un caso por sede con cliente activo y cobro:\n• Condado del Rey → Mega Condado Del Rey (Yuri Rivera)\n• Juan Díaz → Mega Juan Diaz (Monica García)\n• San Francisco → Mega San Francisco (Rafael López)\n• Transístmica → Mega Transístmica (Eduardo Pino)\nTambién probamos el comprobante: enviamos una imagen de transferencia (Banco General, B/. 38.52, referencia 123456789, sucursal Juan Díaz) y el bot la leyó y asignó a Mega Juan Diaz, dejando el campo Sucursal = Juan Díaz.\nPuedes ver la conversación completa aquí: https://app.atomchat.io/inbox/110yJbUGaDLogESUXKnK\n*2. Coberturas:* el bot ya indica que hay opciones además del básico de $7, que se puede usar póliza propia y ofrece un asesor. El detalle de planes y precios no está en la documentación que tenemos: sale de SiteLink (InsuranceCoverageRetrieve_V3), así que no necesitamos que lo transcribas; se activa con la API License Key.\n*3. Base de conocimiento:* probamos horarios, requisitos, materiales de embalaje (con precios), cotización y política de cancelación. Todas las respuestas coinciden con la información validada.\n*4. SiteLink:* volvimos a probar la API con el usuario que nos diste. El usuario y la contraseña son aceptados; el rechazo es -89 Invalid API License Key. La key se crea en apilcensekey.sitelink.com y el usuario se habilita en Corporate Control › API Users and Rights (nivel API Aggregator), quedando Atom:::LA-KEY. Es lo único que falta para precios, disponibilidad y coberturas en tiempo real.\nMientras llega, el bot opera con el catálogo Octubre 26 y el enrutamiento por sede ya está funcionando.\nQuedo atento a la key para activar la fase 2.",
+   "nota_fecha": "2026-12-07 17:04",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "vencido",
    "dias_restantes": -3,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Datos faltantes.\n- Ajustes / avances: Se ha definido la lógica de derivación por cobros y comprobantes de pago basada en sucursales (San Francisco, Condado del Rey, Juan Díaz, Transístmica). Se estableció el flujo para el cálculo de tarifas incluyendo seguro básico y opciones de coberturas adicionales.\n- Bloqueadores / riesgos: El ticket se encuentra en etapa de datos faltantes. Discrepancia de fecha: La fecha de entrega oficial es 2026-12-02, pero el proyecto sigue en desarrollo tras la recepción de respuestas del cliente el 2026-12-02.\n- Siguiente paso: Confirmar si las respuestas implementadas por el cliente ya están integradas en el flujo y proceder con las pruebas iniciales."
+   "resumen_ia": "Estado actual: En fase de pruebas y configuración. El flujo de Megy está operativo con enrutamiento por sede y base de conocimiento validada.\n\nAjustes / avances: Se implementaron y probaron las derivaciones por cobros y comprobantes de pago por sucursal. El bot ya ofrece opciones de cobertura de seguro.\n\nBloqueadores / riesgos: Falta la API License Key válida para SiteLink. Actualmente, la integración arroja el error -89 Invalid API License Key, lo que impide obtener precios, disponibilidad y coberturas en tiempo real. Discrepancia de fecha: La entrega estaba proyectada para el 25/11/2026; el ticket sigue abierto.\n\nSiguiente paso: El cliente debe gestionar y proporcionar la API License Key correcta para activar la fase 2."
   },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
@@ -467,14 +467,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Migrar bot Megy a Cortex e integrar SiteLink para automatizar cotizaciones e inventario en tiempo real.",
-   "ultima_nota": "Buen dia amigo, \n espero estes bien!\nMe ajudas con Mega Storage, les conecte el numero para hacer pruebas, las respuestas que te pase ya estan implementadas?",
-   "nota_fecha": "2026-12-07 11:24",
-   "nota_autor": "Michael Sancivier",
+   "ultima_nota": "Hola Michael, te comparto el estado de Megy.\n*1. Respuestas de asignación (3-dic): implementadas y probadas.*\nProbamos en WhatsApp, un caso por sede con cliente activo y cobro:\n• Condado del Rey → Mega Condado Del Rey (Yuri Rivera)\n• Juan Díaz → Mega Juan Diaz (Monica García)\n• San Francisco → Mega San Francisco (Rafael López)\n• Transístmica → Mega Transístmica (Eduardo Pino)\nTambién probamos el comprobante: enviamos una imagen de transferencia (Banco General, B/. 38.52, referencia 123456789, sucursal Juan Díaz) y el bot la leyó y asignó a Mega Juan Diaz, dejando el campo Sucursal = Juan Díaz.\nPuedes ver la conversación completa aquí: https://app.atomchat.io/inbox/110yJbUGaDLogESUXKnK\n*2. Coberturas:* el bot ya indica que hay opciones además del básico de $7, que se puede usar póliza propia y ofrece un asesor. El detalle de planes y precios no está en la documentación que tenemos: sale de SiteLink (InsuranceCoverageRetrieve_V3), así que no necesitamos que lo transcribas; se activa con la API License Key.\n*3. Base de conocimiento:* probamos horarios, requisitos, materiales de embalaje (con precios), cotización y política de cancelación. Todas las respuestas coinciden con la información validada.\n*4. SiteLink:* volvimos a probar la API con el usuario que nos diste. El usuario y la contraseña son aceptados; el rechazo es -89 Invalid API License Key. La key se crea en apilcensekey.sitelink.com y el usuario se habilita en Corporate Control › API Users and Rights (nivel API Aggregator), quedando Atom:::LA-KEY. Es lo único que falta para precios, disponibilidad y coberturas en tiempo real.\nMientras llega, el bot opera con el catálogo Octubre 26 y el enrutamiento por sede ya está funcionando.\nQuedo atento a la key para activar la fase 2.",
+   "nota_fecha": "2026-12-07 17:04",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "vencido",
    "dias_restantes": -3,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Datos faltantes.\n- Ajustes / avances: Se ha definido la lógica de derivación por cobros y comprobantes de pago basada en sucursales (San Francisco, Condado del Rey, Juan Díaz, Transístmica). Se estableció el flujo para el cálculo de tarifas incluyendo seguro básico y opciones de coberturas adicionales.\n- Bloqueadores / riesgos: El ticket se encuentra en etapa de datos faltantes. Discrepancia de fecha: La fecha de entrega oficial es 2026-12-02, pero el proyecto sigue en desarrollo tras la recepción de respuestas del cliente el 2026-12-02.\n- Siguiente paso: Confirmar si las respuestas implementadas por el cliente ya están integradas en el flujo y proceder con las pruebas iniciales."
+   "resumen_ia": "Estado actual: En fase de pruebas y configuración. El flujo de Megy está operativo con enrutamiento por sede y base de conocimiento validada.\n\nAjustes / avances: Se implementaron y probaron las derivaciones por cobros y comprobantes de pago por sucursal. El bot ya ofrece opciones de cobertura de seguro.\n\nBloqueadores / riesgos: Falta la API License Key válida para SiteLink. Actualmente, la integración arroja el error -89 Invalid API License Key, lo que impide obtener precios, disponibilidad y coberturas en tiempo real. Discrepancia de fecha: La entrega estaba proyectada para el 25/11/2026; el ticket sigue abierto.\n\nSiguiente paso: El cliente debe gestionar y proporcionar la API License Key correcta para activar la fase 2."
   },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
@@ -1407,14 +1407,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Migrar bot Megy a Cortex e integrar SiteLink para automatizar cotizaciones e inventario en tiempo real.",
-   "ultima_nota": "Buen dia amigo, \n espero estes bien!\nMe ajudas con Mega Storage, les conecte el numero para hacer pruebas, las respuestas que te pase ya estan implementadas?",
-   "nota_fecha": "2026-12-07 11:24",
-   "nota_autor": "Michael Sancivier",
+   "ultima_nota": "Hola Michael, te comparto el estado de Megy.\n*1. Respuestas de asignación (3-dic): implementadas y probadas.*\nProbamos en WhatsApp, un caso por sede con cliente activo y cobro:\n• Condado del Rey → Mega Condado Del Rey (Yuri Rivera)\n• Juan Díaz → Mega Juan Diaz (Monica García)\n• San Francisco → Mega San Francisco (Rafael López)\n• Transístmica → Mega Transístmica (Eduardo Pino)\nTambién probamos el comprobante: enviamos una imagen de transferencia (Banco General, B/. 38.52, referencia 123456789, sucursal Juan Díaz) y el bot la leyó y asignó a Mega Juan Diaz, dejando el campo Sucursal = Juan Díaz.\nPuedes ver la conversación completa aquí: https://app.atomchat.io/inbox/110yJbUGaDLogESUXKnK\n*2. Coberturas:* el bot ya indica que hay opciones además del básico de $7, que se puede usar póliza propia y ofrece un asesor. El detalle de planes y precios no está en la documentación que tenemos: sale de SiteLink (InsuranceCoverageRetrieve_V3), así que no necesitamos que lo transcribas; se activa con la API License Key.\n*3. Base de conocimiento:* probamos horarios, requisitos, materiales de embalaje (con precios), cotización y política de cancelación. Todas las respuestas coinciden con la información validada.\n*4. SiteLink:* volvimos a probar la API con el usuario que nos diste. El usuario y la contraseña son aceptados; el rechazo es -89 Invalid API License Key. La key se crea en apilcensekey.sitelink.com y el usuario se habilita en Corporate Control › API Users and Rights (nivel API Aggregator), quedando Atom:::LA-KEY. Es lo único que falta para precios, disponibilidad y coberturas en tiempo real.\nMientras llega, el bot opera con el catálogo Octubre 26 y el enrutamiento por sede ya está funcionando.\nQuedo atento a la key para activar la fase 2.",
+   "nota_fecha": "2026-12-07 17:04",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "vencido",
    "dias_restantes": -3,
    "pausado": true,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Datos faltantes.\n- Ajustes / avances: Se ha definido la lógica de derivación por cobros y comprobantes de pago basada en sucursales (San Francisco, Condado del Rey, Juan Díaz, Transístmica). Se estableció el flujo para el cálculo de tarifas incluyendo seguro básico y opciones de coberturas adicionales.\n- Bloqueadores / riesgos: El ticket se encuentra en etapa de datos faltantes. Discrepancia de fecha: La fecha de entrega oficial es 2026-12-02, pero el proyecto sigue en desarrollo tras la recepción de respuestas del cliente el 2026-12-02.\n- Siguiente paso: Confirmar si las respuestas implementadas por el cliente ya están integradas en el flujo y proceder con las pruebas iniciales."
+   "resumen_ia": "Estado actual: En fase de pruebas y configuración. El flujo de Megy está operativo con enrutamiento por sede y base de conocimiento validada.\n\nAjustes / avances: Se implementaron y probaron las derivaciones por cobros y comprobantes de pago por sucursal. El bot ya ofrece opciones de cobertura de seguro.\n\nBloqueadores / riesgos: Falta la API License Key válida para SiteLink. Actualmente, la integración arroja el error -89 Invalid API License Key, lo que impide obtener precios, disponibilidad y coberturas en tiempo real. Discrepancia de fecha: La entrega estaba proyectada para el 25/11/2026; el ticket sigue abierto.\n\nSiguiente paso: El cliente debe gestionar y proporcionar la API License Key correcta para activar la fase 2."
   },
   {
    "nombre": "🎫 MEGA Storage: Migración a Cortex e integración con SiteLink",
