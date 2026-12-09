@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-09 09:51",
+ "generado": "2026-12-09 10:36",
  "meta": {
-  "generado": "2026-12-09 09:51",
+  "generado": "2026-12-09 10:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -10,34 +10,33 @@
   "ai_model": "gemini-3.1-flash-lite"
  },
  "kpis": {
-  "activas": 5,
+  "activas": 4,
   "vencidas": 2,
   "vence_hoy": 0,
-  "por_vencer": 2,
+  "por_vencer": 1,
   "pausados": 1,
-  "entregas_7d": 4,
-  "cumplimiento": 50,
+  "entregas_7d": 5,
+  "cumplimiento": 60,
   "prioridad_alta": 0,
-  "mrr_activo": 7694.5
+  "mrr_activo": 7040.0
  },
  "por_etapa": {
   "Espera (interno)": 1,
   "En proceso": 1,
   "Datos faltantes": 1,
-  "Ajustes entrega": 1,
   "Primer respuesta": 1
  },
  "por_area": {
-  "Educación & Retail": 4,
+  "Educación & Retail": 3,
   "Multiindustria": 1
  },
  "por_complejidad": {
   "Alto": 2,
   "Muy Alto": 1,
-  "Intermedio": 2
+  "Intermedio": 1
  },
  "por_prioridad": {
-  "Media": 3,
+  "Media": 2,
   "Baja": 2
  },
  "activas": [
@@ -157,45 +156,6 @@
    "pausado": true,
    "discrepancia_fecha": false,
    "resumen_ia": "Estado actual: Datos faltantes.\nAjustes / avances: Se confirmó que la integración actual funciona correctamente para la lectura de contactos. El desarrollo del ajuste está pendiente de ejecución.\nBloqueadores / riesgos: La aplicación privada de HubSpot carece de permisos para leer pedidos y elementos de pedido (error 403). Se requiere que el cliente habilite los permisos crm.objects.orders.read y crm.objects.line_items.read, y comparta el nuevo token de forma segura. Discrepancia de fecha: El ticket está en etapa de datos faltantes y el cliente debe gestionar permisos, lo que podría afectar la entrega del 2026-12-10.\nSiguiente paso: El cliente gestionará la actualización de permisos y el envío del nuevo token."
-  },
-  {
-   "nombre": "🎫 Minelab Metal Detectors MX: Configuración de token e integración",
-   "empresa": "Minelab Metal Detectors MX",
-   "industria": "Retail / E-commerce",
-   "area_l10": "Educación & Retail",
-   "etapa": "Ajustes entrega",
-   "tipo": "Ticket",
-   "mrr": 654.5,
-   "due": "2026-12-10",
-   "due_on": "2026-12-10",
-   "created_at": "2026-11-19T15:51:50.883Z",
-   "created": "2026-11-19",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1220713557813748",
-   "tipo_solicitud": "Validación de APIs, Integración",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Michael Sancivier",
-   "persona_contacto": "michael.sancivier@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Integraciones",
-   "atom_id": "28DAj6uou7YAHSplo3EP",
-   "deadline_cancelled": null,
-   "complejidad": "Intermedio",
-   "complejidad_nivel": 1,
-   "sla_dias_referencia": 4,
-   "prioridad": "Media",
-   "puntaje_prioridad": 25.0,
-   "resumen_ticket": "Configurar el token de staging en la integración WhatsApp BOT V4 para avanzar hacia producción.",
-   "ultima_nota": "Hola Michael 👋\nAdjunto el documento con las respuestas de seguridad y el análisis de volumen que pidió Minelab para habilitar el acceso a producción. Va en los tres idiomas, con el mismo contenido:\n• Español · Respuestas de seguridad y volumen\n• English · Security responses and volume\n• Português · Respostas de segurança e volume\nQué responde: IP de salida (35.202.158.36), TLS, endpoints, tipo de autenticación (Bearer), frecuencia de uso y volumen estimado con datos reales del canal de WhatsApp de México (1.381 conversaciones en 30 días).\nCuando Minelab confirme la habilitación de la IP, corremos la prueba de punta a punta y cerramos con la evidencia.\nGracias 🙌",
-   "nota_fecha": "2026-12-07 11:35",
-   "nota_autor": "Raiti Rosales Plata",
-   "estado_entrega": "por_vencer",
-   "dias_restantes": 1,
-   "pausado": false,
-   "discrepancia_fecha": true,
-   "resumen_ia": "Estado actual: Ajustes entrega.\n\nAjustes / avances:\n- Token de producción cargado y validado; consultas de estado de pedido y links de pago responden correctamente desde la IP de salida de Atom.\n- Flujo publicado y conectado al número de pruebas.\n- Documentación de seguridad y análisis de volumen entregada al cliente.\n\nBloqueadores / riesgos:\n- Pendiente confirmación de Minelab sobre la habilitación de la IP 35.202.158.36.\n- Se requiere un pedido real de prueba (número de pedido y correo) para validar la consulta de estado de pedido.\n- Discrepancia de fecha: El ticket indica entrega el 2026-12-10, pero el equipo técnico reporta que el cierre depende de la habilitación de la IP y pruebas finales de punta a punta.\n\nSiguiente paso:\n- Realizar pruebas completas de flujo (ventas, garantías, posventa) y ejecutar la prueba de punta a punta una vez habilitada la IP por el cliente."
   },
   {
    "nombre": "🎫 Seguros el Potosi: Migrar validaciones a WhatsApp Flows",
@@ -319,45 +279,6 @@
  ],
  "por_vencer": [
   {
-   "nombre": "🎫 Minelab Metal Detectors MX: Configuración de token e integración",
-   "empresa": "Minelab Metal Detectors MX",
-   "industria": "Retail / E-commerce",
-   "area_l10": "Educación & Retail",
-   "etapa": "Ajustes entrega",
-   "tipo": "Ticket",
-   "mrr": 654.5,
-   "due": "2026-12-10",
-   "due_on": "2026-12-10",
-   "created_at": "2026-11-19T15:51:50.883Z",
-   "created": "2026-11-19",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1220713557813748",
-   "tipo_solicitud": "Validación de APIs, Integración",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Michael Sancivier",
-   "persona_contacto": "michael.sancivier@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Integraciones",
-   "atom_id": "28DAj6uou7YAHSplo3EP",
-   "deadline_cancelled": null,
-   "complejidad": "Intermedio",
-   "complejidad_nivel": 1,
-   "sla_dias_referencia": 4,
-   "prioridad": "Media",
-   "puntaje_prioridad": 25.0,
-   "resumen_ticket": "Configurar el token de staging en la integración WhatsApp BOT V4 para avanzar hacia producción.",
-   "ultima_nota": "Hola Michael 👋\nAdjunto el documento con las respuestas de seguridad y el análisis de volumen que pidió Minelab para habilitar el acceso a producción. Va en los tres idiomas, con el mismo contenido:\n• Español · Respuestas de seguridad y volumen\n• English · Security responses and volume\n• Português · Respostas de segurança e volume\nQué responde: IP de salida (35.202.158.36), TLS, endpoints, tipo de autenticación (Bearer), frecuencia de uso y volumen estimado con datos reales del canal de WhatsApp de México (1.381 conversaciones en 30 días).\nCuando Minelab confirme la habilitación de la IP, corremos la prueba de punta a punta y cerramos con la evidencia.\nGracias 🙌",
-   "nota_fecha": "2026-12-07 11:35",
-   "nota_autor": "Raiti Rosales Plata",
-   "estado_entrega": "por_vencer",
-   "dias_restantes": 1,
-   "pausado": false,
-   "discrepancia_fecha": true,
-   "resumen_ia": "Estado actual: Ajustes entrega.\n\nAjustes / avances:\n- Token de producción cargado y validado; consultas de estado de pedido y links de pago responden correctamente desde la IP de salida de Atom.\n- Flujo publicado y conectado al número de pruebas.\n- Documentación de seguridad y análisis de volumen entregada al cliente.\n\nBloqueadores / riesgos:\n- Pendiente confirmación de Minelab sobre la habilitación de la IP 35.202.158.36.\n- Se requiere un pedido real de prueba (número de pedido y correo) para validar la consulta de estado de pedido.\n- Discrepancia de fecha: El ticket indica entrega el 2026-12-10, pero el equipo técnico reporta que el cierre depende de la habilitación de la IP y pruebas finales de punta a punta.\n\nSiguiente paso:\n- Realizar pruebas completas de flujo (ventas, garantías, posventa) y ejecutar la prueba de punta a punta una vez habilitada la IP por el cliente."
-  },
-  {
    "nombre": "🎫 Seguros el Potosi: Migrar validaciones a WhatsApp Flows",
    "empresa": "Seguros el Potosi",
    "industria": "Seguros",
@@ -439,6 +360,45 @@
   }
  ],
  "completadas_7d": [
+  {
+   "nombre": "🎫 Minelab Metal Detectors MX: Configuración de token e integración",
+   "empresa": "Minelab Metal Detectors MX",
+   "industria": "Retail / E-commerce",
+   "area_l10": "Educación & Retail",
+   "etapa": "Primera entrega",
+   "tipo": "Ticket",
+   "mrr": 654.5,
+   "due": "2026-12-10",
+   "due_on": "2026-12-10",
+   "created_at": "2026-11-19T15:51:50.883Z",
+   "created": "2026-11-19",
+   "completed_at": "2026-12-09T16:26:40.656Z",
+   "completada": "2026-12-09",
+   "gid": "1220713557813748",
+   "tipo_solicitud": "Validación de APIs, Integración",
+   "tipo_cliente": "Existente",
+   "ticket_o_proyecto": "Ticket",
+   "solicitante": "Michael Sancivier",
+   "persona_contacto": "michael.sancivier@atomchat.io",
+   "area_solicitante": "CSM",
+   "iniciativas": "Integraciones",
+   "atom_id": "28DAj6uou7YAHSplo3EP",
+   "deadline_cancelled": null,
+   "complejidad": "Intermedio",
+   "complejidad_nivel": 1,
+   "sla_dias_referencia": 4,
+   "prioridad": "Media",
+   "puntaje_prioridad": 25.0,
+   "resumen_ticket": "Configurar el token de staging en la integración WhatsApp BOT V4 para avanzar hacia producción.",
+   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
+   "nota_fecha": "2026-12-09 10:26",
+   "nota_autor": "—",
+   "estado_entrega": "entregado_a_tiempo",
+   "dias_restantes": 0,
+   "pausado": false,
+   "discrepancia_fecha": true,
+   "resumen_ia": "Configurar el token de staging en la integración WhatsApp BOT V4 para avanzar hacia producción."
+  },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
    "empresa": "Saludsa",
@@ -914,15 +874,15 @@
    "empresa": "Minelab Metal Detectors MX",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "Ajustes entrega",
+   "etapa": "Primera entrega",
    "tipo": "Ticket",
    "mrr": 654.5,
    "due": "2026-12-10",
    "due_on": "2026-12-10",
    "created_at": "2026-11-19T15:51:50.883Z",
    "created": "2026-11-19",
-   "completed_at": "",
-   "completada": "",
+   "completed_at": "2026-12-09T16:26:40.656Z",
+   "completada": "2026-12-09",
    "gid": "1220713557813748",
    "tipo_solicitud": "Validación de APIs, Integración",
    "tipo_cliente": "Existente",
@@ -939,14 +899,14 @@
    "prioridad": "Media",
    "puntaje_prioridad": 25.0,
    "resumen_ticket": "Configurar el token de staging en la integración WhatsApp BOT V4 para avanzar hacia producción.",
-   "ultima_nota": "Hola Michael 👋\nAdjunto el documento con las respuestas de seguridad y el análisis de volumen que pidió Minelab para habilitar el acceso a producción. Va en los tres idiomas, con el mismo contenido:\n• Español · Respuestas de seguridad y volumen\n• English · Security responses and volume\n• Português · Respostas de segurança e volume\nQué responde: IP de salida (35.202.158.36), TLS, endpoints, tipo de autenticación (Bearer), frecuencia de uso y volumen estimado con datos reales del canal de WhatsApp de México (1.381 conversaciones en 30 días).\nCuando Minelab confirme la habilitación de la IP, corremos la prueba de punta a punta y cerramos con la evidencia.\nGracias 🙌",
-   "nota_fecha": "2026-12-07 11:35",
-   "nota_autor": "Raiti Rosales Plata",
-   "estado_entrega": "por_vencer",
-   "dias_restantes": 1,
+   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
+   "nota_fecha": "2026-12-09 10:26",
+   "nota_autor": "—",
+   "estado_entrega": "entregado_a_tiempo",
+   "dias_restantes": 0,
    "pausado": false,
    "discrepancia_fecha": true,
-   "resumen_ia": "Estado actual: Ajustes entrega.\n\nAjustes / avances:\n- Token de producción cargado y validado; consultas de estado de pedido y links de pago responden correctamente desde la IP de salida de Atom.\n- Flujo publicado y conectado al número de pruebas.\n- Documentación de seguridad y análisis de volumen entregada al cliente.\n\nBloqueadores / riesgos:\n- Pendiente confirmación de Minelab sobre la habilitación de la IP 35.202.158.36.\n- Se requiere un pedido real de prueba (número de pedido y correo) para validar la consulta de estado de pedido.\n- Discrepancia de fecha: El ticket indica entrega el 2026-12-10, pero el equipo técnico reporta que el cierre depende de la habilitación de la IP y pruebas finales de punta a punta.\n\nSiguiente paso:\n- Realizar pruebas completas de flujo (ventas, garantías, posventa) y ejecutar la prueba de punta a punta una vez habilitada la IP por el cliente."
+   "resumen_ia": "Configurar el token de staging en la integración WhatsApp BOT V4 para avanzar hacia producción."
   },
   {
    "nombre": "🎫 Nimac: Realizar ajustes finos en bot Cortex NIMAC V2",
@@ -1928,8 +1888,8 @@
   {
    "nombre": "Michael Sancivier",
    "total": 13,
-   "activos": 3,
-   "completados": 10
+   "activos": 2,
+   "completados": 11
   },
   {
    "nombre": "Jesus Roque",
@@ -2001,7 +1961,7 @@
   {
    "semana": "2026-W50",
    "creados": 0,
-   "resueltos": 1
+   "resueltos": 2
   }
  ],
  "por_tipo": [
