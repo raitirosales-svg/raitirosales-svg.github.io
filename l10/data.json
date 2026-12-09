@@ -1,41 +1,43 @@
 {
- "generado": "2026-12-09 11:06",
+ "generado": "2026-12-09 11:21",
  "meta": {
-  "generado": "2026-12-09 11:06",
+  "generado": "2026-12-09 11:21",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
-  "tareas": 218,
-  "con_empresa": 34,
+  "tareas": 219,
+  "con_empresa": 35,
   "ai_model": "gemini-3.1-flash-lite"
  },
  "kpis": {
-  "activas": 3,
+  "activas": 4,
   "vencidas": 1,
   "vence_hoy": 0,
   "por_vencer": 1,
   "pausados": 1,
   "entregas_7d": 6,
   "cumplimiento": 67,
-  "prioridad_alta": 0,
-  "mrr_activo": 5960.0
+  "prioridad_alta": 1,
+  "mrr_activo": 7480.0
  },
  "por_etapa": {
   "Espera (interno)": 1,
   "Datos faltantes": 1,
-  "En proceso": 1
+  "En proceso": 1,
+  "Nuevo": 1
  },
  "por_area": {
-  "Educación & Retail": 2,
+  "Educación & Retail": 3,
   "Multiindustria": 1
  },
  "por_complejidad": {
   "Alto": 2,
-  "Intermedio": 1
+  "Intermedio": 2
  },
  "por_prioridad": {
   "Media": 2,
-  "Baja": 1
+  "Baja": 1,
+  "Muy Alta": 1
  },
  "activas": [
   {
@@ -154,6 +156,45 @@
    "pausado": false,
    "discrepancia_fecha": false,
    "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: Se ha definido el requerimiento para migrar la validación inicial del cotizador (tipo, procedencia, uso y año del vehículo) a un formulario nativo de WhatsApp. Se está trabajando en el diseño del formulario y el ajuste del nodo de validación del agente.\nBloqueadores / riesgos: Se requiere el export del agente Cotizar seguros v3 y el del flujo de FlowBuilder para extraer las reglas de validación. Existe un ajuste en el SLA debido a la baja capacidad de la semana.\nSiguiente paso: Obtener los archivos de exportación solicitados para proceder con la configuración técnica."
+  },
+  {
+   "nombre": "🎫 Saludsa: Configurar workflow en HubSpot para reasignación de contactos",
+   "empresa": " Saludsa",
+   "industria": "Retail / E-commerce",
+   "area_l10": "Educación & Retail",
+   "etapa": "Nuevo",
+   "tipo": "Ticket",
+   "mrr": 1520.0,
+   "due": "2026-12-15",
+   "due_on": "2026-12-15",
+   "created_at": "2026-12-09T17:10:39.806Z",
+   "created": "2026-12-09",
+   "completed_at": "",
+   "completada": "",
+   "gid": "1221351611409812",
+   "tipo_solicitud": "Integración",
+   "tipo_cliente": "Existente",
+   "ticket_o_proyecto": "Ticket",
+   "solicitante": "Michael Sancivier",
+   "persona_contacto": "michael.sancivier@atomchat.io",
+   "area_solicitante": "CSM",
+   "iniciativas": "Integraciones",
+   "atom_id": "sdpI8zgZb3GhuUIjikgd",
+   "deadline_cancelled": null,
+   "complejidad": "Intermedio",
+   "complejidad_nivel": 1,
+   "sla_dias_referencia": 4,
+   "prioridad": "Muy Alta",
+   "puntaje_prioridad": 75.0,
+   "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
+   "ultima_nota": "listo amigo ticket creado.",
+   "nota_fecha": "2026-12-09 11:11",
+   "nota_autor": "Michael Sancivier",
+   "estado_entrega": "a_tiempo",
+   "dias_restantes": 4,
+   "pausado": false,
+   "discrepancia_fecha": false,
+   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Ticket creado para configurar workflow en HubSpot destinado a la actualización automática del propietario del contacto al reasignar agente.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la configuración del workflow según el requerimiento."
   }
  ],
  "vencidas": [
@@ -516,6 +557,45 @@
   }
  ],
  "historial": [
+  {
+   "nombre": "🎫 Saludsa: Configurar workflow en HubSpot para reasignación de contactos",
+   "empresa": " Saludsa",
+   "industria": "Retail / E-commerce",
+   "area_l10": "Educación & Retail",
+   "etapa": "Nuevo",
+   "tipo": "Ticket",
+   "mrr": 1520.0,
+   "due": "2026-12-15",
+   "due_on": "2026-12-15",
+   "created_at": "2026-12-09T17:10:39.806Z",
+   "created": "2026-12-09",
+   "completed_at": "",
+   "completada": "",
+   "gid": "1221351611409812",
+   "tipo_solicitud": "Integración",
+   "tipo_cliente": "Existente",
+   "ticket_o_proyecto": "Ticket",
+   "solicitante": "Michael Sancivier",
+   "persona_contacto": "michael.sancivier@atomchat.io",
+   "area_solicitante": "CSM",
+   "iniciativas": "Integraciones",
+   "atom_id": "sdpI8zgZb3GhuUIjikgd",
+   "deadline_cancelled": null,
+   "complejidad": "Intermedio",
+   "complejidad_nivel": 1,
+   "sla_dias_referencia": 4,
+   "prioridad": "Muy Alta",
+   "puntaje_prioridad": 75.0,
+   "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
+   "ultima_nota": "listo amigo ticket creado.",
+   "nota_fecha": "2026-12-09 11:11",
+   "nota_autor": "Michael Sancivier",
+   "estado_entrega": "a_tiempo",
+   "dias_restantes": 4,
+   "pausado": false,
+   "discrepancia_fecha": false,
+   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Ticket creado para configurar workflow en HubSpot destinado a la actualización automática del propietario del contacto al reasignar agente.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la configuración del workflow según el requerimiento."
+  },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
    "empresa": "Saludsa",
@@ -1846,8 +1926,8 @@
  "top_solicitantes": [
   {
    "nombre": "Michael Sancivier",
-   "total": 13,
-   "activos": 1,
+   "total": 14,
+   "activos": 2,
    "completados": 12
   },
   {
@@ -1919,7 +1999,7 @@
   },
   {
    "semana": "2026-W50",
-   "creados": 0,
+   "creados": 1,
    "resueltos": 3
   }
  ],
@@ -1937,16 +2017,16 @@
    "total": 4
   },
   {
+   "tipo": "Integración",
+   "total": 3
+  },
+  {
    "tipo": "Flujo Flowbuilder",
    "total": 3
   },
   {
    "tipo": "Nuevo flujo",
    "total": 3
-  },
-  {
-   "tipo": "Integración",
-   "total": 2
   },
   {
    "tipo": "Validación de APIs, Integración",
