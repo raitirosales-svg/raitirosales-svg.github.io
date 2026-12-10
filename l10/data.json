@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-10 10:36",
+ "generado": "2026-12-10 10:51",
  "meta": {
-  "generado": "2026-12-10 10:36",
+  "generado": "2026-12-10 10:51",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -23,7 +23,7 @@
  "por_etapa": {
   "Datos faltantes": 1,
   "En proceso": 2,
-  "Nuevo": 1
+  "Primer respuesta": 1
  },
  "por_area": {
   "Educación & Retail": 3,
@@ -161,7 +161,7 @@
    "empresa": " Saludsa",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 1520.0,
    "due": "2026-12-15",
@@ -186,14 +186,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 75.0,
    "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
-   "ultima_nota": "listo amigo ticket creado.",
-   "nota_fecha": "2026-12-09 11:11",
-   "nota_autor": "Michael Sancivier",
+   "ultima_nota": "Hola Michael, recibido. Tomamos el ticket y lo vamos a trabajar; te compartimos avances por este medio. Gracias.",
+   "nota_fecha": "2026-12-10 10:44",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Ticket creado para configurar workflow en HubSpot destinado a la actualización automática del propietario del contacto al reasignar agente.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la configuración del workflow según el requerimiento."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El ticket fue creado y asignado al equipo de trabajo para su ejecución.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Desarrollo de la configuración del workflow en HubSpot para la reasignación de contactos."
   }
  ],
  "vencidas": [],
@@ -242,7 +242,7 @@
    "empresa": " Saludsa",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 1520.0,
    "due": "2026-12-15",
@@ -267,14 +267,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 75.0,
    "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
-   "ultima_nota": "listo amigo ticket creado.",
-   "nota_fecha": "2026-12-09 11:11",
-   "nota_autor": "Michael Sancivier",
+   "ultima_nota": "Hola Michael, recibido. Tomamos el ticket y lo vamos a trabajar; te compartimos avances por este medio. Gracias.",
+   "nota_fecha": "2026-12-10 10:44",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Ticket creado para configurar workflow en HubSpot destinado a la actualización automática del propietario del contacto al reasignar agente.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la configuración del workflow según el requerimiento."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El ticket fue creado y asignado al equipo de trabajo para su ejecución.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Desarrollo de la configuración del workflow en HubSpot para la reasignación de contactos."
   }
  ],
  "pausados": [
@@ -560,7 +560,7 @@
    "empresa": " Saludsa",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 1520.0,
    "due": "2026-12-15",
@@ -585,14 +585,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 75.0,
    "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
-   "ultima_nota": "listo amigo ticket creado.",
-   "nota_fecha": "2026-12-09 11:11",
-   "nota_autor": "Michael Sancivier",
+   "ultima_nota": "Hola Michael, recibido. Tomamos el ticket y lo vamos a trabajar; te compartimos avances por este medio. Gracias.",
+   "nota_fecha": "2026-12-10 10:44",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Ticket creado para configurar workflow en HubSpot destinado a la actualización automática del propietario del contacto al reasignar agente.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la configuración del workflow según el requerimiento."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El ticket fue creado y asignado al equipo de trabajo para su ejecución.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Desarrollo de la configuración del workflow en HubSpot para la reasignación de contactos."
   },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
