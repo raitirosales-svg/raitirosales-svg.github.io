@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-11 14:51",
+ "generado": "2026-12-11 15:21",
  "meta": {
-  "generado": "2026-12-11 14:51",
+  "generado": "2026-12-11 15:21",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -22,8 +22,8 @@
  },
  "por_etapa": {
   "Datos faltantes": 1,
-  "Primer respuesta": 1,
-  "Nuevo": 2,
+  "Primer respuesta": 2,
+  "Nuevo": 1,
   "En proceso": 1
  },
  "por_area": {
@@ -162,7 +162,7 @@
    "empresa": "Ilusione",
    "industria": "Inmobiliario",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 1100.0,
    "due": "2026-12-17",
@@ -187,14 +187,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Recibido, Mario. Gracias por el detalle y por los 8 contactos de prueba.\nEstamos revisando los dos frentes: (1) la asignación según la vendedora que devuelve Evolta y (2) el tono y la brevedad de Augusta.\nTe confirmamos alcance, hallazgos y las preguntas que nos falten en la primera respuesta. Quedamos atentos.",
+   "nota_fecha": "2026-12-11 15:19",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 4,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la corrección de la asignación de asesores en el bot Augusta V3 mediante la consulta a Evolta y realizar el ajuste del prompt para mejorar la concisión. Fecha de entrega oficial: 2026-12-17."
+   "resumen_ia": "Estado actual: En etapa de primer respuesta.\nAjustes / avances: Se han recibido 8 contactos de prueba. El equipo está revisando la lógica de asignación de vendedoras mediante Evolta y el ajuste del prompt para mejorar el tono y la brevedad de Augusta.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Confirmar alcance, hallazgos y realizar las preguntas pendientes en la primera respuesta."
   },
   {
    "nombre": "🎫 Carbone: Revisar y optimizar nuevo Cortex y WhatsApp Flow",
@@ -678,7 +678,7 @@
    "empresa": "Ilusione",
    "industria": "Inmobiliario",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 1100.0,
    "due": "2026-12-17",
@@ -703,14 +703,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Recibido, Mario. Gracias por el detalle y por los 8 contactos de prueba.\nEstamos revisando los dos frentes: (1) la asignación según la vendedora que devuelve Evolta y (2) el tono y la brevedad de Augusta.\nTe confirmamos alcance, hallazgos y las preguntas que nos falten en la primera respuesta. Quedamos atentos.",
+   "nota_fecha": "2026-12-11 15:19",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 4,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la corrección de la asignación de asesores en el bot Augusta V3 mediante la consulta a Evolta y realizar el ajuste del prompt para mejorar la concisión. Fecha de entrega oficial: 2026-12-17."
+   "resumen_ia": "Estado actual: En etapa de primer respuesta.\nAjustes / avances: Se han recibido 8 contactos de prueba. El equipo está revisando la lógica de asignación de vendedoras mediante Evolta y el ajuste del prompt para mejorar el tono y la brevedad de Augusta.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Confirmar alcance, hallazgos y realizar las preguntas pendientes en la primera respuesta."
   },
   {
    "nombre": "🎫 Saludsa: Configurar workflow en HubSpot para reasignación de contactos",
