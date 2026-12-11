@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-11 09:21",
+ "generado": "2026-12-11 14:21",
  "meta": {
-  "generado": "2026-12-11 09:21",
+  "generado": "2026-12-11 14:21",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -10,33 +10,33 @@
   "ai_model": "gemini-3.1-flash-lite"
  },
  "kpis": {
-  "activas": 6,
+  "activas": 5,
   "vencidas": 0,
-  "vence_hoy": 2,
+  "vence_hoy": 1,
   "por_vencer": 2,
   "pausados": 1,
-  "entregas_7d": 6,
-  "cumplimiento": 67,
+  "entregas_7d": 7,
+  "cumplimiento": 71,
   "prioridad_alta": 2,
-  "mrr_activo": 8580.0
+  "mrr_activo": 6120.0
  },
  "por_etapa": {
   "Datos faltantes": 1,
-  "En proceso": 2,
+  "En proceso": 1,
   "Primer respuesta": 1,
   "Nuevo": 2
  },
  "por_area": {
   "Educación & Retail": 3,
-  "Multiindustria": 3
+  "Multiindustria": 2
  },
  "por_complejidad": {
   "Intermedio": 4,
-  "Alto": 2
+  "Alto": 1
  },
  "por_prioridad": {
   "Baja": 2,
-  "Media": 2,
+  "Media": 1,
   "Muy Alta": 2
  },
  "activas": [
@@ -117,45 +117,6 @@
    "pausado": false,
    "discrepancia_fecha": false,
    "resumen_ia": "Estado actual: En proceso.\n\nAjustes / avances:\n- Cortex: Ruta B activa con formulario integrado y envío de datos a N8N.\n- WhatsApp Flow: Versión v2 publicada con 5 pantallas y mapeo de 9 campos.\n- N8N: Workflow activo y validado con Google Sheets.\n- Google Drive: Carpeta de pruebas creada para documentos.\n\nBloqueadores / riesgos:\n- Pendiente: Token de WhatsApp Cloud API, phone number ID y confirmación de carpeta definitiva en Drive para procesar imágenes.\n- Discrepancia de fecha: La fecha oficial es 2026-12-11, pero el equipo solicitó formalmente el 10/12 debido a la ausencia del cliente y feriados.\n\nSiguiente paso: Obtener credenciales y endpoint para integrar la descarga de archivos desde Meta hacia Google Drive."
-  },
-  {
-   "nombre": "🎫 Seguros el Potosi: Migrar validaciones a WhatsApp Flows",
-   "empresa": "Seguros el Potosi",
-   "industria": "Seguros",
-   "area_l10": "Multiindustria",
-   "etapa": "En proceso",
-   "tipo": "Ticket",
-   "mrr": 2460.0,
-   "due": "2026-12-11",
-   "due_on": "2026-12-11",
-   "created_at": "2026-11-30T14:52:50.134Z",
-   "created": "2026-11-30",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1221022532379692",
-   "tipo_solicitud": "Flujo Flowbuilder, Nuevo flujo",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Jesus Roque",
-   "persona_contacto": "jesus.roque@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Cortex, WhatsApp Flows",
-   "atom_id": "oU4Weme4qo92qrBdfG0A",
-   "deadline_cancelled": null,
-   "complejidad": "Alto",
-   "complejidad_nivel": 2,
-   "sla_dias_referencia": 6,
-   "prioridad": "Media",
-   "puntaje_prioridad": 25.0,
-   "resumen_ticket": "Migrar las validaciones del agente Cortex a WhatsApp Flows para reducir costos de mensajería.",
-   "ultima_nota": "Tu ticket está en proceso 🚀\n Hemos empezado a trabajar en tu solicitud.",
-   "nota_fecha": "2026-12-09 10:46",
-   "nota_autor": "—",
-   "estado_entrega": "vence_hoy",
-   "dias_restantes": 0,
-   "pausado": false,
-   "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\n\nAjustes / avances: Se definió el requerimiento de migrar la validación inicial del cotizador (tipo, procedencia, uso y año del vehículo) a un formulario nativo de WhatsApp para descartar vehículos no elegibles. Se inició el trabajo en el diseño del formulario y el ajuste del nodo de validación del agente.\n\nBloqueadores / riesgos: Se requiere el export del agente Cotizar seguros v3 y del flujo de FlowBuilder para extraer las reglas de validación. Discrepancia de fecha: El ticket indica entrega el 2026-12-11, pero el comentario menciona el 10 de diciembre.\n\nSiguiente paso: Obtener los archivos de exportación solicitados para continuar con el diseño y la implementación."
   },
   {
    "nombre": "🎫 Saludsa: Configurar workflow en HubSpot para reasignación de contactos",
@@ -398,6 +359,45 @@
   }
  ],
  "completadas_7d": [
+  {
+   "nombre": "🎫 Seguros el Potosi: Migrar validaciones a WhatsApp Flows",
+   "empresa": "Seguros el Potosi",
+   "industria": "Seguros",
+   "area_l10": "Multiindustria",
+   "etapa": "Primera entrega",
+   "tipo": "Ticket",
+   "mrr": 2460.0,
+   "due": "2026-12-11",
+   "due_on": "2026-12-11",
+   "created_at": "2026-11-30T14:52:50.134Z",
+   "created": "2026-11-30",
+   "completed_at": "2026-12-11T20:11:29.312Z",
+   "completada": "2026-12-11",
+   "gid": "1221022532379692",
+   "tipo_solicitud": "Flujo Flowbuilder, Nuevo flujo",
+   "tipo_cliente": "Existente",
+   "ticket_o_proyecto": "Ticket",
+   "solicitante": "Jesus Roque",
+   "persona_contacto": "jesus.roque@atomchat.io",
+   "area_solicitante": "CSM",
+   "iniciativas": "Cortex, WhatsApp Flows",
+   "atom_id": "oU4Weme4qo92qrBdfG0A",
+   "deadline_cancelled": null,
+   "complejidad": "Alto",
+   "complejidad_nivel": 2,
+   "sla_dias_referencia": 6,
+   "prioridad": "Media",
+   "puntaje_prioridad": 25.0,
+   "resumen_ticket": "Migrar las validaciones del agente Cortex a WhatsApp Flows para reducir costos de mensajería.",
+   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
+   "nota_fecha": "2026-12-11 14:11",
+   "nota_autor": "—",
+   "estado_entrega": "entregado_a_tiempo",
+   "dias_restantes": 0,
+   "pausado": false,
+   "discrepancia_fecha": false,
+   "resumen_ia": "Migrar las validaciones del agente Cortex a WhatsApp Flows para reducir costos de mensajería."
+  },
   {
    "nombre": "🎫 MEGA Storage Panamá: Migración a Cortex e integración SiteLink",
    "empresa": "MEGA Storage Panamá",
@@ -834,15 +834,15 @@
    "empresa": "Seguros el Potosi",
    "industria": "Seguros",
    "area_l10": "Multiindustria",
-   "etapa": "En proceso",
+   "etapa": "Primera entrega",
    "tipo": "Ticket",
    "mrr": 2460.0,
    "due": "2026-12-11",
    "due_on": "2026-12-11",
    "created_at": "2026-11-30T14:52:50.134Z",
    "created": "2026-11-30",
-   "completed_at": "",
-   "completada": "",
+   "completed_at": "2026-12-11T20:11:29.312Z",
+   "completada": "2026-12-11",
    "gid": "1221022532379692",
    "tipo_solicitud": "Flujo Flowbuilder, Nuevo flujo",
    "tipo_cliente": "Existente",
@@ -859,14 +859,14 @@
    "prioridad": "Media",
    "puntaje_prioridad": 25.0,
    "resumen_ticket": "Migrar las validaciones del agente Cortex a WhatsApp Flows para reducir costos de mensajería.",
-   "ultima_nota": "Tu ticket está en proceso 🚀\n Hemos empezado a trabajar en tu solicitud.",
-   "nota_fecha": "2026-12-09 10:46",
+   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
+   "nota_fecha": "2026-12-11 14:11",
    "nota_autor": "—",
-   "estado_entrega": "vence_hoy",
+   "estado_entrega": "entregado_a_tiempo",
    "dias_restantes": 0,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\n\nAjustes / avances: Se definió el requerimiento de migrar la validación inicial del cotizador (tipo, procedencia, uso y año del vehículo) a un formulario nativo de WhatsApp para descartar vehículos no elegibles. Se inició el trabajo en el diseño del formulario y el ajuste del nodo de validación del agente.\n\nBloqueadores / riesgos: Se requiere el export del agente Cotizar seguros v3 y del flujo de FlowBuilder para extraer las reglas de validación. Discrepancia de fecha: El ticket indica entrega el 2026-12-11, pero el comentario menciona el 10 de diciembre.\n\nSiguiente paso: Obtener los archivos de exportación solicitados para continuar con el diseño y la implementación."
+   "resumen_ia": "Migrar las validaciones del agente Cortex a WhatsApp Flows para reducir costos de mensajería."
   },
   {
    "nombre": "🎫 Hansa Ltda. Div. Automotriz: Asignación por marca y región",
@@ -2010,8 +2010,8 @@
   {
    "nombre": "Jesus Roque",
    "total": 8,
-   "activos": 3,
-   "completados": 5
+   "activos": 2,
+   "completados": 6
   },
   {
    "nombre": "Elliott Peralta",
@@ -2077,7 +2077,7 @@
   {
    "semana": "2026-W50",
    "creados": 3,
-   "resueltos": 3
+   "resueltos": 4
   }
  ],
  "por_tipo": [
