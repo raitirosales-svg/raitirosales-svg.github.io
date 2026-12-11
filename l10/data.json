@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-11 14:36",
+ "generado": "2026-12-11 14:51",
  "meta": {
-  "generado": "2026-12-11 14:36",
+  "generado": "2026-12-11 14:51",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -226,14 +226,14 @@
    "prioridad": "Media",
    "puntaje_prioridad": 20.0,
    "resumen_ticket": "Revisar y optimizar prompt, lógica conversacional y WhatsApp Flow para independizar la atención de motos.",
-   "ultima_nota": "Se realiza un cambio de fecha pro cambio de alcance del proyecto, Raiti se lleva analizar las posibilidades de dejar todo en Drive Mediante MCP",
-   "nota_fecha": "2026-12-11 14:31",
-   "nota_autor": "Mateo Morales",
+   "ultima_nota": "Hola Jesus,\nMateo ya movió la fecha al 18/12 por el cambio de alcance. Te resumo qué vamos a revisar de aquí al 18/12.\nLo que ya funciona: el formulario nativo captura datos, contactos y de 4 a 5 documentos; la prueba de 5 documentos quedó completa (5 archivos y la fila con los 5 links). Las URLs de Atom se generan y se pueden usar directamente en el Sheet.\nLo que estamos ajustando: el N8N y el Drive actuales son una demo. Los archivos quedan en un Drive de la cuenta de empresa de Atom (@atomchat.io), no en cuentas personales; aun así, no es un Drive del cliente y no lo podemos ofrecer como servicio. Voy a probar Composio/MCP dentro de Cortex para subir los documentos a un Drive del cliente con su autorización, sin N8N. Si no es viable, el alcance queda en las URLs que devuelve el WhatsApp Flow y el cliente arma su propio flujo.\nPara avanzar necesito que me confirmes:\n1. ¿El cliente pidió explícitamente que los documentos queden en su Drive, o le alcanza con las URLs en el Sheet?\n2. ¿Carbone tiene Google Drive/Workspace propio y quién autoriza la conexión?\n3. ¿Vamos por Composio/MCP desde Cortex o preferís que el cliente arme su propio flujo con las URLs?\nLos archivos de prueba que están en el Drive de la cuenta de empresa los limpio al cerrar el alcance. Con tus respuestas defino el camino y te confirmo la entrega para el 18/12.",
+   "nota_fecha": "2026-12-11 14:43",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 5,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual:\n- En proceso.\n\nAjustes / avances:\n- Cortex: activa ruta B con formulario integrado y envío a N8N.\n- WhatsApp Flow: publicada versión v2 con 5 pantallas y mapeo de 9 campos.\n- Integración: N8N activo recibiendo datos en Google Sheets.\n- Pendiente: conexión de documentos a Google Drive mediante MCP.\n\nBloqueadores / riesgos:\n- Falta token de WhatsApp Cloud API y phone number ID o endpoint de Atom para media IDs.\n- Discrepancia de fecha: La fecha oficial es 2026-12-18, pero el equipo solicitó prórroga al 10/12 por disponibilidad del cliente y cambios de alcance.\n\nSiguiente paso:\n- Analizar posibilidades de centralizar documentos en Drive mediante MCP."
+   "resumen_ia": "- Estado actual: En proceso.\n- Ajustes / avances: Se implementó el Cortex con captura de datos y documentos, el WhatsApp Flow v2 con 5 pantallas y el FlowBuilder con 9 campos mapeados. Se validó la captura de datos y generación de URLs de documentos en Google Sheets mediante N8N (actualmente en entorno de pruebas).\n- Bloqueadores / riesgos: Discrepancia de fecha: La fecha de entrega oficial es 2026-12-18, pero se requiere definir si el cliente integrará su propio Google Drive o si se utilizará Composio/MCP desde Cortex. Se debe confirmar si el cliente posee Workspace propio y quién autoriza la conexión.\n- Siguiente paso: Definir con el cliente si requiere integración directa a su Drive o si bastan las URLs generadas, para proceder con la configuración final antes del 18/12."
   }
  ],
  "vencidas": [],
@@ -1015,14 +1015,14 @@
    "prioridad": "Media",
    "puntaje_prioridad": 20.0,
    "resumen_ticket": "Revisar y optimizar prompt, lógica conversacional y WhatsApp Flow para independizar la atención de motos.",
-   "ultima_nota": "Se realiza un cambio de fecha pro cambio de alcance del proyecto, Raiti se lleva analizar las posibilidades de dejar todo en Drive Mediante MCP",
-   "nota_fecha": "2026-12-11 14:31",
-   "nota_autor": "Mateo Morales",
+   "ultima_nota": "Hola Jesus,\nMateo ya movió la fecha al 18/12 por el cambio de alcance. Te resumo qué vamos a revisar de aquí al 18/12.\nLo que ya funciona: el formulario nativo captura datos, contactos y de 4 a 5 documentos; la prueba de 5 documentos quedó completa (5 archivos y la fila con los 5 links). Las URLs de Atom se generan y se pueden usar directamente en el Sheet.\nLo que estamos ajustando: el N8N y el Drive actuales son una demo. Los archivos quedan en un Drive de la cuenta de empresa de Atom (@atomchat.io), no en cuentas personales; aun así, no es un Drive del cliente y no lo podemos ofrecer como servicio. Voy a probar Composio/MCP dentro de Cortex para subir los documentos a un Drive del cliente con su autorización, sin N8N. Si no es viable, el alcance queda en las URLs que devuelve el WhatsApp Flow y el cliente arma su propio flujo.\nPara avanzar necesito que me confirmes:\n1. ¿El cliente pidió explícitamente que los documentos queden en su Drive, o le alcanza con las URLs en el Sheet?\n2. ¿Carbone tiene Google Drive/Workspace propio y quién autoriza la conexión?\n3. ¿Vamos por Composio/MCP desde Cortex o preferís que el cliente arme su propio flujo con las URLs?\nLos archivos de prueba que están en el Drive de la cuenta de empresa los limpio al cerrar el alcance. Con tus respuestas defino el camino y te confirmo la entrega para el 18/12.",
+   "nota_fecha": "2026-12-11 14:43",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 5,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual:\n- En proceso.\n\nAjustes / avances:\n- Cortex: activa ruta B con formulario integrado y envío a N8N.\n- WhatsApp Flow: publicada versión v2 con 5 pantallas y mapeo de 9 campos.\n- Integración: N8N activo recibiendo datos en Google Sheets.\n- Pendiente: conexión de documentos a Google Drive mediante MCP.\n\nBloqueadores / riesgos:\n- Falta token de WhatsApp Cloud API y phone number ID o endpoint de Atom para media IDs.\n- Discrepancia de fecha: La fecha oficial es 2026-12-18, pero el equipo solicitó prórroga al 10/12 por disponibilidad del cliente y cambios de alcance.\n\nSiguiente paso:\n- Analizar posibilidades de centralizar documentos en Drive mediante MCP."
+   "resumen_ia": "- Estado actual: En proceso.\n- Ajustes / avances: Se implementó el Cortex con captura de datos y documentos, el WhatsApp Flow v2 con 5 pantallas y el FlowBuilder con 9 campos mapeados. Se validó la captura de datos y generación de URLs de documentos en Google Sheets mediante N8N (actualmente en entorno de pruebas).\n- Bloqueadores / riesgos: Discrepancia de fecha: La fecha de entrega oficial es 2026-12-18, pero se requiere definir si el cliente integrará su propio Google Drive o si se utilizará Composio/MCP desde Cortex. Se debe confirmar si el cliente posee Workspace propio y quién autoriza la conexión.\n- Siguiente paso: Definir con el cliente si requiere integración directa a su Drive o si bastan las URLs generadas, para proceder con la configuración final antes del 18/12."
   },
   {
    "nombre": "🎫 FarmaValue Guatemala y El Salvador: Ajustar Cortex Instagram y Facebook",
