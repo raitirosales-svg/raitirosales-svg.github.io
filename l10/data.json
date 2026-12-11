@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-11 15:36",
+ "generado": "2026-12-11 15:51",
  "meta": {
-  "generado": "2026-12-11 15:36",
+  "generado": "2026-12-11 15:51",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -109,14 +109,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 75.0,
    "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
-   "ultima_nota": "Tu ticket está en proceso 🚀\n Hemos empezado a trabajar en tu solicitud.",
-   "nota_fecha": "2026-12-11 15:31",
-   "nota_autor": "—",
+   "ultima_nota": "Hola Michael,\nPara no afectar el SLA de los tickets ya cerrados, concentramos en este ticket todos los ajustes pendientes. Esto es lo que vamos a hacer, en orden:\n**1. Ventas que caen en SAC (prioridad)**\n• Registrar el error exacto del paso de registro (acción y mensaje) para saber por qué falla.\n• Que un fallo de registro no derive la venta a SAC: sale como calificado y la toma un asesor.\n• Dejar el registro en 3 pasos, como ya está en Omega, para reducir el tiempo de la operación.\n**2. Cotización para terceros (punto 6)**\n• Si el titular es otra persona: no pedir cédula ni aceptación de score. El resto de preguntas sigue en el orden normal.\n• Si el cliente abandona a medias: derivar a Rescate.\n**3. Grupo de Rescate**\n• Validar el abandono a los 30 minutos: resumen con IA, tipificación de abandono y asignación a Rescate, sin quedar sin asesor.\n**4. Workflow de HubSpot (alcance original de este ticket)**\n• Disparador por cambio en \"Atom - Nombre del agente\", filtrado por el grupo Recupero.\n• Ramas por agente y asignación del propietario del contacto.\n**Estado:** ya empezamos. Los puntos 1 a 3 se publican cuando Cortex esté operativo; el punto 4 lo dejo preparado en HubSpot mientras tanto.\nTe comparto avances por este medio.",
+   "nota_fecha": "2026-12-11 15:40",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 2,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: El equipo ha recibido el ticket y ha iniciado los trabajos de configuración del workflow en HubSpot para la reasignación de contactos.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con la configuración del workflow y notificar avances al cliente."
+   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: Se ha definido un plan de trabajo integral que incluye la configuración del workflow de HubSpot (alcance original) y ajustes adicionales en el proceso de ventas, cotización para terceros y grupo de Rescate. El punto 4 (workflow) se está preparando en HubSpot mientras se espera la operatividad de Cortex para los puntos 1 al 3.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con la preparación del workflow en HubSpot y la implementación de los puntos pendientes según la disponibilidad de Cortex."
   },
   {
    "nombre": "🎫 MegaTravel: Ajustar regiones, asesores y flujo Mega Nova",
@@ -268,14 +268,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 75.0,
    "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
-   "ultima_nota": "Tu ticket está en proceso 🚀\n Hemos empezado a trabajar en tu solicitud.",
-   "nota_fecha": "2026-12-11 15:31",
-   "nota_autor": "—",
+   "ultima_nota": "Hola Michael,\nPara no afectar el SLA de los tickets ya cerrados, concentramos en este ticket todos los ajustes pendientes. Esto es lo que vamos a hacer, en orden:\n**1. Ventas que caen en SAC (prioridad)**\n• Registrar el error exacto del paso de registro (acción y mensaje) para saber por qué falla.\n• Que un fallo de registro no derive la venta a SAC: sale como calificado y la toma un asesor.\n• Dejar el registro en 3 pasos, como ya está en Omega, para reducir el tiempo de la operación.\n**2. Cotización para terceros (punto 6)**\n• Si el titular es otra persona: no pedir cédula ni aceptación de score. El resto de preguntas sigue en el orden normal.\n• Si el cliente abandona a medias: derivar a Rescate.\n**3. Grupo de Rescate**\n• Validar el abandono a los 30 minutos: resumen con IA, tipificación de abandono y asignación a Rescate, sin quedar sin asesor.\n**4. Workflow de HubSpot (alcance original de este ticket)**\n• Disparador por cambio en \"Atom - Nombre del agente\", filtrado por el grupo Recupero.\n• Ramas por agente y asignación del propietario del contacto.\n**Estado:** ya empezamos. Los puntos 1 a 3 se publican cuando Cortex esté operativo; el punto 4 lo dejo preparado en HubSpot mientras tanto.\nTe comparto avances por este medio.",
+   "nota_fecha": "2026-12-11 15:40",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 2,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: El equipo ha recibido el ticket y ha iniciado los trabajos de configuración del workflow en HubSpot para la reasignación de contactos.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con la configuración del workflow y notificar avances al cliente."
+   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: Se ha definido un plan de trabajo integral que incluye la configuración del workflow de HubSpot (alcance original) y ajustes adicionales en el proceso de ventas, cotización para terceros y grupo de Rescate. El punto 4 (workflow) se está preparando en HubSpot mientras se espera la operatividad de Cortex para los puntos 1 al 3.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con la preparación del workflow en HubSpot y la implementación de los puntos pendientes según la disponibilidad de Cortex."
   },
   {
    "nombre": "🎫 MegaTravel: Ajustar regiones, asesores y flujo Mega Nova",
@@ -742,14 +742,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 75.0,
    "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
-   "ultima_nota": "Tu ticket está en proceso 🚀\n Hemos empezado a trabajar en tu solicitud.",
-   "nota_fecha": "2026-12-11 15:31",
-   "nota_autor": "—",
+   "ultima_nota": "Hola Michael,\nPara no afectar el SLA de los tickets ya cerrados, concentramos en este ticket todos los ajustes pendientes. Esto es lo que vamos a hacer, en orden:\n**1. Ventas que caen en SAC (prioridad)**\n• Registrar el error exacto del paso de registro (acción y mensaje) para saber por qué falla.\n• Que un fallo de registro no derive la venta a SAC: sale como calificado y la toma un asesor.\n• Dejar el registro en 3 pasos, como ya está en Omega, para reducir el tiempo de la operación.\n**2. Cotización para terceros (punto 6)**\n• Si el titular es otra persona: no pedir cédula ni aceptación de score. El resto de preguntas sigue en el orden normal.\n• Si el cliente abandona a medias: derivar a Rescate.\n**3. Grupo de Rescate**\n• Validar el abandono a los 30 minutos: resumen con IA, tipificación de abandono y asignación a Rescate, sin quedar sin asesor.\n**4. Workflow de HubSpot (alcance original de este ticket)**\n• Disparador por cambio en \"Atom - Nombre del agente\", filtrado por el grupo Recupero.\n• Ramas por agente y asignación del propietario del contacto.\n**Estado:** ya empezamos. Los puntos 1 a 3 se publican cuando Cortex esté operativo; el punto 4 lo dejo preparado en HubSpot mientras tanto.\nTe comparto avances por este medio.",
+   "nota_fecha": "2026-12-11 15:40",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 2,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: El equipo ha recibido el ticket y ha iniciado los trabajos de configuración del workflow en HubSpot para la reasignación de contactos.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con la configuración del workflow y notificar avances al cliente."
+   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: Se ha definido un plan de trabajo integral que incluye la configuración del workflow de HubSpot (alcance original) y ajustes adicionales en el proceso de ventas, cotización para terceros y grupo de Rescate. El punto 4 (workflow) se está preparando en HubSpot mientras se espera la operatividad de Cortex para los puntos 1 al 3.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con la preparación del workflow en HubSpot y la implementación de los puntos pendientes según la disponibilidad de Cortex."
   },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
