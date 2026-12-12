@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-11 17:36",
+ "generado": "2026-12-11 18:21",
  "meta": {
-  "generado": "2026-12-11 17:36",
+  "generado": "2026-12-11 18:21",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -22,8 +22,7 @@
  },
  "por_etapa": {
   "Datos faltantes": 1,
-  "En proceso": 2,
-  "Nuevo": 1,
+  "En proceso": 3,
   "Primer respuesta": 1
  },
  "por_area": {
@@ -123,7 +122,7 @@
    "empresa": "MegaTravel",
    "industria": "Turismo- hotel",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 0,
    "due": "2026-12-16",
@@ -148,21 +147,21 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Actualizar en el bot Mega Nova de Cortex regiones, asesores y preguntas del flujo Serie Bloqueos.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola Elliott:\nRecibimos tu solicitud. Ya estamos revisando el detalle y la trabajaremos a la brevedad posible. Si necesitamos algún dato adicional, te escribimos por este mismo hilo.\nGracias por compartir el detalle.\nSaludos,\nRaiti Rosales\nImplementación Atom",
+   "nota_fecha": "2026-12-11 18:16",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la actualización en el bot Mega Nova de Cortex sobre regiones, asesores y preguntas del flujo Serie Bloqueos.\nFecha de entrega: 2026-12-16."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El equipo de implementación recibió la solicitud y se encuentra revisando el detalle para proceder con la actualización de regiones, asesores y preguntas del flujo Serie Bloqueos en el bot Mega Nova.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con la ejecución de los ajustes solicitados y contactar al cliente en caso de requerir información adicional."
   },
   {
    "nombre": "🎫 Ilusione: Corregir asignación de vendedoras y ajustar prompt",
    "empresa": "Ilusione",
    "industria": "Inmobiliario",
    "area_l10": "Multiindustria",
-   "etapa": "Primer respuesta",
+   "etapa": "En proceso",
    "tipo": "Ticket",
    "mrr": 1100.0,
    "due": "2026-12-17",
@@ -187,14 +186,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "Recibido, Mario. Gracias por el detalle y por los 8 contactos de prueba.\nEstamos revisando los dos frentes: (1) la asignación según la vendedora que devuelve Evolta y (2) el tono y la brevedad de Augusta.\nTe confirmamos alcance, hallazgos y las preguntas que nos falten en la primera respuesta. Quedamos atentos.",
-   "nota_fecha": "2026-12-11 15:19",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "Tu ticket está en proceso 🚀\n Hemos empezado a trabajar en tu solicitud.",
+   "nota_fecha": "2026-12-11 18:10",
+   "nota_autor": "—",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 4,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En etapa de primer respuesta.\nAjustes / avances: Se han recibido 8 contactos de prueba. El equipo está revisando la lógica de asignación de vendedoras mediante Evolta y el ajuste del prompt para mejorar el tono y la brevedad de Augusta.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Confirmar alcance, hallazgos y realizar las preguntas pendientes en la primera respuesta."
+   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: Se trabaja en dos frentes: la corrección de la asignación de asesores consultando Evolta y el ajuste del prompt de Augusta V3 para mejorar tono y brevedad. Se recibieron 8 contactos de prueba para las validaciones.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: El equipo de implementación confirmará el alcance, los hallazgos y las preguntas pendientes en la próxima respuesta al cliente."
   },
   {
    "nombre": "🎫 Carbone: Revisar y optimizar nuevo Cortex y WhatsApp Flow",
@@ -282,7 +281,7 @@
    "empresa": "MegaTravel",
    "industria": "Turismo- hotel",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 0,
    "due": "2026-12-16",
@@ -307,14 +306,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Actualizar en el bot Mega Nova de Cortex regiones, asesores y preguntas del flujo Serie Bloqueos.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola Elliott:\nRecibimos tu solicitud. Ya estamos revisando el detalle y la trabajaremos a la brevedad posible. Si necesitamos algún dato adicional, te escribimos por este mismo hilo.\nGracias por compartir el detalle.\nSaludos,\nRaiti Rosales\nImplementación Atom",
+   "nota_fecha": "2026-12-11 18:16",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la actualización en el bot Mega Nova de Cortex sobre regiones, asesores y preguntas del flujo Serie Bloqueos.\nFecha de entrega: 2026-12-16."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El equipo de implementación recibió la solicitud y se encuentra revisando el detalle para proceder con la actualización de regiones, asesores y preguntas del flujo Serie Bloqueos en el bot Mega Nova.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con la ejecución de los ajustes solicitados y contactar al cliente en caso de requerir información adicional."
   }
  ],
  "pausados": [
@@ -639,7 +638,7 @@
    "empresa": "MegaTravel",
    "industria": "Turismo- hotel",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 0,
    "due": "2026-12-16",
@@ -664,21 +663,21 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 0.0,
    "resumen_ticket": "Actualizar en el bot Mega Nova de Cortex regiones, asesores y preguntas del flujo Serie Bloqueos.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola Elliott:\nRecibimos tu solicitud. Ya estamos revisando el detalle y la trabajaremos a la brevedad posible. Si necesitamos algún dato adicional, te escribimos por este mismo hilo.\nGracias por compartir el detalle.\nSaludos,\nRaiti Rosales\nImplementación Atom",
+   "nota_fecha": "2026-12-11 18:16",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la actualización en el bot Mega Nova de Cortex sobre regiones, asesores y preguntas del flujo Serie Bloqueos.\nFecha de entrega: 2026-12-16."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El equipo de implementación recibió la solicitud y se encuentra revisando el detalle para proceder con la actualización de regiones, asesores y preguntas del flujo Serie Bloqueos en el bot Mega Nova.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Continuar con la ejecución de los ajustes solicitados y contactar al cliente en caso de requerir información adicional."
   },
   {
    "nombre": "🎫 Ilusione: Corregir asignación de vendedoras y ajustar prompt",
    "empresa": "Ilusione",
    "industria": "Inmobiliario",
    "area_l10": "Multiindustria",
-   "etapa": "Primer respuesta",
+   "etapa": "En proceso",
    "tipo": "Ticket",
    "mrr": 1100.0,
    "due": "2026-12-17",
@@ -703,14 +702,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "Recibido, Mario. Gracias por el detalle y por los 8 contactos de prueba.\nEstamos revisando los dos frentes: (1) la asignación según la vendedora que devuelve Evolta y (2) el tono y la brevedad de Augusta.\nTe confirmamos alcance, hallazgos y las preguntas que nos falten en la primera respuesta. Quedamos atentos.",
-   "nota_fecha": "2026-12-11 15:19",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "Tu ticket está en proceso 🚀\n Hemos empezado a trabajar en tu solicitud.",
+   "nota_fecha": "2026-12-11 18:10",
+   "nota_autor": "—",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 4,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En etapa de primer respuesta.\nAjustes / avances: Se han recibido 8 contactos de prueba. El equipo está revisando la lógica de asignación de vendedoras mediante Evolta y el ajuste del prompt para mejorar el tono y la brevedad de Augusta.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Confirmar alcance, hallazgos y realizar las preguntas pendientes en la primera respuesta."
+   "resumen_ia": "Estado actual: En proceso.\nAjustes / avances: Se trabaja en dos frentes: la corrección de la asignación de asesores consultando Evolta y el ajuste del prompt de Augusta V3 para mejorar tono y brevedad. Se recibieron 8 contactos de prueba para las validaciones.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: El equipo de implementación confirmará el alcance, los hallazgos y las preguntas pendientes en la próxima respuesta al cliente."
   },
   {
    "nombre": "🎫 Saludsa: Configurar workflow en HubSpot para reasignación de contactos",
