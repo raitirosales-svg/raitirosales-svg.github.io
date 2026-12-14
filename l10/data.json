@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-14 17:06",
+ "generado": "2026-12-14 17:21",
  "meta": {
-  "generado": "2026-12-14 17:06",
+  "generado": "2026-12-14 17:21",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -146,14 +146,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 10.0,
    "resumen_ticket": "Ajustar el flujo de asignación dinámica en el bot para separar conversaciones por marca y región.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola, Sofía. Gracias por el ticket. Ya lo recibimos y lo trabajaremos a la brevedad posible. Les iremos compartiendo avances por este medio. Saludos.",
+   "nota_fecha": "2026-12-14 17:17",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 5,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar el desarrollo para ajustar el flujo de asignación dinámica en el bot, separando las conversaciones por marca y región según el requerimiento.\nFecha de entrega: 2026-12-21."
+   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: El ticket fue recibido y se encuentra en etapa de inicio de trabajo.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Ejecutar el ajuste del flujo de asignación dinámica en el bot para separar conversaciones por marca y región."
   },
   {
    "nombre": "🎫 Seguros el Potosí: Creación de WhatsApp Flow adicional",
@@ -544,14 +544,14 @@
    "prioridad": "Baja",
    "puntaje_prioridad": 10.0,
    "resumen_ticket": "Ajustar el flujo de asignación dinámica en el bot para separar conversaciones por marca y región.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola, Sofía. Gracias por el ticket. Ya lo recibimos y lo trabajaremos a la brevedad posible. Les iremos compartiendo avances por este medio. Saludos.",
+   "nota_fecha": "2026-12-14 17:17",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 5,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar el desarrollo para ajustar el flujo de asignación dinámica en el bot, separando las conversaciones por marca y región según el requerimiento.\nFecha de entrega: 2026-12-21."
+   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: El ticket fue recibido y se encuentra en etapa de inicio de trabajo.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Ejecutar el ajuste del flujo de asignación dinámica en el bot para separar conversaciones por marca y región."
   },
   {
    "nombre": "🎫 Seguros el Potosí: Creación de WhatsApp Flow adicional",
