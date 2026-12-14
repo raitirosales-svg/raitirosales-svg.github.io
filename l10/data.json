@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-14 15:06",
+ "generado": "2026-12-14 16:51",
  "meta": {
-  "generado": "2026-12-14 15:06",
+  "generado": "2026-12-14 16:51",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -10,30 +10,28 @@
   "ai_model": "gemini-3.1-flash-lite"
  },
  "kpis": {
-  "activas": 3,
+  "activas": 2,
   "vencidas": 0,
   "vence_hoy": 0,
-  "por_vencer": 2,
+  "por_vencer": 1,
   "pausados": 0,
-  "entregas_7d": 6,
-  "cumplimiento": 83,
-  "prioridad_alta": 2,
-  "mrr_activo": 5020.0
+  "entregas_7d": 7,
+  "cumplimiento": 86,
+  "prioridad_alta": 1,
+  "mrr_activo": 3920.0
  },
  "por_etapa": {
-  "En proceso": 2,
-  "Pruebas y doc": 1
+  "En proceso": 2
  },
  "por_area": {
-  "Educación & Retail": 2,
-  "Multiindustria": 1
+  "Educación & Retail": 2
  },
  "por_complejidad": {
-  "Intermedio": 2,
+  "Intermedio": 1,
   "Alto": 1
  },
  "por_prioridad": {
-  "Muy Alta": 2,
+  "Muy Alta": 1,
   "Media": 1
  },
  "activas": [
@@ -75,45 +73,6 @@
    "pausado": false,
    "discrepancia_fecha": false,
    "resumen_ia": "Estado actual:\n- En proceso. El ticket centraliza múltiples ajustes operativos de Saludsa para no afectar el SLA de tickets cerrados.\n\nAjustes / avances:\n- P0 (desvío a SAC): Resuelto y probado en producción.\n- Omega: 7 puntos validados (3, 5, 8, 11, 13, 14 y 15).\n- Correcciones técnicas: Implementada búsqueda por correo + teléfono para evitar duplicados y ajuste en formato de resumen.\n\nBloqueadores / riesgos:\n- Discrepancia de fecha: La fecha de entrega oficial es 2026-12-15; el equipo reporta pendientes para trabajar y entregar hoy.\n- Pendientes: Punto 6 (cotización terceros), punto 4 (omisión de líneas sin dato) y validación de puntos 1, 2, 10 y 12.\n- Workflow HubSpot: En stand-by.\n\nSiguiente paso:\n- Corregir puntos 6 y 4 en Omega, validar pendientes y definir con el cliente si se libera a producción o se espera validación de Xandra."
-  },
-  {
-   "nombre": "🎫 Ilusione: Corregir asignación de vendedoras y ajustar prompt",
-   "empresa": "Ilusione",
-   "industria": "Inmobiliario",
-   "area_l10": "Multiindustria",
-   "etapa": "Pruebas y doc",
-   "tipo": "Ticket",
-   "mrr": 1100.0,
-   "due": "2026-12-17",
-   "due_on": "2026-12-17",
-   "created_at": "2026-12-10T22:59:06.093Z",
-   "created": "2026-12-10",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1221398335157608",
-   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder, Validación de APIs, Integración",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Mario Subuyuj",
-   "persona_contacto": "mario.subuyuj@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Cortex, Integraciones",
-   "atom_id": "6x4bPhCJlf3SRBa2KCmv",
-   "deadline_cancelled": null,
-   "complejidad": "Intermedio",
-   "complejidad_nivel": 1,
-   "sla_dias_referencia": 4,
-   "prioridad": "Muy Alta",
-   "puntaje_prioridad": 65.0,
-   "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "Hola podemos usar este número: +51 933 293 631\nContame si necesitamos algo más de parte del cliente. Gracias!!",
-   "nota_fecha": "2026-12-14 14:54",
-   "nota_autor": "Mario Subuyuj",
-   "estado_entrega": "por_vencer",
-   "dias_restantes": 3,
-   "pausado": false,
-   "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Pruebas y documentación.\n\nAjustes / avances:\n- Implementada nueva lógica de asignación por código (Claudia, Natalia, Jacqueline) y grupo por defecto.\n- Eliminada asignación por correo.\n- Optimizada lógica de validar y guardar contacto.\n- Ajustado prompt: máximo 55 palabras, 2 frases y 3 proyectos.\n- Agente v2 y flujo v3.2 publicados con validaciones locales exitosas.\n\nBloqueadores / riesgos:\n- Pendiente prueba de extremo a extremo (E2E).\n- Sin dato.\n\nSiguiente paso:\n- Iniciar pruebas E2E utilizando el número de WhatsApp proporcionado (+51 933 293 631) y los contactos de prueba en Evolta para verificar el funcionamiento y proceder con la entrega."
   },
   {
    "nombre": "🎫 Carbone: Revisar y optimizar nuevo Cortex y WhatsApp Flow",
@@ -195,45 +154,6 @@
    "pausado": false,
    "discrepancia_fecha": false,
    "resumen_ia": "Estado actual:\n- En proceso. El ticket centraliza múltiples ajustes operativos de Saludsa para no afectar el SLA de tickets cerrados.\n\nAjustes / avances:\n- P0 (desvío a SAC): Resuelto y probado en producción.\n- Omega: 7 puntos validados (3, 5, 8, 11, 13, 14 y 15).\n- Correcciones técnicas: Implementada búsqueda por correo + teléfono para evitar duplicados y ajuste en formato de resumen.\n\nBloqueadores / riesgos:\n- Discrepancia de fecha: La fecha de entrega oficial es 2026-12-15; el equipo reporta pendientes para trabajar y entregar hoy.\n- Pendientes: Punto 6 (cotización terceros), punto 4 (omisión de líneas sin dato) y validación de puntos 1, 2, 10 y 12.\n- Workflow HubSpot: En stand-by.\n\nSiguiente paso:\n- Corregir puntos 6 y 4 en Omega, validar pendientes y definir con el cliente si se libera a producción o se espera validación de Xandra."
-  },
-  {
-   "nombre": "🎫 Ilusione: Corregir asignación de vendedoras y ajustar prompt",
-   "empresa": "Ilusione",
-   "industria": "Inmobiliario",
-   "area_l10": "Multiindustria",
-   "etapa": "Pruebas y doc",
-   "tipo": "Ticket",
-   "mrr": 1100.0,
-   "due": "2026-12-17",
-   "due_on": "2026-12-17",
-   "created_at": "2026-12-10T22:59:06.093Z",
-   "created": "2026-12-10",
-   "completed_at": "",
-   "completada": "",
-   "gid": "1221398335157608",
-   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder, Validación de APIs, Integración",
-   "tipo_cliente": "Existente",
-   "ticket_o_proyecto": "Ticket",
-   "solicitante": "Mario Subuyuj",
-   "persona_contacto": "mario.subuyuj@atomchat.io",
-   "area_solicitante": "CSM",
-   "iniciativas": "Cortex, Integraciones",
-   "atom_id": "6x4bPhCJlf3SRBa2KCmv",
-   "deadline_cancelled": null,
-   "complejidad": "Intermedio",
-   "complejidad_nivel": 1,
-   "sla_dias_referencia": 4,
-   "prioridad": "Muy Alta",
-   "puntaje_prioridad": 65.0,
-   "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "Hola podemos usar este número: +51 933 293 631\nContame si necesitamos algo más de parte del cliente. Gracias!!",
-   "nota_fecha": "2026-12-14 14:54",
-   "nota_autor": "Mario Subuyuj",
-   "estado_entrega": "por_vencer",
-   "dias_restantes": 3,
-   "pausado": false,
-   "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Pruebas y documentación.\n\nAjustes / avances:\n- Implementada nueva lógica de asignación por código (Claudia, Natalia, Jacqueline) y grupo por defecto.\n- Eliminada asignación por correo.\n- Optimizada lógica de validar y guardar contacto.\n- Ajustado prompt: máximo 55 palabras, 2 frases y 3 proyectos.\n- Agente v2 y flujo v3.2 publicados con validaciones locales exitosas.\n\nBloqueadores / riesgos:\n- Pendiente prueba de extremo a extremo (E2E).\n- Sin dato.\n\nSiguiente paso:\n- Iniciar pruebas E2E utilizando el número de WhatsApp proporcionado (+51 933 293 631) y los contactos de prueba en Evolta para verificar el funcionamiento y proceder con la entrega."
   }
  ],
  "pausados": [],
@@ -276,6 +196,45 @@
    "pausado": false,
    "discrepancia_fecha": false,
    "resumen_ia": "Actualizar en el bot Mega Nova de Cortex regiones, asesores y preguntas del flujo Serie Bloqueos."
+  },
+  {
+   "nombre": "🎫 Ilusione: Corregir asignación de vendedoras y ajustar prompt",
+   "empresa": "Ilusione",
+   "industria": "Inmobiliario",
+   "area_l10": "Multiindustria",
+   "etapa": "Primera entrega",
+   "tipo": "Ticket",
+   "mrr": 1100.0,
+   "due": "2026-12-17",
+   "due_on": "2026-12-17",
+   "created_at": "2026-12-10T22:59:06.093Z",
+   "created": "2026-12-10",
+   "completed_at": "2026-12-14T22:49:11.098Z",
+   "completada": "2026-12-14",
+   "gid": "1221398335157608",
+   "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder, Validación de APIs, Integración",
+   "tipo_cliente": "Existente",
+   "ticket_o_proyecto": "Ticket",
+   "solicitante": "Mario Subuyuj",
+   "persona_contacto": "mario.subuyuj@atomchat.io",
+   "area_solicitante": "CSM",
+   "iniciativas": "Cortex, Integraciones",
+   "atom_id": "6x4bPhCJlf3SRBa2KCmv",
+   "deadline_cancelled": null,
+   "complejidad": "Intermedio",
+   "complejidad_nivel": 1,
+   "sla_dias_referencia": 4,
+   "prioridad": "Muy Alta",
+   "puntaje_prioridad": 65.0,
+   "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
+   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
+   "nota_fecha": "2026-12-14 16:49",
+   "nota_autor": "—",
+   "estado_entrega": "entregado_a_tiempo",
+   "dias_restantes": 0,
+   "pausado": false,
+   "discrepancia_fecha": false,
+   "resumen_ia": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión."
   },
   {
    "nombre": "🎫 Keat: Incorporar campo Elementos de pedido de HubSpot en Cortex",
@@ -518,15 +477,15 @@
    "empresa": "Ilusione",
    "industria": "Inmobiliario",
    "area_l10": "Multiindustria",
-   "etapa": "Pruebas y doc",
+   "etapa": "Primera entrega",
    "tipo": "Ticket",
    "mrr": 1100.0,
    "due": "2026-12-17",
    "due_on": "2026-12-17",
    "created_at": "2026-12-10T22:59:06.093Z",
    "created": "2026-12-10",
-   "completed_at": "",
-   "completada": "",
+   "completed_at": "2026-12-14T22:49:11.098Z",
+   "completada": "2026-12-14",
    "gid": "1221398335157608",
    "tipo_solicitud": "Ajuste o creación de Prompt, Flujo Flowbuilder, Validación de APIs, Integración",
    "tipo_cliente": "Existente",
@@ -543,14 +502,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "Hola podemos usar este número: +51 933 293 631\nContame si necesitamos algo más de parte del cliente. Gracias!!",
-   "nota_fecha": "2026-12-14 14:54",
-   "nota_autor": "Mario Subuyuj",
-   "estado_entrega": "por_vencer",
-   "dias_restantes": 3,
+   "ultima_nota": "Todo está listo con tu solicitud 🤩\n finalizado tu ticket por favor realiza pruebas de funcionamiento, si todo está correcto indica que la tarea está completa ✅. \nTienes hasta 10 días para dejarnos algún comentario, pasado este tiempo se dará por completada la tarea.\nPor favor llena esta encuesta de satisfacción: https://forms.gle/Ly9MRypFRtC4yN5Z7",
+   "nota_fecha": "2026-12-14 16:49",
+   "nota_autor": "—",
+   "estado_entrega": "entregado_a_tiempo",
+   "dias_restantes": 0,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Pruebas y documentación.\n\nAjustes / avances:\n- Implementada nueva lógica de asignación por código (Claudia, Natalia, Jacqueline) y grupo por defecto.\n- Eliminada asignación por correo.\n- Optimizada lógica de validar y guardar contacto.\n- Ajustado prompt: máximo 55 palabras, 2 frases y 3 proyectos.\n- Agente v2 y flujo v3.2 publicados con validaciones locales exitosas.\n\nBloqueadores / riesgos:\n- Pendiente prueba de extremo a extremo (E2E).\n- Sin dato.\n\nSiguiente paso:\n- Iniciar pruebas E2E utilizando el número de WhatsApp proporcionado (+51 933 293 631) y los contactos de prueba en Evolta para verificar el funcionamiento y proceder con la entrega."
+   "resumen_ia": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión."
   },
   {
    "nombre": "🎫 Saludsa: Configurar workflow en HubSpot para reasignación de contactos",
@@ -1835,8 +1794,8 @@
   {
    "nombre": "Mario Subuyuj",
    "total": 2,
-   "activos": 1,
-   "completados": 1
+   "activos": 0,
+   "completados": 2
   }
  ],
  "tendencia": [
@@ -1878,7 +1837,7 @@
   {
    "semana": "2026-W51",
    "creados": 0,
-   "resueltos": 1
+   "resueltos": 2
   }
  ],
  "por_tipo": [
