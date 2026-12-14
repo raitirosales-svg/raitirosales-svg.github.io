@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-14 12:06",
+ "generado": "2026-12-14 12:36",
  "meta": {
-  "generado": "2026-12-14 12:06",
+  "generado": "2026-12-14 12:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -146,14 +146,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "muy buen día, \nTe quería hacer el seguimiento para el numero de pruebas para verificar que todo este funcionando y dar por entregado el ticket. Quedo atento al numero.",
-   "nota_fecha": "2026-12-14 11:53",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "Hola gracias por la actualización.\nTe comento:\n Los usuarios de prueba siguen vigentes en el CRM Evolta.\n Ya el cliente me comparte un número para realizar pruebas finales, te lo comparto por acà en un momento.",
+   "nota_fecha": "2026-12-14 12:24",
+   "nota_autor": "Mario Subuyuj",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Pruebas y doc.\nAjustes / avances: Se implementó la nueva versión de Augusta con asignación por código (Claudia, Natalia, Jacqueline) y lógica de respaldo a grupo Asociadas. Se optimizó el manejo de contactos (validar_contacto y guardar_contacto) y se ajustó el tono del bot (máximo 55 palabras, 2 frases y 3 proyectos). Agente v2 y flujo v3.2 publicados con validaciones locales exitosas.\nBloqueadores / riesgos: Pendiente prueba de extremo a extremo (E2E). Se requiere canal de WhatsApp de prueba y confirmación de contactos de Evolta para proceder.\nSiguiente paso: Coordinar con el cliente el canal de prueba y los datos de contacto para ejecutar el E2E y finalizar el ticket."
+   "resumen_ia": "Estado actual: Pruebas y doc.\nAjustes / avances: Se corrigió la asignación de asesores (Claudia, Natalia, Jacqueline) mediante código y se ajustó el tono del bot (máximo 55 palabras y 2 frases). Se actualizaron los procesos de validación de contactos y se publicaron el agente v2 y flujo v3.2. Se completaron validaciones locales con 0 errores.\nBloqueadores / riesgos: Pendiente realizar la prueba de extremo a extremo (E2E). Se requiere la confirmación del número de WhatsApp para conectar el flujo v3.2 y proceder con las pruebas finales.\nSiguiente paso: Conectar el canal de WhatsApp proporcionado por el cliente para ejecutar las pruebas E2E y validar el funcionamiento con los contactos de Evolta."
   },
   {
    "nombre": "🎫 Carbone: Revisar y optimizar nuevo Cortex y WhatsApp Flow",
@@ -305,14 +305,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "muy buen día, \nTe quería hacer el seguimiento para el numero de pruebas para verificar que todo este funcionando y dar por entregado el ticket. Quedo atento al numero.",
-   "nota_fecha": "2026-12-14 11:53",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "Hola gracias por la actualización.\nTe comento:\n Los usuarios de prueba siguen vigentes en el CRM Evolta.\n Ya el cliente me comparte un número para realizar pruebas finales, te lo comparto por acà en un momento.",
+   "nota_fecha": "2026-12-14 12:24",
+   "nota_autor": "Mario Subuyuj",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Pruebas y doc.\nAjustes / avances: Se implementó la nueva versión de Augusta con asignación por código (Claudia, Natalia, Jacqueline) y lógica de respaldo a grupo Asociadas. Se optimizó el manejo de contactos (validar_contacto y guardar_contacto) y se ajustó el tono del bot (máximo 55 palabras, 2 frases y 3 proyectos). Agente v2 y flujo v3.2 publicados con validaciones locales exitosas.\nBloqueadores / riesgos: Pendiente prueba de extremo a extremo (E2E). Se requiere canal de WhatsApp de prueba y confirmación de contactos de Evolta para proceder.\nSiguiente paso: Coordinar con el cliente el canal de prueba y los datos de contacto para ejecutar el E2E y finalizar el ticket."
+   "resumen_ia": "Estado actual: Pruebas y doc.\nAjustes / avances: Se corrigió la asignación de asesores (Claudia, Natalia, Jacqueline) mediante código y se ajustó el tono del bot (máximo 55 palabras y 2 frases). Se actualizaron los procesos de validación de contactos y se publicaron el agente v2 y flujo v3.2. Se completaron validaciones locales con 0 errores.\nBloqueadores / riesgos: Pendiente realizar la prueba de extremo a extremo (E2E). Se requiere la confirmación del número de WhatsApp para conectar el flujo v3.2 y proceder con las pruebas finales.\nSiguiente paso: Conectar el canal de WhatsApp proporcionado por el cliente para ejecutar las pruebas E2E y validar el funcionamiento con los contactos de Evolta."
   }
  ],
  "pausados": [],
@@ -583,14 +583,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 65.0,
    "resumen_ticket": "Corregir asignación de asesores en bot Augusta V3 consultando Evolta y ajustar prompt para concisión.",
-   "ultima_nota": "muy buen día, \nTe quería hacer el seguimiento para el numero de pruebas para verificar que todo este funcionando y dar por entregado el ticket. Quedo atento al numero.",
-   "nota_fecha": "2026-12-14 11:53",
-   "nota_autor": "Raiti Rosales Plata",
+   "ultima_nota": "Hola gracias por la actualización.\nTe comento:\n Los usuarios de prueba siguen vigentes en el CRM Evolta.\n Ya el cliente me comparte un número para realizar pruebas finales, te lo comparto por acà en un momento.",
+   "nota_fecha": "2026-12-14 12:24",
+   "nota_autor": "Mario Subuyuj",
    "estado_entrega": "por_vencer",
    "dias_restantes": 3,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Pruebas y doc.\nAjustes / avances: Se implementó la nueva versión de Augusta con asignación por código (Claudia, Natalia, Jacqueline) y lógica de respaldo a grupo Asociadas. Se optimizó el manejo de contactos (validar_contacto y guardar_contacto) y se ajustó el tono del bot (máximo 55 palabras, 2 frases y 3 proyectos). Agente v2 y flujo v3.2 publicados con validaciones locales exitosas.\nBloqueadores / riesgos: Pendiente prueba de extremo a extremo (E2E). Se requiere canal de WhatsApp de prueba y confirmación de contactos de Evolta para proceder.\nSiguiente paso: Coordinar con el cliente el canal de prueba y los datos de contacto para ejecutar el E2E y finalizar el ticket."
+   "resumen_ia": "Estado actual: Pruebas y doc.\nAjustes / avances: Se corrigió la asignación de asesores (Claudia, Natalia, Jacqueline) mediante código y se ajustó el tono del bot (máximo 55 palabras y 2 frases). Se actualizaron los procesos de validación de contactos y se publicaron el agente v2 y flujo v3.2. Se completaron validaciones locales con 0 errores.\nBloqueadores / riesgos: Pendiente realizar la prueba de extremo a extremo (E2E). Se requiere la confirmación del número de WhatsApp para conectar el flujo v3.2 y proceder con las pruebas finales.\nSiguiente paso: Conectar el canal de WhatsApp proporcionado por el cliente para ejecutar las pruebas E2E y validar el funcionamiento con los contactos de Evolta."
   },
   {
    "nombre": "🎫 Saludsa: Configurar workflow en HubSpot para reasignación de contactos",
