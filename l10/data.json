@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-15 07:51",
+ "generado": "2026-12-15 10:06",
  "meta": {
-  "generado": "2026-12-15 07:51",
+  "generado": "2026-12-15 10:06",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -69,14 +69,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 75.0,
    "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
-   "ultima_nota": "Hola te comparto las respuestas del cliente:\n Respuestas a tus preguntas\n Paso a producción: no se libera nada sin que yo lo pruebe antes, como quedó acordado por escrito. Envíenme lo que ya está listo indicando qué probar, y les confirmo hoy mismo si se lanza o no. Dime dónde pruebo o desde donde. \n Rescate: son 30 minutos en total sin respuesta del lead desde su último mensaje, no 15 + 15. Pasado ese tiempo, si el lead dio nombre y correo y no completó el flujo, se genera el resumen con IA, se marca como abandono y se asigna a Rescate.\n Resumen (punto 4): sí. Presupuesto y preexistencia solo aparecen cuando el lead los dio; si no, se omite la línea. \n Duplicados: sí, actualizar el contacto existente por teléfono, manteniendo el asesor original. No crear uno nuevo.",
-   "nota_fecha": "2026-12-15 07:38",
-   "nota_autor": "Consuelo Brun",
+   "ultima_nota": "Actualización 15/12 — Omega (puntos 6 y 4, Rescate y número de prueba)\n• Puntos 6 y 4 corregidos en Omega 3.2 y 3.3 y probados en el simulador:\n - Punto 6: si el plan es para otra persona, pide solo el nombre del titular; no pide cédula ni score; si abandona, va a Rescate.\n - Punto 4: el resumen omite las líneas sin dato (\"Sin presupuesto previsto\", \"No informado\").\n• Rescate: confirmado con Xandra: 15 + 15 (30 minutos totales desde el último mensaje del lead). La configuración ya está así, sin cambios.\n• Número de prueba: el flujo Omega (Cortex Saludsa Omega 0.1 Flowbuilder) ya está conectado a +57 321 7526532, pero al escribirle desde WhatsApp dice \"El número no está en WhatsApp\". No podemos arrancar las pruebas end-to-end hasta tener un número activo en WhatsApp.\n• Producción: la versión auditada sigue sin liberarse hasta que Xandra pruebe y confirme.",
+   "nota_fecha": "2026-12-15 10:05",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "vence_hoy",
    "dias_restantes": 0,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\n\nAjustes / avances:\n- Se centralizaron 15 puntos de mejora en este ticket.\n- Resuelto y probado en producción el desvío a SAC (P0).\n- Validados 7 puntos en Omega.\n- Definiciones recibidas del cliente: Rescate (30 min totales), formato de resumen (omitir líneas sin dato) y gestión de duplicados (actualizar contacto existente).\n\nBloqueadores / riesgos:\n- Discrepancia de fecha: El ticket tiene fecha de entrega 2026-12-15, pero el trabajo sigue en curso tras la recepción de validaciones del cliente.\n- Pendiente implementación y pruebas del punto 6 (terceros) y correcciones en 3.1/3.3.\n- Workflow de HubSpot en stand-by.\n\nSiguiente paso:\n- Implementar correcciones pendientes y enviar a cliente para pruebas de validación."
+   "resumen_ia": "- Estado actual: En proceso.\n- Ajustes / avances: Se han centralizado 15 puntos de mejora en este ticket. Se corrigió el desvío a SAC (P0), se ajustó el flujo de cotización para terceros (punto 6), se optimizó el resumen de IA omitiendo datos vacíos (punto 4) y se validó la lógica de Rescate (30 min). El workflow de HubSpot está en stand-by.\n- Bloqueadores / riesgos: No se pueden realizar pruebas end-to-end porque el número de prueba (+57 321 7526532) no está activo en WhatsApp. La liberación a producción está bloqueada a la espera de validación por parte de Xandra. Discrepancia de fecha: El ticket tiene fecha de entrega 2026-12-15, pero el trabajo continúa activo.\n- Siguiente paso: Activar el número de prueba en WhatsApp y enviar los ajustes a Xandra para su validación y autorización de paso a producción."
   },
   {
    "nombre": "🎫 Carbone: Revisar y optimizar nuevo Cortex y WhatsApp Flow",
@@ -701,14 +701,14 @@
    "prioridad": "Muy Alta",
    "puntaje_prioridad": 75.0,
    "resumen_ticket": "Configurar un workflow en HubSpot para actualizar automáticamente el propietario del contacto al reasignar agente.",
-   "ultima_nota": "Hola te comparto las respuestas del cliente:\n Respuestas a tus preguntas\n Paso a producción: no se libera nada sin que yo lo pruebe antes, como quedó acordado por escrito. Envíenme lo que ya está listo indicando qué probar, y les confirmo hoy mismo si se lanza o no. Dime dónde pruebo o desde donde. \n Rescate: son 30 minutos en total sin respuesta del lead desde su último mensaje, no 15 + 15. Pasado ese tiempo, si el lead dio nombre y correo y no completó el flujo, se genera el resumen con IA, se marca como abandono y se asigna a Rescate.\n Resumen (punto 4): sí. Presupuesto y preexistencia solo aparecen cuando el lead los dio; si no, se omite la línea. \n Duplicados: sí, actualizar el contacto existente por teléfono, manteniendo el asesor original. No crear uno nuevo.",
-   "nota_fecha": "2026-12-15 07:38",
-   "nota_autor": "Consuelo Brun",
+   "ultima_nota": "Actualización 15/12 — Omega (puntos 6 y 4, Rescate y número de prueba)\n• Puntos 6 y 4 corregidos en Omega 3.2 y 3.3 y probados en el simulador:\n - Punto 6: si el plan es para otra persona, pide solo el nombre del titular; no pide cédula ni score; si abandona, va a Rescate.\n - Punto 4: el resumen omite las líneas sin dato (\"Sin presupuesto previsto\", \"No informado\").\n• Rescate: confirmado con Xandra: 15 + 15 (30 minutos totales desde el último mensaje del lead). La configuración ya está así, sin cambios.\n• Número de prueba: el flujo Omega (Cortex Saludsa Omega 0.1 Flowbuilder) ya está conectado a +57 321 7526532, pero al escribirle desde WhatsApp dice \"El número no está en WhatsApp\". No podemos arrancar las pruebas end-to-end hasta tener un número activo en WhatsApp.\n• Producción: la versión auditada sigue sin liberarse hasta que Xandra pruebe y confirme.",
+   "nota_fecha": "2026-12-15 10:05",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "vence_hoy",
    "dias_restantes": 0,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: En proceso.\n\nAjustes / avances:\n- Se centralizaron 15 puntos de mejora en este ticket.\n- Resuelto y probado en producción el desvío a SAC (P0).\n- Validados 7 puntos en Omega.\n- Definiciones recibidas del cliente: Rescate (30 min totales), formato de resumen (omitir líneas sin dato) y gestión de duplicados (actualizar contacto existente).\n\nBloqueadores / riesgos:\n- Discrepancia de fecha: El ticket tiene fecha de entrega 2026-12-15, pero el trabajo sigue en curso tras la recepción de validaciones del cliente.\n- Pendiente implementación y pruebas del punto 6 (terceros) y correcciones en 3.1/3.3.\n- Workflow de HubSpot en stand-by.\n\nSiguiente paso:\n- Implementar correcciones pendientes y enviar a cliente para pruebas de validación."
+   "resumen_ia": "- Estado actual: En proceso.\n- Ajustes / avances: Se han centralizado 15 puntos de mejora en este ticket. Se corrigió el desvío a SAC (P0), se ajustó el flujo de cotización para terceros (punto 6), se optimizó el resumen de IA omitiendo datos vacíos (punto 4) y se validó la lógica de Rescate (30 min). El workflow de HubSpot está en stand-by.\n- Bloqueadores / riesgos: No se pueden realizar pruebas end-to-end porque el número de prueba (+57 321 7526532) no está activo en WhatsApp. La liberación a producción está bloqueada a la espera de validación por parte de Xandra. Discrepancia de fecha: El ticket tiene fecha de entrega 2026-12-15, pero el trabajo continúa activo.\n- Siguiente paso: Activar el número de prueba en WhatsApp y enviar los ajustes a Xandra para su validación y autorización de paso a producción."
   },
   {
    "nombre": "🎫 Saludsa: Corregir asignación de propietario de contactos en HubSpot",
