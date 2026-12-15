@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-15 15:36",
+ "generado": "2026-12-15 15:51",
  "meta": {
-  "generado": "2026-12-15 15:36",
+  "generado": "2026-12-15 15:51",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -22,7 +22,7 @@
  },
  "por_etapa": {
   "En proceso": 2,
-  "Nuevo": 1
+  "Primer respuesta": 1
  },
  "por_area": {
   "Educación & Retail": 2,
@@ -120,7 +120,7 @@
    "empresa": "Seguros el Potosí",
    "industria": "Seguros",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 2400.0,
    "due": "2026-12-22",
@@ -145,14 +145,14 @@
    "prioridad": "Media",
    "puntaje_prioridad": 25.0,
    "resumen_ticket": "Crear un WhatsApp Flow adicional de características del vehículo para integrarlo en el flujo de cotización.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola Jesus,\nGracias por escribirnos. Ya revisé el ticket *Seguros el Potosí: Creación de WhatsApp Flow adicional* y estoy preparando el análisis. La fecha de entrega registrada es el 22 de diciembre.\nTe actualizo por este mismo hilo.",
+   "nota_fecha": "2026-12-15 15:39",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 5,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la creación del WhatsApp Flow adicional de características del vehículo para su integración en el flujo de cotización."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El equipo se encuentra preparando el análisis del requerimiento para la creación del WhatsApp Flow adicional de características del vehículo.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: El responsable actualizará el avance del análisis a través del hilo del ticket."
   }
  ],
  "vencidas": [],
@@ -557,7 +557,7 @@
    "empresa": "Seguros el Potosí",
    "industria": "Seguros",
    "area_l10": "Multiindustria",
-   "etapa": "Nuevo",
+   "etapa": "Primer respuesta",
    "tipo": "Ticket",
    "mrr": 2400.0,
    "due": "2026-12-22",
@@ -582,14 +582,14 @@
    "prioridad": "Media",
    "puntaje_prioridad": 25.0,
    "resumen_ticket": "Crear un WhatsApp Flow adicional de características del vehículo para integrarlo en el flujo de cotización.",
-   "ultima_nota": "",
-   "nota_fecha": "",
-   "nota_autor": "",
+   "ultima_nota": "Hola Jesus,\nGracias por escribirnos. Ya revisé el ticket *Seguros el Potosí: Creación de WhatsApp Flow adicional* y estoy preparando el análisis. La fecha de entrega registrada es el 22 de diciembre.\nTe actualizo por este mismo hilo.",
+   "nota_fecha": "2026-12-15 15:39",
+   "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "a_tiempo",
    "dias_restantes": 5,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "Estado actual: Nuevo.\nAjustes / avances: Sin dato.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: Iniciar la creación del WhatsApp Flow adicional de características del vehículo para su integración en el flujo de cotización."
+   "resumen_ia": "Estado actual: Primer respuesta.\nAjustes / avances: El equipo se encuentra preparando el análisis del requerimiento para la creación del WhatsApp Flow adicional de características del vehículo.\nBloqueadores / riesgos: Sin dato.\nSiguiente paso: El responsable actualizará el avance del análisis a través del hilo del ticket."
   },
   {
    "nombre": "🎫 MegaTravel: Ajustar regiones, asesores y flujo Mega Nova",
