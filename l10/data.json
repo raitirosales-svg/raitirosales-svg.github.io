@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-17 09:21",
+ "generado": "2026-12-17 16:36",
  "meta": {
-  "generado": "2026-12-17 09:21",
+  "generado": "2026-12-17 16:36",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -21,7 +21,7 @@
   "mrr_activo": 2400.0
  },
  "por_etapa": {
-  "En proceso": 1
+  "Pruebas y doc": 1
  },
  "por_area": {
   "Educación & Retail": 1
@@ -38,7 +38,7 @@
    "empresa": "Carbone",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "En proceso",
+   "etapa": "Pruebas y doc",
    "tipo": "Ticket",
    "mrr": 2400.0,
    "due": "2026-12-18",
@@ -63,14 +63,14 @@
    "prioridad": "Media",
    "puntaje_prioridad": 20.0,
    "resumen_ticket": "Revisar y optimizar prompt, lógica conversacional y WhatsApp Flow para independizar la atención de motos.",
-   "ultima_nota": "Hola Jesus,\nMateo ya movió la fecha al 18/12 por el cambio de alcance. Te resumo qué vamos a revisar de aquí al 18/12.\nLo que ya funciona: el formulario nativo captura datos, contactos y de 4 a 5 documentos; la prueba de 5 documentos quedó completa (5 archivos y la fila con los 5 links). Las URLs de Atom se generan y se pueden usar directamente en el Sheet.\nLo que estamos ajustando: el N8N y el Drive actuales son una demo. Los archivos quedan en un Drive de la cuenta de empresa de Atom (@atomchat.io), no en cuentas personales; aun así, no es un Drive del cliente y no lo podemos ofrecer como servicio. Voy a probar Composio/MCP dentro de Cortex para subir los documentos a un Drive del cliente con su autorización, sin N8N. Si no es viable, el alcance queda en las URLs que devuelve el WhatsApp Flow y el cliente arma su propio flujo.\nPara avanzar necesito que me confirmes:\n1. ¿El cliente pidió explícitamente que los documentos queden en su Drive, o le alcanza con las URLs en el Sheet?\n2. ¿Carbone tiene Google Drive/Workspace propio y quién autoriza la conexión?\n3. ¿Vamos por Composio/MCP desde Cortex o preferís que el cliente arme su propio flujo con las URLs?\nLos archivos de prueba que están en el Drive de la cuenta de empresa los limpio al cerrar el alcance. Con tus respuestas defino el camino y te confirmo la entrega para el 18/12.",
-   "nota_fecha": "2026-12-11 14:43",
+   "ultima_nota": "<body>Hola equipo,<br><br>Pasamos el trabajo a la etapa de entrega y documentación.<br><br>Por qué a entrega: quedó integrada en Cortex la solución que reemplaza N8N usando las herramientas nativas de la plataforma: Google Drive para subir los documentos del formulario y Google Sheets para registrar la solicitud con sus enlaces, con el modelo Gemini 3.8 Flash. Las pruebas en simulador y en WhatsApp real fueron determinantes: confirmaron que las herramientas de Cortex sí pueden subir los documentos y cargar los datos correctamente. La documentación y el Excel de pruebas quedaron listos.<br><br>Pendiente conocido, ya reportado en Slack en el canal de WhatsApp Flows: al cambiar el flujo seleccionado en Cortex y publicar, la plataforma duplicó el Flow y el nuevo Flow falla al continuar. Está en manos del equipo de soporte; en cuanto lo reparen, se corren las pruebas finales del flujo en WhatsApp. Esto no detiene la entrega de lo construido y probado con las herramientas de Cortex.<br><br>Pruebas: https://drive.google.com/drive/folders/1FFS-7jxca_Im8ZBRxmTByFn-xfS2hRAr<br>Documentación: https://drive.google.com/drive/folders/1VvTjITuXa3U2Gd9frf30wKlhz_Qkj01t<br><br>Quedamos atentos a la reparación del flujo para cerrar las pruebas finales.</body>",
+   "nota_fecha": "2026-12-17 16:35",
    "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 1,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "- Estado actual: En proceso.\n- Ajustes / avances: Se implementó el Cortex con captura de datos y documentos, el WhatsApp Flow v2 con 5 pantallas y el FlowBuilder con 9 campos mapeados. Se validó la captura de datos y generación de URLs de documentos en Google Sheets mediante N8N (actualmente en entorno de pruebas).\n- Bloqueadores / riesgos: Discrepancia de fecha: La fecha de entrega oficial es 2026-12-18, pero se requiere definir si el cliente integrará su propio Google Drive o si se utilizará Composio/MCP desde Cortex. Se debe confirmar si el cliente posee Workspace propio y quién autoriza la conexión.\n- Siguiente paso: Definir con el cliente si requiere integración directa a su Drive o si bastan las URLs generadas, para proceder con la configuración final antes del 18/12."
+   "resumen_ia": "- Estado actual:\nEtapa de entrega y documentación. La solución está construida e integrada en Cortex usando herramientas nativas (Google Drive y Sheets) con modelo Gemini 3.8 Flash.\n\n- Ajustes / avances:\nSe reemplazó el uso de N8N por herramientas nativas de la plataforma. Se completaron pruebas exitosas en simulador y WhatsApp real para la carga de documentos y datos. Se entregó documentación técnica y registro de pruebas.\n\n- Bloqueadores / riesgos:\nExiste un error en la plataforma: al cambiar y publicar el flujo en Cortex, este se duplica y falla al continuar. El caso está reportado al equipo de soporte. Discrepancia de fecha: el ticket tiene fecha oficial 2026-12-18, pero el flujo requiere reparación técnica externa para pruebas finales.\n\n- Siguiente paso:\nEsperar la reparación del flujo por parte del equipo de soporte para ejecutar las pruebas finales en WhatsApp y cerrar el ticket."
   }
  ],
  "vencidas": [],
@@ -80,7 +80,7 @@
    "empresa": "Carbone",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "En proceso",
+   "etapa": "Pruebas y doc",
    "tipo": "Ticket",
    "mrr": 2400.0,
    "due": "2026-12-18",
@@ -105,14 +105,14 @@
    "prioridad": "Media",
    "puntaje_prioridad": 20.0,
    "resumen_ticket": "Revisar y optimizar prompt, lógica conversacional y WhatsApp Flow para independizar la atención de motos.",
-   "ultima_nota": "Hola Jesus,\nMateo ya movió la fecha al 18/12 por el cambio de alcance. Te resumo qué vamos a revisar de aquí al 18/12.\nLo que ya funciona: el formulario nativo captura datos, contactos y de 4 a 5 documentos; la prueba de 5 documentos quedó completa (5 archivos y la fila con los 5 links). Las URLs de Atom se generan y se pueden usar directamente en el Sheet.\nLo que estamos ajustando: el N8N y el Drive actuales son una demo. Los archivos quedan en un Drive de la cuenta de empresa de Atom (@atomchat.io), no en cuentas personales; aun así, no es un Drive del cliente y no lo podemos ofrecer como servicio. Voy a probar Composio/MCP dentro de Cortex para subir los documentos a un Drive del cliente con su autorización, sin N8N. Si no es viable, el alcance queda en las URLs que devuelve el WhatsApp Flow y el cliente arma su propio flujo.\nPara avanzar necesito que me confirmes:\n1. ¿El cliente pidió explícitamente que los documentos queden en su Drive, o le alcanza con las URLs en el Sheet?\n2. ¿Carbone tiene Google Drive/Workspace propio y quién autoriza la conexión?\n3. ¿Vamos por Composio/MCP desde Cortex o preferís que el cliente arme su propio flujo con las URLs?\nLos archivos de prueba que están en el Drive de la cuenta de empresa los limpio al cerrar el alcance. Con tus respuestas defino el camino y te confirmo la entrega para el 18/12.",
-   "nota_fecha": "2026-12-11 14:43",
+   "ultima_nota": "<body>Hola equipo,<br><br>Pasamos el trabajo a la etapa de entrega y documentación.<br><br>Por qué a entrega: quedó integrada en Cortex la solución que reemplaza N8N usando las herramientas nativas de la plataforma: Google Drive para subir los documentos del formulario y Google Sheets para registrar la solicitud con sus enlaces, con el modelo Gemini 3.8 Flash. Las pruebas en simulador y en WhatsApp real fueron determinantes: confirmaron que las herramientas de Cortex sí pueden subir los documentos y cargar los datos correctamente. La documentación y el Excel de pruebas quedaron listos.<br><br>Pendiente conocido, ya reportado en Slack en el canal de WhatsApp Flows: al cambiar el flujo seleccionado en Cortex y publicar, la plataforma duplicó el Flow y el nuevo Flow falla al continuar. Está en manos del equipo de soporte; en cuanto lo reparen, se corren las pruebas finales del flujo en WhatsApp. Esto no detiene la entrega de lo construido y probado con las herramientas de Cortex.<br><br>Pruebas: https://drive.google.com/drive/folders/1FFS-7jxca_Im8ZBRxmTByFn-xfS2hRAr<br>Documentación: https://drive.google.com/drive/folders/1VvTjITuXa3U2Gd9frf30wKlhz_Qkj01t<br><br>Quedamos atentos a la reparación del flujo para cerrar las pruebas finales.</body>",
+   "nota_fecha": "2026-12-17 16:35",
    "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 1,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "- Estado actual: En proceso.\n- Ajustes / avances: Se implementó el Cortex con captura de datos y documentos, el WhatsApp Flow v2 con 5 pantallas y el FlowBuilder con 9 campos mapeados. Se validó la captura de datos y generación de URLs de documentos en Google Sheets mediante N8N (actualmente en entorno de pruebas).\n- Bloqueadores / riesgos: Discrepancia de fecha: La fecha de entrega oficial es 2026-12-18, pero se requiere definir si el cliente integrará su propio Google Drive o si se utilizará Composio/MCP desde Cortex. Se debe confirmar si el cliente posee Workspace propio y quién autoriza la conexión.\n- Siguiente paso: Definir con el cliente si requiere integración directa a su Drive o si bastan las URLs generadas, para proceder con la configuración final antes del 18/12."
+   "resumen_ia": "- Estado actual:\nEtapa de entrega y documentación. La solución está construida e integrada en Cortex usando herramientas nativas (Google Drive y Sheets) con modelo Gemini 3.8 Flash.\n\n- Ajustes / avances:\nSe reemplazó el uso de N8N por herramientas nativas de la plataforma. Se completaron pruebas exitosas en simulador y WhatsApp real para la carga de documentos y datos. Se entregó documentación técnica y registro de pruebas.\n\n- Bloqueadores / riesgos:\nExiste un error en la plataforma: al cambiar y publicar el flujo en Cortex, este se duplica y falla al continuar. El caso está reportado al equipo de soporte. Discrepancia de fecha: el ticket tiene fecha oficial 2026-12-18, pero el flujo requiere reparación técnica externa para pruebas finales.\n\n- Siguiente paso:\nEsperar la reparación del flujo por parte del equipo de soporte para ejecutar las pruebas finales en WhatsApp y cerrar el ticket."
   }
  ],
  "pausados": [],
@@ -826,7 +826,7 @@
    "empresa": "Carbone",
    "industria": "Retail / E-commerce",
    "area_l10": "Educación & Retail",
-   "etapa": "En proceso",
+   "etapa": "Pruebas y doc",
    "tipo": "Ticket",
    "mrr": 2400.0,
    "due": "2026-12-18",
@@ -851,14 +851,14 @@
    "prioridad": "Media",
    "puntaje_prioridad": 20.0,
    "resumen_ticket": "Revisar y optimizar prompt, lógica conversacional y WhatsApp Flow para independizar la atención de motos.",
-   "ultima_nota": "Hola Jesus,\nMateo ya movió la fecha al 18/12 por el cambio de alcance. Te resumo qué vamos a revisar de aquí al 18/12.\nLo que ya funciona: el formulario nativo captura datos, contactos y de 4 a 5 documentos; la prueba de 5 documentos quedó completa (5 archivos y la fila con los 5 links). Las URLs de Atom se generan y se pueden usar directamente en el Sheet.\nLo que estamos ajustando: el N8N y el Drive actuales son una demo. Los archivos quedan en un Drive de la cuenta de empresa de Atom (@atomchat.io), no en cuentas personales; aun así, no es un Drive del cliente y no lo podemos ofrecer como servicio. Voy a probar Composio/MCP dentro de Cortex para subir los documentos a un Drive del cliente con su autorización, sin N8N. Si no es viable, el alcance queda en las URLs que devuelve el WhatsApp Flow y el cliente arma su propio flujo.\nPara avanzar necesito que me confirmes:\n1. ¿El cliente pidió explícitamente que los documentos queden en su Drive, o le alcanza con las URLs en el Sheet?\n2. ¿Carbone tiene Google Drive/Workspace propio y quién autoriza la conexión?\n3. ¿Vamos por Composio/MCP desde Cortex o preferís que el cliente arme su propio flujo con las URLs?\nLos archivos de prueba que están en el Drive de la cuenta de empresa los limpio al cerrar el alcance. Con tus respuestas defino el camino y te confirmo la entrega para el 18/12.",
-   "nota_fecha": "2026-12-11 14:43",
+   "ultima_nota": "<body>Hola equipo,<br><br>Pasamos el trabajo a la etapa de entrega y documentación.<br><br>Por qué a entrega: quedó integrada en Cortex la solución que reemplaza N8N usando las herramientas nativas de la plataforma: Google Drive para subir los documentos del formulario y Google Sheets para registrar la solicitud con sus enlaces, con el modelo Gemini 3.8 Flash. Las pruebas en simulador y en WhatsApp real fueron determinantes: confirmaron que las herramientas de Cortex sí pueden subir los documentos y cargar los datos correctamente. La documentación y el Excel de pruebas quedaron listos.<br><br>Pendiente conocido, ya reportado en Slack en el canal de WhatsApp Flows: al cambiar el flujo seleccionado en Cortex y publicar, la plataforma duplicó el Flow y el nuevo Flow falla al continuar. Está en manos del equipo de soporte; en cuanto lo reparen, se corren las pruebas finales del flujo en WhatsApp. Esto no detiene la entrega de lo construido y probado con las herramientas de Cortex.<br><br>Pruebas: https://drive.google.com/drive/folders/1FFS-7jxca_Im8ZBRxmTByFn-xfS2hRAr<br>Documentación: https://drive.google.com/drive/folders/1VvTjITuXa3U2Gd9frf30wKlhz_Qkj01t<br><br>Quedamos atentos a la reparación del flujo para cerrar las pruebas finales.</body>",
+   "nota_fecha": "2026-12-17 16:35",
    "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "por_vencer",
    "dias_restantes": 1,
    "pausado": false,
    "discrepancia_fecha": false,
-   "resumen_ia": "- Estado actual: En proceso.\n- Ajustes / avances: Se implementó el Cortex con captura de datos y documentos, el WhatsApp Flow v2 con 5 pantallas y el FlowBuilder con 9 campos mapeados. Se validó la captura de datos y generación de URLs de documentos en Google Sheets mediante N8N (actualmente en entorno de pruebas).\n- Bloqueadores / riesgos: Discrepancia de fecha: La fecha de entrega oficial es 2026-12-18, pero se requiere definir si el cliente integrará su propio Google Drive o si se utilizará Composio/MCP desde Cortex. Se debe confirmar si el cliente posee Workspace propio y quién autoriza la conexión.\n- Siguiente paso: Definir con el cliente si requiere integración directa a su Drive o si bastan las URLs generadas, para proceder con la configuración final antes del 18/12."
+   "resumen_ia": "- Estado actual:\nEtapa de entrega y documentación. La solución está construida e integrada en Cortex usando herramientas nativas (Google Drive y Sheets) con modelo Gemini 3.8 Flash.\n\n- Ajustes / avances:\nSe reemplazó el uso de N8N por herramientas nativas de la plataforma. Se completaron pruebas exitosas en simulador y WhatsApp real para la carga de documentos y datos. Se entregó documentación técnica y registro de pruebas.\n\n- Bloqueadores / riesgos:\nExiste un error en la plataforma: al cambiar y publicar el flujo en Cortex, este se duplica y falla al continuar. El caso está reportado al equipo de soporte. Discrepancia de fecha: el ticket tiene fecha oficial 2026-12-18, pero el flujo requiere reparación técnica externa para pruebas finales.\n\n- Siguiente paso:\nEsperar la reparación del flujo por parte del equipo de soporte para ejecutar las pruebas finales en WhatsApp y cerrar el ticket."
   },
   {
    "nombre": "🎫 FarmaValue Guatemala y El Salvador: Ajustar Cortex Instagram y Facebook",
