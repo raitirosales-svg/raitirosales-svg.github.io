@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-17 16:51",
+ "generado": "2026-12-18 08:08",
  "meta": {
-  "generado": "2026-12-17 16:51",
+  "generado": "2026-12-18 08:08",
   "fuente": "asana",
   "asana_workspace": "1176142409313345",
   "asana_proyecto": "1212942458636323",
@@ -1079,7 +1079,7 @@
    "nota_fecha": "2026-11-10 16:41",
    "nota_autor": "Raiti Rosales Plata",
    "estado_entrega": "vencido",
-   "dias_restantes": -7,
+   "dias_restantes": -8,
    "pausado": false,
    "discrepancia_fecha": false,
    "resumen_ia": "Crear un nuevo flujo en Cortex integrado con SiteLink API para consultar disponibilidad y tarifas."
